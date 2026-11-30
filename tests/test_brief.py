@@ -125,7 +125,8 @@ def test_render_produces_slides_and_also_ran(cfg):
     assert 'Removes the main obstacle' in text
     assert '**Verdict: read**' in text
     assert 'arxiv.org/abs/2401.1' in text
-    assert 'Chat 🤖' in text
+    assert 'class="chat-icon"' in text
+    assert 'Chat</a>' in text
     assert 'target="_blank"' in text
     assert 'rel="noopener"' in text
     # Everything evaluated but not pitched is still reported.

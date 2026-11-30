@@ -140,7 +140,7 @@ def _arxiv_links(arxiv_id: str, title: str = '') -> str:
     return (
         f'[arXiv:{arxiv_id}](https://arxiv.org/abs/{arxiv_id}) · '
         f'[PDF](https://arxiv.org/pdf/{arxiv_id}) · '
-        f'<a href="{url}" target="_blank" rel="noopener">Chat 🤖</a>'
+        f'<a href="{url}" target="_blank" rel="noopener"><span class="chat-icon" aria-hidden="true"></span>Chat</a>'
     )
 
 
