@@ -9,39 +9,39 @@
           "feeds": {
             "qs-a": {
               "items": 7,
-              "paydirt": 5
+              "paydirt": 3
             },
             "qs-b": {
-              "items": 6,
-              "paydirt": 2
-            },
-            "qs-c": {
-              "items": 8,
-              "paydirt": 4
-            },
-            "qs-d": {
-              "items": 7,
-              "paydirt": 4
-            },
-            "qs-e": {
               "items": 8,
               "paydirt": 3
             },
+            "qs-c": {
+              "items": 8,
+              "paydirt": 5
+            },
+            "qs-d": {
+              "items": 6,
+              "paydirt": 1
+            },
+            "qs-e": {
+              "items": 8,
+              "paydirt": 1
+            },
             "qs-f": {
               "items": 8,
-              "paydirt": 8
+              "paydirt": 7
             },
             "qs-g": {
               "items": 8,
-              "paydirt": 5
+              "paydirt": 6
             },
             "qs-h": {
               "items": 8,
-              "paydirt": 8
+              "paydirt": 7
             },
             "qs-i": {
               "items": 8,
-              "paydirt": 5
+              "paydirt": 6
             }
           }
         },
