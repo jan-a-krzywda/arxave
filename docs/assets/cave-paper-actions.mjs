@@ -3,7 +3,7 @@
  *
  * L2 folds the old Act stage into Ranking, so the row carries its own exits:
  * SciRate for the paper's own feed, a GitHub Discussions thread (join one, or
- * be the first and start it), and the LLM's diamond. The Pick tick the
+ * be the first and start it), and DuckDuckGo AI Chat. The Pick tick the
  * ranking's foot (Story, RIS, BibTeX) acts on is not on this bar: it sits under
  * the rank, in the list's first column. This module is the pure half of that —
  * `actionsHtml` builds the bar, `threadsRequest` / `parseThreads` are the batch
@@ -132,20 +132,31 @@ export function scirateUrl(id) {
   return 'https://scirate.com/arxiv/' + bareArxivId(id);
 }
 
+/** A DuckDuckGo AI Chat prompt for reading and discussing one paper. */
+export function chatUrl(item) {
+  const id = bareArxivId(idOf(item));
+  const title = oneLine(item && item.title) || id;
+  const prompt = `Please read the arXiv paper "${title}" (https://arxiv.org/abs/${id} ; PDF: https://arxiv.org/pdf/${id}).
+
+1. Summary: write a short, neutral summary (one paragraph) of what the paper does.
+2. Claims: list every claim the paper makes as a numbered list. Phrase each as "The authors claim ...". Do not say whether a claim is true, strong, weak, novel or important.
+Be as non-judgmental as possible: no praise, no criticism, no assessment of quality or significance. Only note when something is unclear in the text itself.
+3. Finish by asking me: "Do you have any questions about this paper?"`;
+  return 'https://duckduckgo.com/?ia=chat&q=' + encodeURIComponent(prompt);
+}
+
 const link = (cls, href, label) =>
   '<a class="pa-btn ' + cls + '" href="' + escapeHtml(href) +
     '" target="_blank" rel="noopener">' + label + '</a>';
 
 /**
- * One paper's action bar, in reading order: SciRate, thread, Summarize — three
+ * One paper's action bar, in reading order: SciRate, thread, Chat — three
  * buttons of one size, then the `.md` link once a post was started.
  *
  * `state` is `{ repo, thread, diamond, md, open }`:
  * `repo` is the Discussions repo (empty → no thread button), `thread` is one of
- * the three states above, `diamond` says a
- * summary is already known (so the button reads "Summary"), `md` says the
- * `.md` download was offered after starting a thread, `open` reports whether
- * the row's detail is showing.
+ * the three states above, `md` says the `.md` download was offered after
+ * starting a thread, and `diamond` / `open` are retained but unused by this bar.
  */
 export function actionsHtml(item, state = {}) {
   const id = idOf(item);
@@ -159,9 +170,8 @@ export function actionsHtml(item, state = {}) {
       'title="Discussions are coming soon">Discuss</button>');
   }
 
-  parts.push('<button type="button" class="pa-btn pa-summarize" data-act="summarize" data-id="' +
-    escapeHtml(id) + '" aria-expanded="' + (s.open ? 'true' : 'false') + '">' +
-    (s.diamond ? 'Summary' : 'Summarize') + '</button>');
+  parts.push(link('pa-chat', chatUrl(item),
+    '<span class="chat-icon" aria-hidden="true"></span>Chat'));
 
   const md = s.md && s.repo
     ? '<a class="pa-md" href="#" data-act="md" data-id="' + escapeHtml(id) + '">⤓ the post as .md</a>'
