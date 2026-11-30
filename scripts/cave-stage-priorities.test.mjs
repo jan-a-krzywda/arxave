@@ -16,7 +16,7 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import {
   CHOICES, ML4Q_PARENT, SLIDERS, ml4qCount, sliderValue, clearSetting, chipsFromSetting, defaultPrefs, parsePrefs,
-  prefsSummary, removeChip, serialisePrefs, treeCounts, wagonsForLeaf, weightOf,
+  prefsSummary, removeChip, serialisePrefs, treeCounts, wagonsForLeaf, weightOf, wordsChip,
 } from '../docs/assets/cave-stage-priorities.mjs';
 import { defaultSetting, loadTopics } from '../docs/assets/sieve-core.mjs';
 
@@ -118,6 +118,21 @@ test('weightOf is the contract: equal 1, prefer 1.5, avoid 0.5, off 0', () => {
 });
 
 /* ── chips ──────────────────────────────────────────────────────────────── */
+
+test('wordsChip returns no chip for empty words and collapses active words', () => {
+  assert.equal(wordsChip(''), null);
+  assert.equal(wordsChip('   '), null);
+  assert.deepEqual(wordsChip('  silicon   spin qubits '), {
+    label: 'silicon spin qubits',
+    title: 'silicon spin qubits',
+  });
+
+  const phrase = 'A sixty character phrase for testing the words chip truncation behavior';
+  const chip = wordsChip(phrase, 24);
+  assert.ok(chip.label.endsWith('…'));
+  assert.ok(chip.label.length <= 24);
+  assert.equal(chip.title, phrase.replace(/\s+/g, ' ').trim());
+});
 
 test('the default setting derives exactly one chip: Computing prefer', () => {
   assert.deepEqual(chipsFromSetting(TOPICS, defaultSetting(TOPICS)), [
