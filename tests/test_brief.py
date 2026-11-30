@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 from datetime import date
+from urllib.parse import parse_qs, urlparse
 
 from arxave import brief, store
 from arxave.llm import Pitch
@@ -29,6 +30,23 @@ def _seed(conn):
         title='An off-topic paper', relevant=0,
         filter_reason='Concerns superconducting qubits, not spin qubits.',
     )
+
+
+def test_chat_url_contains_encoded_prompt():
+    url = brief.chat_url('2401.1', 'A (test) paper')
+
+    assert url.startswith('https://duckduckgo.com/?ia=chat&q=')
+    query = parse_qs(urlparse(url).query)['q'][0]
+    assert 'https://arxiv.org/abs/2401.1' in query
+    assert 'A (test) paper' in query
+    assert 'The authors claim' in query
+    assert 'Do you have any questions about this paper?' in query
+
+
+def test_chat_url_uses_arxiv_id_when_title_is_empty():
+    url = brief.chat_url('2401.1')
+    query = parse_qs(urlparse(url).query)['q'][0]
+    assert 'arXiv paper "2401.1"' in query
 
 
 def test_pitch_writes_fields_and_marks_briefed(cfg):
@@ -107,6 +125,9 @@ def test_render_produces_slides_and_also_ran(cfg):
     assert 'Removes the main obstacle' in text
     assert '**Verdict: read**' in text
     assert 'arxiv.org/abs/2401.1' in text
+    assert 'Chat 🤖' in text
+    assert 'target="_blank"' in text
+    assert 'rel="noopener"' in text
     # Everything evaluated but not pitched is still reported.
     assert 'Also evaluated' in text
     assert 'An off-topic paper' in text

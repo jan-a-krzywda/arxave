@@ -12,6 +12,7 @@ import logging
 import sqlite3
 from datetime import date
 from pathlib import Path
+from urllib.parse import quote
 
 from . import store
 from .config import Config
@@ -115,10 +116,31 @@ def pitch(cfg: Config, conn: sqlite3.Connection, llm: LLM | None = None) -> int:
 # rendering
 # --------------------------------------------------------------------------
 
-def _arxiv_links(arxiv_id: str) -> str:
+def chat_url(arxiv_id: str, title: str = '') -> str:
+    paper_title = title or arxiv_id
+    prompt = (
+        f'Please read the arXiv paper "{paper_title}" '
+        f'(https://arxiv.org/abs/{arxiv_id} ; '
+        f'PDF: https://arxiv.org/pdf/{arxiv_id}).\n\n'
+        '1. Summary: write a short, neutral summary (one paragraph) of what '
+        'the paper does.\n'
+        '2. Claims: list every claim the paper makes as a numbered list. '
+        'Phrase each as "The authors claim ...". Do not say whether a claim '
+        'is true, strong, weak, novel or important.\n'
+        'Be as non-judgmental as possible: no praise, no criticism, no '
+        'assessment of quality or significance. Only note when something is '
+        'unclear in the text itself.\n'
+        '3. Finish by asking me: "Do you have any questions about this paper?"'
+    )
+    return 'https://duckduckgo.com/?ia=chat&q=' + quote(prompt, safe='')
+
+
+def _arxiv_links(arxiv_id: str, title: str = '') -> str:
+    url = chat_url(arxiv_id, title)
     return (
         f'[arXiv:{arxiv_id}](https://arxiv.org/abs/{arxiv_id}) · '
-        f'[PDF](https://arxiv.org/pdf/{arxiv_id})'
+        f'[PDF](https://arxiv.org/pdf/{arxiv_id}) · '
+        f'<a href="{url}" target="_blank" rel="noopener">Chat 🤖</a>'
     )
 
 
@@ -131,7 +153,7 @@ def _slide(n: int, row: sqlite3.Row) -> list[str]:
         '',
         f'**Connection** — {row["connection"] or "—"}',
         '',
-        f'**Verdict: {verdict}** · {_arxiv_links(row["arxiv_id"])}',
+        f'**Verdict: {verdict}** · {_arxiv_links(row["arxiv_id"], row["title"])}',
         '',
         f'<sub>{row["title"]}</sub>',
         '',
