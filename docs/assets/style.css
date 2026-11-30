@@ -448,3 +448,7 @@ textarea#topics:focus {
     align-items: stretch;
   }
 }
+
+.chat-link { white-space: nowrap; }
+.chat-icon { display: inline-block; width: 1.1em; height: 1.1em; margin-right: 0.3em; vertical-align: -0.2em; background: url('duck-ai.svg') center / contain no-repeat; }
+.chat-link-wrap { margin-left: auto; padding-left: 0.5rem; }

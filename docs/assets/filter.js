@@ -894,6 +894,23 @@
       .replace(/"/g, '&quot;').replace(/'/g, '&#39;');
   }
 
+  // ── chat-link helpers ───────────────────────────────────────────────
+  function chatUrl(stone) {
+    var id = stone && stone.arxiv_id ? stone.arxiv_id : '';
+    var title = stone && stone.title ? stone.title : id;
+    var prompt =
+      'Please read the arXiv paper "' + title + '" (https://arxiv.org/abs/' + id + ' ; PDF: https://arxiv.org/pdf/' + id + ').\n\n' +
+      '1. Summary: write a short, neutral summary (one paragraph) of what the paper does.\n' +
+      '2. Claims: list every claim the paper makes as a numbered list. Phrase each as "The authors claim ...". Do not say whether a claim is true, strong, weak, novel or important.\n' +
+      'Be as non-judgmental as possible: no praise, no criticism, no assessment of quality or significance. Only note when something is unclear in the text itself.\n' +
+      '3. Finish by asking me: "Do you have any questions about this paper?"';
+    return 'https://duckduckgo.com/?ia=chat&q=' + encodeURIComponent(prompt);
+  }
+
+  function chatLinkHtml(stone) {
+    return '<a class="chat-link" href="' + escapeHtml(chatUrl(stone)) + '" target="_blank" rel="noopener"><span class="chat-icon" aria-hidden="true"></span>Chat</a>';
+  }
+
   /* Author names arrive straight out of the .bbl, so a fair number still wear
      their TeX accents: \'Alvaro, Mois\es, {\o}. Strip the markup down to the
      bare letter — an unaccented A beats a stray backslash in a column this
@@ -4602,7 +4619,8 @@
       tooltip.innerHTML =
         '<div class="tt-value">' + (val === 'null' ? '—' : parseFloat(val).toFixed(2)) + '</div>' +
         '<div class="tt-title">' + escapeHtml(stone.title) + '</div>' +
-        '<div class="tt-row"><a href="' + stone.abs_url + '" target="_blank" rel="noopener">open on arXiv →</a></div>' +
+        '<div class="tt-row"><a href="' + stone.abs_url + '" target="_blank" rel="noopener">open on arXiv →</a> · ' +
+          chatLinkHtml(stone) + '</div>' +
         '<div class="tt-pin-hint">' + (isPinned ? 'pinned — click the cell again to release' : 'click to pin') + '</div>';
       // pointer-events only while pinned, so an unpinned tooltip never eats hovers
       tooltip.classList.toggle('pinned', !!isPinned);
@@ -4796,7 +4814,8 @@
         '” (' + match.cosine.toFixed(2) + ')</div>';
     }
     if (stone.abs_url) {
-      out += '<div><a href="' + stone.abs_url + '" target="_blank" rel="noopener">open on arXiv →</a></div>';
+      out += '<div><a href="' + stone.abs_url + '" target="_blank" rel="noopener">open on arXiv →</a> · ' +
+        chatLinkHtml(stone) + '</div>';
     }
     return out;
   }
@@ -5020,6 +5039,7 @@
           '<span class="seam">' + (i + 1) + '</span>' +
           '<h3><a href="' + escapeHtml(s.abs_url || '#') + '" target="_blank" rel="noopener">' +
             escapeHtml(s.title || s.arxiv_id) + '</a></h3>' +
+          '<span class="chat-link-wrap">' + chatLinkHtml(s) + '</span>' +
         '</div>' +
         '<p class="verdict">' + bandChipHtml(it.band) + '</p>' +
         '<p class="grade">' + prov + '</p>' +
