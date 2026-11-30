@@ -22,6 +22,7 @@ test('actionsHtml replaces Summarize with a new-tab Chat link', () => {
   assert.ok(html.includes('pa-chat'));
   assert.ok(html.includes('chat-icon'));
   assert.ok(html.includes('target="_blank"'));
+  assert.ok(!html.includes('🤖'));
   assert.ok(!html.includes('pa-summarize'));
   assert.ok(!html.includes('Summarize'));
 });
