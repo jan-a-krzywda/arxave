@@ -286,6 +286,12 @@ export function shortTitle(raw, max = NUDGE_TITLE_MAX) {
   return kept.replace(/[,.;:]+$/, '') + '…';
 }
 
+export function wordsChip(text, max = 24) {
+  const words = cacheKeyText(text);
+  if (!words) return null;
+  return { label: shortTitle(words, max), title: words };
+}
+
 /**
  * The nudge chips, more first, then less: `[{ sign, id, label, title }]`.
  * `titleOf` is a function (id → full title) so the page can look in tonight's
@@ -486,6 +492,7 @@ export function mount(body, ctx) {
   const expandedParents = new Set();
   const expandedLeaves = new Set();
   let touchKey = vectors.length ? cacheKeyText(state.text) : '';
+  let embeddedText = vectors.length ? cacheKeyText(state.text) : '';
   let textTimer = 0;
   let textGen = 0;
   let emitTimer = 0;
@@ -628,7 +635,9 @@ export function mount(body, ctx) {
     if (!words) {
       state.touchstones = [];
       touchKey = '';
+      embeddedText = '';
       note('');
+      renderChips();
       publish();
       return true;
     }
@@ -647,7 +656,9 @@ export function mount(body, ctx) {
       if (gen !== textGen) return false;  // the reader typed again while it was out
       state.touchstones = [corpusSpace(vec, ctx.corpus)];
       touchKey = words;
+      embeddedText = words;
       note('Ranked by your words.');
+      renderChips();
       publish();                          // re-rank on the new vectors
       return true;
     } catch (err) {
@@ -805,7 +816,14 @@ export function mount(body, ctx) {
 
   function renderChips() {
     const chips = chipsFromSetting(topics, state.setting);
-    chipsEl.innerHTML = chips.map((chip) =>
+    const words = wordsChip(embeddedText);
+    const wordsHtml = words && state.touchstones.length
+      ? '<button type="button" class="cave-tchip cave-tchip--words" data-words-off ' +
+        'title="' + escapeHtml(words.title) + '" aria-label="Remove filter: your words: ' +
+        escapeHtml(words.title) + '">✎ ' + escapeHtml(words.label) +
+        '<span aria-hidden="true">×</span></button>'
+      : '';
+    chipsEl.innerHTML = wordsHtml + chips.map((chip) =>
       '<button type="button" class="cave-tchip" data-drop="' + chip.scope + ':' + escapeHtml(chip.id) +
         '" aria-label="Remove filter: ' + escapeHtml(chip.label) + ' ' + CHOICE_LABEL[chip.choice] + '">' +
         escapeHtml(chip.label) + ' · ' + CHOICE_LABEL[chip.choice] +
@@ -960,6 +978,18 @@ export function mount(body, ctx) {
   });
 
   chipsEl.addEventListener('click', (event) => {
+    if (event.target.closest('[data-words-off]')) {
+      textEl.value = '';
+      state.text = '';
+      textGen += 1;
+      state.touchstones = [];
+      touchKey = '';
+      embeddedText = '';
+      note('');
+      renderChips();
+      publish();
+      return;
+    }
     if (event.target.closest('[data-ml4q-off]')) {
       setMl4q(false);
       return;
@@ -1062,7 +1092,9 @@ export function mount(body, ctx) {
       /* The same collapsed phrase `embedNow` would have keyed on, so a later
          press in the box sees the words as already embedded. */
       touchKey = cacheKeyText(launch.phrase);
+      embeddedText = cacheKeyText(launch.phrase);
       note('Ranked by your words.');
+      renderChips();
       publish();
     }
     continueBtn.click();
