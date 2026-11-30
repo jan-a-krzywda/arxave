@@ -9104,5 +9104,493 @@
   "model": "gemini-3.7-flash",
   "shape": 5,
   "depth": "full"
+ },
+ "2611.36468": {
+  "fields": {
+   "kind": "new method",
+   "result": "Mapping a single electron spin onto the optical phase of a single-rail photonic qubit achieves a spin-phase information transfer fidelity of $95.8\\pm 2.1\\%$ ($97.7\\pm 1.3\\%$ for delay $T > 1\\text{ ns}$).",
+   "question": "Can the state of a semiconductor quantum dot spin be mapped directly onto the optical phase of a single-rail photonic qubit instead of its polarization or time bin?",
+   "prior": "",
+   "limits": "Low Voigt magnetic field ($B \\leq 60\\text{ mT}$); degraded at short delays ($T \\leq 1\\text{ ns}$) due to wavepacket overlap and Ramsey interference, and at high fields by emission-induced dephasing.",
+   "tools": [
+    "InGaAs quantum dot in GaAs/AlAs micropillar cavity",
+    "4 K cryostat with in-plane electromagnet",
+    "cross-polarized resonant coherent excitation",
+    "unbalanced Mach-Zehnder interferometer",
+    "superconducting nanowire single-photon detectors"
+   ],
+   "figure": "S0.F3",
+   "figure_url": "https://arxiv.org/html/2611.36468v1/fig3.svg",
+   "figure_caption": "Figure 3 : Spin-phase transfer in Merkulov-type measurement. Vacuum–one-photon interference visibility $V_{0}$ between two photonic wavepackets coherently generated with varied temporal delay $T$ . In different panels, the spin-state dynamics is varied by changing the in-plane magnetic field $B=0$ , $20$ , $40$ , and $60\\,\\mathrm{mT}$ . Assuming initialized spin dynamics, the dashed lines represent theoretical spin evolution $\\left|\\langle\\hat{S}_{z}(T)\\hat{S}_{z}(0)\\rangle\\right|$ described by the Merkulov model [ 36 ] .",
+   "figure_gloss": "Vacuum–one-photon interference visibility $V_{0}$ versus pulse delay $T$ for various in-plane magnetic fields $B$, showing Larmor precession damped by Overhauser-field dephasing.",
+   "code": ""
+  },
+  "seen": "2026-11-30",
+  "model": "gemini-3.7-flash",
+  "shape": 5,
+  "depth": "full"
+ },
+ "2611.36901": {
+  "fields": {
+   "kind": "new result",
+   "result": "Realized gate-defined double quantum dots in CaZrO$_3$/KTaO$_3$(100) tuned down to $(N_{\\mathrm{L}}, N_{\\mathrm{R}}) = (0,0)$ and through $(1,1)$, $(2,0)$, and $(0,2)$ single-electron configurations.",
+   "question": "Can independent, gate-tunable double quantum dots in the few-electron limit be defined at complex oxide interfaces despite non-local gating effects?",
+   "prior": "Oxide quantum dot devices were restricted to single dots because non-local gating in sketched LaAlO$_3$/SrTiO$_3$ depleted leads alongside islands.",
+   "limits": "Weak interdot coupling prevents resolving honeycomb interdot segments; requires 50 mK and an out-of-plane magnetic field of 12 T for the low-occupation stability map.",
+   "tools": [
+    "c-AFM lithography",
+    "pulsed laser deposition",
+    "reactive ion etching",
+    "dilution refrigerator transport spectroscopy"
+   ],
+   "figure": "S0.F4",
+   "figure_url": "https://arxiv.org/html/2611.36901v1/Fig-4_DQD_stability_v6.png",
+   "figure_caption": "Figure 4: Gate stability measurement from Device D2. (a),(b) Schematic of a written device: two islands, QD L and QD R , between the source and drain leads, and a side gate (V sg ) closer to QD L and a global back gate is connected to the backside of KTO. (c) Charge stability diagram: $dG/dV_{\\mathrm{SG}}$ as a function of the side-gate voltage $V_{\\mathrm{SG}}$ and the back-gate voltage $V_{\\mathrm{BG}}$ . (d) Constant-interaction fit to the charge stability diagram in (c). Open circles are points from the experimental data; solid lines are straight-line fits to the QD L (orange) and QD R (green) transitions, and dashed lines continue the outermost fitted lines at their mean spacing. Labels give $(N_{\\mathrm{L}},N_{\\mathrm{R}})$ .",
+   "figure_gloss": "Charge stability diagram of differential conductance $dG/dV_{\\mathrm{SG}}$ versus side-gate voltage $V_{\\mathrm{SG}}$ and back-gate voltage $V_{\\mathrm{BG}}$, showing independent loading of each dot from $(0,0)$ up to $(2,2)$.",
+   "code": ""
+  },
+  "seen": "2026-11-30",
+  "model": "gemini-3.7-flash",
+  "shape": 5,
+  "depth": "full"
+ },
+ "2611.35403": {
+  "fields": {
+   "kind": "theory",
+   "result": "Displacing silicon double quantum dots produces separation-induced spin-hot spots with rates spanning six orders of magnitude down to $\\Gamma \\sim 10^3\\text{ s}^{-1}$ (millisecond lifetimes), while opening a hot-spot-free window at $1.8 \\lesssim B_{\\text{in}} \\lesssim 3.8\\text{ T}$.",
+   "question": "How does spatial displacement between two coupled silicon quantum dots modify acoustic-phonon-mediated spin-relaxation hot spots under combined in-plane and out-of-plane magnetic fields?",
+   "prior": "",
+   "limits": "Single-valley effective-mass model; neglects valley splitting and spin-valley mixing; neglects charge noise and hyperfine interactions; assumes zero-temperature acoustic-phonon emission only.",
+   "tools": [
+    "finite-element numerical diagonalization",
+    "effective-mass Hamiltonian with Rashba and linear Dresselhaus spin-orbit coupling",
+    "acoustic-phonon deformation potential theory",
+    "Fermi golden rule"
+   ],
+   "figure": "S4.F5",
+   "figure_url": "https://arxiv.org/html/2611.35403v1/fig4.png",
+   "figure_caption": "Figure 5: (Color online) (a) Rates $\\Gamma N1$ versus strength of in-plane field $B_{\\mbox{\\scriptsize in}}$ in a double QD of $\\ell_{0}$ = 25 nm separated at $y_{0}$ = 60 nm from the origin. In addition to the two spin-hot spots at 4.1 T and 4.3 T, two additional hot spots at lower 0.5 and 1.2 T appear. The corresponding avoided-crossings of the bands can be seen in (b). Probability densities of ground states at different values of $B_{\\mbox{\\scriptsize in}}$ , noted in the figure, are shown in the insets. We chose $B_{z}$ = 0.2 T.",
+   "figure_gloss": "Acoustic-phonon-mediated spin-relaxation rates $\\Gamma_{N1}$ as functions of in-plane magnetic field $B_{\\text{in}}$ for double dots displaced by $y_0 = 60\\text{ nm}$. Avoided level crossings generate low-field hot spots near $0.5$ and $1.2\\text{ T}$ and high-field hot spots near $4.1$ and $4.3\\text{ T}$, with lifetimes reaching the millisecond scale.",
+   "code": ""
+  },
+  "seen": "2026-11-30",
+  "model": "gemini-3.7-flash",
+  "shape": 5,
+  "depth": "full"
+ },
+ "2611.36029": {
+  "fields": {
+   "kind": "theory",
+   "result": "Bosonic chiral edge states in two complex-conjugate Hofstadter arrays yield single-qubit process fidelities between 98.8% and 99.99% and a two-qubit controlled-phase gate process fidelity of 82.0%. Error is over 97% leakage out of the computational subspace, giving conditional gate fidelities above 99.99% for single qubits and 98.6% for two qubits.",
+   "question": "Can a topologically protected quantum spin Hall analog qubit and a universal gate set be engineered in an artificial superconducting metamaterial?",
+   "prior": "",
+   "limits": "Numerical simulations only. Controlled-Z gate process fidelity drops to 61.6% when resonator loss is included; readout and heralded erasure schemes not simulated.",
+   "tools": [
+    "Hofstadter model",
+    "superconducting resonator arrays",
+    "Nelder-Mead optimization",
+    "Covariance Matrix Adaptation Evolution Strategy (CMA-ES)",
+    "density-density nonlinear coupling"
+   ],
+   "figure": "S4.F7",
+   "figure_url": "https://arxiv.org/html/2611.36029v1/Fig6_disorder_v1.svg",
+   "figure_caption": "Figure 7: Effect of coupling disorder on the three single-qubit gates, against the scattering parameter $x$ of Eq. ( 30 ). Faint symbols are individual realizations, with the symbol shape indicating $\\delta$ ; solid lines are the median and the shaded bands the range between the tenth and ninetieth percentiles, both taken over all realizations falling in logarithmic bins of $x$ . Colors denote the gate: $X$ in red, $T$ in blue and $H$ in purple. (a) Deviation of the process fidelity from unity, $1-F_{\\rm pro}$ . (b) Leakage out of the computational subspace. (c) Arrival time of the wave packet, measured relative to the clean-system measurement time $T_{M}$ of the corresponding gate.",
+   "figure_gloss": "Process fidelity error $1-F_{\\rm pro}$, subspace leakage, and arrival time shift relative to clean-system measurement time $T_M$ plotted against the disorder scattering parameter $x$ for single-qubit gates $X$, $T$, and $H$.",
+   "code": ""
+  },
+  "seen": "2026-11-30",
+  "model": "gemini-3.7-flash",
+  "shape": 5,
+  "depth": "full"
+ },
+ "2611.37015": {
+  "fields": {
+   "kind": "new result",
+   "result": "Heralded entanglement between a single ${}^{40}\\mathrm{Ca}^{+}$ ion and a remote ${}^{87}\\mathrm{Rb}$ atomic ensemble across 4 m achieves state fidelity $\\mathcal{F}=75.0\\pm 4.1\\%$ at rate $0.03\\text{ s}^{-1}$.",
+   "question": "Can heralded entanglement mediated by photon interference be established between heterogeneous trapped-ion and atomic-ensemble quantum network nodes?",
+   "prior": "",
+   "limits": "180 recorded heralded events; 40 ns coincidence acceptance window; infidelity dominated by read noise during atomic quantum memory retrieval and input spin-photon entangled state infidelities.",
+   "tools": [
+    "trapped single ${}^{40}\\mathrm{Ca}^{+}$ ion",
+    "${}^{87}\\mathrm{Rb}$ atomic ensemble",
+    "difference-frequency sum-frequency generation (SFG) in PPLN waveguides",
+    "photonic wavepacket envelope shaping",
+    "dual-color Bell-state measurement"
+   ],
+   "figure": "S0.F4",
+   "figure_url": "https://arxiv.org/html/2611.37015v1/Fig4.svg",
+   "figure_caption": "Figure 4: Heralded ion-atom entanglement. a, b , Reconstructed density matrices of the ion-photon entangled state of the ${}^{40}\\mathrm{Ca}^{+}$ ion and the atom-photon entangled state of the ${}^{87}\\mathrm{Rb}$ atomic ensemble after quantum frequency conversion of the signal photon, respectively. In both cases, photon-state measurements are performed at the central Bell-state measurement (BSM) station. c , Measurement results of correlations in three bases $XX$ , $YY$ and $ZZ$ used to determine the fidelity of the heralded ion–atom entangled state. A total of $180$ heralded entanglement events were recorded. d , Ion-atom entanglement fidelity as a function of the maximally allowed arrival-time difference between the $H$ - and $V$ -polarized photons, $\\max(|t_{H}-t_{V}|)$ . The fidelity remains consistent within statistical uncertainties across the investigated ranges.",
+   "figure_gloss": "Measured two-qubit correlation values across $XX$, $YY$, and $ZZ$ bases, along with state fidelity plotted against maximum detector click time difference $\\max(|t_{H}-t_{V}|)$.",
+   "code": ""
+  },
+  "seen": "2026-11-30",
+  "model": "gemini-3.7-flash",
+  "shape": 5,
+  "depth": "full"
+ },
+ "2611.35814": {
+  "fields": {
+   "kind": "new method",
+   "result": "Teleports an arbitrary $k$-qubit physical state directly into any $[[n,k,d]]$ stabilizer logical register using exactly $k$ ebits and $2k$ classical bits with unit fidelity across all $4^k$ measurement outcomes. For the $[[8,3,3]]$ code, logical infidelity scales as $27.2\\,p^2$, $27\\,p^2$, and $6.6\\,\\gamma^2$ under depolarizing, dephasing, and amplitude-damping noise, with break-even error rate $p^* \\approx 0.20$.",
+   "question": "Can arbitrary multi-qubit physical states be teleported directly into multi-qubit stabilizer-encoded logical states using the theoretical minimum entanglement while preserving single-qubit error correction?",
+   "prior": "",
+   "limits": "Evaluated assuming ideal encoding, ideal syndrome extraction, and ideal recovery; circuit-level fault tolerance is unmodeled. Photonic distance extension assumes independent links and a specific noise model with $10\\text{ ms}$ memory coherence.",
+   "tools": [
+    "Clifford tableau encoder",
+    "[[8,3,3]] non-degenerate stabilizer code",
+    "logical Pauli frame tracking",
+    "exact density-matrix simulations"
+   ],
+   "figure": "S4.F7",
+   "figure_url": "https://arxiv.org/html/2611.35814v1/fig5_noise.svg",
+   "figure_caption": "Figure 7: Logical infidelity of a three-qubit register under (a) depolarizing, (b) dephasing and (c) amplitude-damping noise on every stored qubit, followed by syndrome extraction and minimum-weight correction. The lower panels show the infidelity of each alternative divided by that of the $[[8,3,3]]$ register; values above one mean that the $[[8,3,3]]$ register is better. For Pauli noise the curves follow from a complete enumeration of all Pauli errors; for amplitude damping each point is obtained by exact density-matrix propagation at the given $\\gamma$ .",
+   "figure_gloss": "Logical infidelity of a three-qubit register as a function of physical error rate under depolarizing, dephasing, and amplitude-damping noise, comparing the $[[8,3,3]]$ code against three blocks of $[[5,1,3]]$, $[[7,1,3]]$, $[[9,1,3]]$, and unencoded physical qubits.",
+   "code": "https://github.com/Anjum147/logical-teleportation-833"
+  },
+  "seen": "2026-11-30",
+  "model": "gemini-3.7-flash",
+  "shape": 5,
+  "depth": "full"
+ },
+ "2611.36772": {
+  "fields": {
+   "kind": "new method",
+   "result": "Two-photon stimulated Raman transition achieves universal $SU(2K+1)$ control over an angular momentum manifold using as few as two optical fields, requiring total electronic spin $J \\geq 1$. Demonstrates logical single-qubit gates with infidelities on the order of $10^{-3}$ limited by photon scattering.",
+   "question": "Can universal qudit control be achieved across an arbitrary-dimension atomic angular momentum manifold without spectrally resolving individual Zeeman sublevel transitions?",
+   "prior": "Existing qudit control schemes break spectral degeneracy via spectrally resolved transitions (Givens rotations) or combine collective drives with auxiliary symmetry-breaking fields.",
+   "limits": "Numerical demonstration. Assumes $J \\geq 1$ and a weak magnetic field such that quadratic Zeeman shifts are negligible and linear splittings are much smaller than laser detuning. Infidelities bounded by photon scattering.",
+   "tools": [
+    "phase-modulated two-photon stimulated Raman transition",
+    "spherical tensor operator (STO) decomposition",
+    "optimal control theory",
+    "generalized Mølmer-Sørensen interaction"
+   ],
+   "figure": "S2.F4",
+   "figure_url": "https://arxiv.org/html/2611.36772v1/Paper_Circuit_Diagram_Updated.svg",
+   "figure_caption": "Figure 4: Two-qudit gate synthesis using universal control and a generalized MS interaction. (a) $N$ repetitions of single-qudit operations $U_{N}$ interleaved with generalized MS interaction $U_{\\text{MS}}(\\Phi)_{N}$ synthesize an arbitrary two-qudit unitary $U\\in SU(d^{2})$ . (b) Logical $R^{L}_{ZZ}(\\theta)$ gate. Single-qudit operations $U$ map $\\ket{\\bar{0}}\\mapsto\\ket{e_{i}}$ and $\\ket{\\bar{1}}\\mapsto\\ket{e_{-i}}$ , where $\\ket{e_{\\pm i}}$ are eigenstates of the AM operator $\\xi$ with eigenvalues $\\pm\\lambda_{i}$ . The MS interaction $U_{\\text{MS}}(\\Phi=\\theta/4\\lambda_{i}^{2})=\\exp({i\\Phi\\Xi^{2}})$ is then applied to yield the logical $Z$ rotation $\\theta$ , and $U^{\\dagger}$ inverts the map. Inset: phase-space trajectories of the motional mode for each eigenstate of $\\Xi=\\xi\\otimes I+I\\otimes\\xi$ . The pair $\\ket{e_{\\pm i}e_{\\pm i}}$ follows opposite loops (red and blue) that return to the origin after a gate duration of $t=\\sqrt{\\theta\\pi}/\\sqrt{2}\\eta\\lambda_{i}$ .",
+   "figure_gloss": "Gate synthesis protocol and phase-space trajectories for two-qudit gates. Interleaving single-qudit unitaries with generalized Mølmer-Sørensen interactions yields universal two-qudit control, including a native logical $R_{ZZ}^L(\\theta)$ rotation via closed motional loops.",
+   "code": ""
+  },
+  "seen": "2026-11-30",
+  "model": "gemini-3.7-flash",
+  "shape": 5,
+  "depth": "full"
+ },
+ "2611.36847": {
+  "fields": {
+   "kind": "new method",
+   "result": "Decomposes two-qubit gate benchmarking into four 4-dimensional KAK subspaces using only local twirling, correcting echo fidelity by $r_{\\mathrm{hybrid}} = r_{\\mathrm{echo}} + \\hat{\\delta}_x^2 + \\hat{\\delta}_y^2 + \\hat{\\delta}_z^2$ with error $O(\\epsilon^3 + \\epsilon\\kappa + \\kappa^2)$.",
+   "question": "How can arbitrary, non-Clifford two-qubit quantum gates be characterized robustly against state preparation and measurement errors without demanding multi-qubit entangling auxiliary gates?",
+   "prior": "",
+   "limits": "Assumes noise is diagonalizable, auxiliary single-qubit gates are ideal, Cartan phase fit rank is 3 with residual RMS $\\le 0.02$ rad, and error scale $\\epsilon, \\kappa \\ll 1$. Evaluated via numerical simulations.",
+   "tools": [
+    "KAK (Cartan) decomposition",
+    "subspace spectral quantum tomography",
+    "sector echo circuits",
+    "local Pauli twirling"
+   ],
+   "figure": "A4.F7",
+   "figure_url": "https://arxave.com/figures/2611.36847-A4.F7.svg",
+   "figure_caption": "((a)) K=8",
+   "figure_gloss": "Signed fidelity estimation error $\\hat{r}-r$ as a function of target gate infidelity across sequence lengths $K$. Shows the reduction in systematic bias achieved by the hybrid correction $r_{\\mathrm{hybrid}}$ relative to uncorrected echo benchmarking $r_{\\mathrm{echo}}$.",
+   "code": ""
+  },
+  "seen": "2026-11-30",
+  "model": "gemini-3.7-flash",
+  "shape": 5,
+  "depth": "full"
+ },
+ "2611.36277": {
+  "fields": {
+   "kind": "new method",
+   "result": "Establishes a Lean-proved linking theorem and an executable validator (OracqVerify) that transfers correctness proofs from an open quantum program to independently bound implementations, maintaining error bounds such as 0.02 relative to finite quadrature across alternative Hamiltonian simulation bindings.",
+   "question": "How can correctness proofs for open oracle-based quantum programs be formally preserved and transferred when oracle implementations are linked late?",
+   "prior": "",
+   "limits": "Implementations must satisfy declared public matrix contracts and strictly return private workspace wires to zero; program equivalence rewrites cannot be performed inside the caller without separate proofs.",
+   "tools": [
+    "Lean proof assistant",
+    "Oracq register-level IR (RIR)",
+    "OracqVerify validator",
+    "Rational interval arithmetic",
+    "Block-encoding error analysis"
+   ],
+   "figure": "",
+   "figure_url": "",
+   "figure_caption": "",
+   "figure_gloss": "",
+   "code": ""
+  },
+  "seen": "2026-11-30",
+  "model": "gemini-3.7-flash",
+  "shape": 5,
+  "depth": "full"
+ },
+ "2611.36465": {
+  "fields": {
+   "kind": "theory",
+   "result": "Worst-case non-Gaussian gate counts for exact synthesis are $\\Theta(\\sqrt{D})$ for pure states and $\\Theta(D)$ for unitaries, where $D=2^n$ for $n$ fermionic modes or $D=2^q$ for $q$ bosonic dual-rail qubits.",
+   "question": "What is the optimal non-Gaussian gate cost for exact pure state preparation and unitary synthesis in fermionic and bosonic systems when Gaussian operations are free?",
+   "prior": "",
+   "limits": "Holds for any bounded-support non-Gaussian gate preserving fermion parity or photon number; lower bounds apply to almost every target and coherent circuits require exponential ancillary mode width $\\Omega(D)$ to attain optimal gate count.",
+   "tools": [
+    "single-particle encoding",
+    "free passive Gaussian unitaries",
+    "Schmidt decomposition",
+    "dimension-counting argument"
+   ],
+   "figure": "S1.F1",
+   "figure_url": "https://arxiv.org/html/2611.36465v1/encoding.svg",
+   "figure_caption": "Figure 1: Optimal fermionic and bosonic unitary synthesis via single-particle encoding. The dashed arrow across the river shows the target action of an arbitrary non-Gaussian unitary $U$ on the data register. We encode each input basis state $\\lvert x\\rangle$ as a single particle in the corresponding mode $\\lvert e_{x}\\rangle$ . The interferometer on the bridge implements the target action on the encoded system as a free Gaussian unitary $\\Gamma(U)$ . The two arrows over the mountains represent encoding $E$ and decoding $E^{\\dagger}$ , which together carry the entire non-Gaussian resource cost.",
+   "figure_gloss": "The target unitary $U$ is implemented by encoding each basis state $\\lvert x\\rangle$ as a single particle in mode $\\lvert e_x\\rangle$, executing $U$ on the encoded register via a free passive Gaussian interferometer $\\Gamma(U)$, and decoding.",
+   "code": ""
+  },
+  "seen": "2026-11-30",
+  "model": "gemini-3.7-flash",
+  "shape": 5,
+  "depth": "full"
+ },
+ "2611.37161": {
+  "fields": {
+   "kind": "new method",
+   "result": "Developed modular QUBO-solving framework on gate-based quantum architectures, providing explicit circuit-construction formulas across three basis sets and demonstrating superior parameter initialization via neural networks compared to standard initialization.",
+   "question": "How to systematically construct quantum circuits and optimize variational parameters for QUBO problems on NISQ gate architectures?",
+   "prior": "",
+   "limits": "NISQ-era conditions with noisy gates and small qubit counts.",
+   "tools": [
+    "Quadratic Unconstrained Binary Optimization (QUBO)",
+    "variational quantum algorithms",
+    "trotterized quantum annealing",
+    "neural network parameter initialization"
+   ],
+   "figure": "",
+   "figure_url": "",
+   "figure_caption": "",
+   "figure_gloss": "",
+   "code": ""
+  },
+  "seen": "2026-11-30",
+  "model": "gemini-3.7-flash",
+  "shape": 5,
+  "depth": "abstract"
+ },
+ "2611.36168": {
+  "fields": {
+   "kind": "new method",
+   "result": "Multi-qubit spin correlators $\\langle\\sigma_a^z\\sigma_b^z\\rangle$ analytically map to common neighbor counts $|N(a)\\cap N(b)|$, yielding counts of four-cycles $C_4$ and bipartite subgraphs $K_{2,m}$. Noisy AerSimulator runs on $K_{2,3}$ state recover $|N(0)\\cap N(1)| = 3.06$ (exact: 3, yielding $N_{C_4}(0,1)=3$) and $|N(2)\\cap N(3)| = 1.22$ (yielding $N_{C_4}(2,3)=1$).",
+   "question": "How can quantum graph states represent weighted multipartite graphs and encode their structural properties into measurable quantum correlators?",
+   "prior": "",
+   "limits": "Demonstrated for unweighted edges $\\phi_{ij} = \\pi/4$ and initial state $\\theta_k = 0$. Tested via classical circuit simulation including readout error $\\sim 10^{-2}$, Pauli-$X$ error $10^{-4}$, and CNOT error $10^{-2}$.",
+   "tools": [
+    "$RXX(\\phi)$ entanglement gates",
+    "single-qubit $RY(\\theta)$ and $RZ(\\alpha)$ rotations",
+    "Ising-evolved quantum graph states",
+    "AerSimulator noise model"
+   ],
+   "figure": "S4.F2",
+   "figure_url": "https://arxave.com/figures/2611.36168-S4.F2.svg",
+   "figure_caption": "Figure 2 : Quantum protocol for preparation of quantum state corresponding to the complete bipartite graph $K_{2,3}$ . Gates $RY(\\theta_{i})$ , $RZ(\\alpha_{i})$ are used for preparation of the initial state, action of $RXX_{ij}(\\phi_{ij})$ gates encode the edges of the graph.",
+   "figure_gloss": "Quantum circuit schematic preparing the graph state for complete bipartite graph $K_{2,3}$ using single-qubit $RY$ and $RZ$ rotations followed by six two-qubit $RXX$ gates across partitions.",
+   "code": ""
+  },
+  "seen": "2026-11-30",
+  "model": "gemini-3.7-flash",
+  "shape": 5,
+  "depth": "full"
+ },
+ "2611.36787": {
+  "fields": {
+   "kind": "new method",
+   "result": "Autonomous central control agent powered by an LLM executed recurrent calibration across a $^{87}$Rb Rydberg processor over a 90-day deployment across more than 850 experimental engagements.",
+   "question": "Can an LLM agent orchestrate autonomous recurrent calibration and instrument coordination across a heterogeneous neutral-atom quantum processor under deterministic safety constraints?",
+   "prior": "",
+   "limits": "Requires human experimentalist oversight for goal definition and anomalies outside documented procedures; operations are restricted by hardcoded deterministic actuator and scan limits.",
+   "tools": [
+    "LLM agent",
+    "labscript control stack",
+    "modular Skill library",
+    "deterministic safety runners",
+    "$^{87}$Rb Rydberg neutral-atom processor"
+   ],
+   "figure": "S0.F3",
+   "figure_url": "https://arxiv.org/html/2611.36787v1/fig3_results.svg",
+   "figure_caption": "Figure 3: Representative results from the five experimental calibration Skills and the verdicts recorded over the deployment. (a) The columns correspond to clock-state preparation, single-qubit gates, Rydberg beam alignment, Rydberg excitation, and the two-qubit gate. The upper validation row shows the state-preparation survival rate, randomized-benchmarking decay, light-shift Ramsey fringe, resonance scan, and symmetric-stabilizer decay; the lower calibration row shows the Raman spectrum, $\\pi/2$ repeat-pulse curve, row-summed light shift, Rydberg Rabi oscillation, and CZ-duration scan. Points are measured values and curves are fits; error bars, where shown, are $1\\sigma$ statistical uncertainties (Supplemental Material). The dashed line in the survival panel marks the predefined acceptance level. In the illustrated maintenance sequence, the next module is invoked only after the current validation satisfies its acceptance criterion. (b) Verdict classes of the 877 engagement records logged over the deployment, grouped as accepted, warning or inconclusive, failed, and not judged (definitions in the Supplemental Material).",
+   "figure_gloss": "Validation curves and deployment success rates for five autonomous calibration tasks: clock-state preparation, single-qubit Clifford randomized benchmarking, Rydberg beam alignment via light-shift profiles, Rydberg excitation scans, and two-qubit CZ gate optimization.",
+   "code": ""
+  },
+  "seen": "2026-11-30",
+  "model": "gemini-3.7-flash",
+  "shape": 5,
+  "depth": "full"
+ },
+ "2611.36028": {
+  "fields": {
+   "kind": "new method",
+   "result": "Sinking conditional $S/S^\\dagger$ corrections past compatible Clifford+$T$ operations cuts decoding-induced idle time by up to 79% and yields up to $1.18\\times$ speedup alone, or up to $1.32\\times$ when combined with speculative window decoding at distance $d=31$.",
+   "question": "How can post-$T$ circuit structure be leveraged in compilation and runtime scheduling to hide parallel QEC decoder latency without modifying decoder hardware?",
+   "prior": "Speculative window decoding (SWIPER, Patel et al. 2024) predicts boundary dependencies to return feedback in $\\tau_{w1}$, leaving expected stall $\\tau_D + 1.1\\tau_w$.",
+   "limits": "Evaluated on surface code distances $d=11$ to $d=31$; stall reduction diminishes at large $d$ where window latency $\\tau_w$ grows faster than gate-execution latency; circuits limited to Clifford+$T$ with max node memory 1536 GB.",
+   "tools": [
+    "qSink-compiler (Lattice Surgery Compiler extension)",
+    "qSink-fetcher FPGA preprocessor",
+    "gridsynth transpilation",
+    "parallel window decoding latency model"
+   ],
+   "figure": "S5.F6",
+   "figure_url": "https://arxiv.org/html/2611.36028v1/speedup_total_execution_time_and_actual_critical_path_idle_savings_bars.svg",
+   "figure_caption": "Fig. 6 : Critical-path decoding-induced idle-time reduction (reported as arithmetic mean) and end-to-end speedup relative to baseline liblsqecc across code distances for qSink , speculative window decoding (SWIPER), and their combination.",
+   "figure_gloss": "Mean reduction in critical-path decoding-induced idle time (left) and end-to-end execution speedup relative to baseline liblsqecc (right) across code distances $d \\in [11, 31]$ for qSink, speculative window decoding, and their combination.",
+   "code": "https://github.com/mach-research-lab/qsink-compiler"
+  },
+  "seen": "2026-11-30",
+  "model": "gemini-3.7-flash",
+  "shape": 5,
+  "depth": "full"
+ },
+ "2611.37295": {
+  "fields": {
+   "kind": "theory",
+   "result": "Two bosonic modes coupled only via a common dissipative bath achieve dark-state energy protection without external driving. Stored energy scales with charger photon number, reaching peak power scaling as $P_{\\max}\\propto\\bar{n}^{1.81}$ via a two-photon dissipation channel.",
+   "question": "Can dark-state protection against environmental dissipation be realized in a continuous-variable bosonic quantum battery using few modes?",
+   "prior": "",
+   "limits": "Zero-temperature Markovian reservoir limit ($\\bar{n}\\to 0$); requires low-$Q$ buffer decay rate $\\kappa\\gtrsim 5g$ or $\\kappa_u\\gg g_3$ to eliminate auxiliary modes.",
+   "tools": [
+    "Lindblad master equation",
+    "canonical-mode decomposition",
+    "adiabatic elimination",
+    "numerical simulation"
+   ],
+   "figure": "S5.F5",
+   "figure_url": "https://arxiv.org/html/2611.37295v1/charging_two_photon.svg",
+   "figure_caption": "Figure 5: Charging performance for a coherent-state charger under two-photon dissipation $\\gamma_{2}\\mathcal{D}[A^{2}]$ . (a) Stored energy $E_{B}(t)$ (dashed) and ergotropy $W_{B}(t)$ (solid, with markers) versus rescaled time $\\gamma_{2}t$ , for $\\bar{n}=2$ , $5$ , and $10$ . (b) Steady-state stored energy $E_{B}^{ss}$ (dashed) and ergotropy $W_{B}^{ss}$ (solid) versus $\\bar{n}$ . (c) Charging power $P(t)=dE_{B}/dt$ for the same three $\\bar{n}$ . (d) Peak power $P_{\\max}$ versus $\\bar{n}$ on a logarithmic scale; symbols are the numerical data and the line is a linear fit, $P_{\\max}\\propto\\bar{n}^{1.81}$ . Energies are in units of $\\hbar\\omega$ and powers in units of $\\hbar\\omega\\gamma_{2}$ .",
+   "figure_gloss": "Stored energy $E_B(t)$, ergotropy $W_B(t)$, and power $P(t)$ versus time $\\gamma_2 t$, plus peak power scaling $P_{\\max}\\propto\\bar{n}^{1.81}$ on a log-log plot under two-photon dissipation.",
+   "code": ""
+  },
+  "seen": "2026-11-30",
+  "model": "gemini-3.7-flash",
+  "shape": 5,
+  "depth": "full"
+ },
+ "2611.37178": {
+  "fields": {
+   "kind": "new result",
+   "result": "Unified three-particle sampling across bosonic, anyonic, and fermionic statistics with independent continuous tuning of exchange phase $\\phi\\in[0,\\pi]$ and indistinguishability $\\Gamma\\in[0,1]$. Classically reproducing the output distribution is proved intractable for generic indistinguishable anyons.",
+   "question": "Can quantum sampling be extended beyond bosonic statistics to a unified framework with continuously programmable particle-exchange statistics and indistinguishability?",
+   "prior": "",
+   "limits": "Demonstrated for three particles and Abelian anyonic exchange phases; relies on post-selected entanglement scheme to emulate exchange statistics.",
+   "tools": [
+    "programmable silicon photonic processor with >2000 components",
+    "entanglement-based statistics control architecture",
+    "reconfigurable unitary linear-optical networks",
+    "projection-resolved photon coincidence detection"
+   ],
+   "figure": "Sx4.F4",
+   "figure_url": "https://arxiv.org/html/2611.37178v1/Figure4.png",
+   "figure_caption": "Figure 4: Large-scale universal quantum particle sampling and statistical validation of fractional exchange statistics. a, Measured and ideal theoretical output probability distributions for three-particle sampling in a 24-dimensional Haar-random network at the ideal quantum limit ( $\\Gamma=1$ ), shown for a representative exchange phase $\\phi=\\pi/2$ . b, Statistical fidelity (blue) and total variation distance (TVD; orange) between the measured and theoretical probability distributions over 350 randomly generated sampling configurations spanning different network settings and exchange phases. The consistently high fidelities and low TVDs demonstrate robust sampling performance across a broad range of programmed configurations. c, Row-norm-estimator (RNE) validation of the target anyonic distribution at $\\phi=\\pi/4$ against the uniform-distribution hypothesis. d, Likelihood-ratio (LR) validation of the target anyonic distribution at $\\phi=\\pi/4$ against the fully distinguishable-particle hypothesis. e–g, Bayesian model comparisons of the target anyonic distribution at ( $\\phi=\\pi/4$ ) against, e , the bosonic distribution ( $\\phi=0$ ), f , the fermionic distribution ( $\\phi=\\pi$ ), and g , an alternative anyonic distribution at ( $\\phi=3\\pi/4$ ). For the tests in c – g , the experimental solid curve shows the pointwise median over Poisson-resampled and randomly permuted experimental realizations. The target-anyon dashed curve and the alternative-model solid curve show the corresponding pointwise median trajectories. The shaded experimental and alternative-model regions denote the pointwise $95\\%$ quantile intervals.",
+   "figure_gloss": "Output probability versus 2024 collisionless three-particle configurations in a 24-mode Haar-random network at $\\Gamma=1$. Measured counts match theoretical distributions across exchange phases $\\phi=0,\\pi/4,\\pi/2,3\\pi/4,\\pi$ and rule out alternative statistical hypotheses via likelihood ratios and Bayes factors.",
+   "code": ""
+  },
+  "seen": "2026-11-30",
+  "model": "gemini-3.7-flash",
+  "shape": 5,
+  "depth": "full"
+ },
+ "2611.36406": {
+  "fields": {
+   "kind": "theory",
+   "result": "Finite-time filtering combined with Lieb–Robinson localization reduces the sufficient Chebyshev expansion order for counterdiabatic driving from $K_{\\rm global} = \\mathcal{O}[(N/\\Delta)\\log(N/\\epsilon)]$ to $K_{\\rm local} = \\mathcal{O}[\\Delta^{-(d+1)}\\log^{d+1}(N/\\epsilon)]$.",
+   "question": "Can the spatial locality of Hamiltonians be leveraged to suppress Krylov-space operator growth and lower the expansion order required for counterdiabatic driving?",
+   "prior": "Nested-commutator and polynomial Chebyshev expansions required $K = \\mathcal{O}[(B/\\Delta)\\log(N/\\epsilon)]$, scaling extensively with bandwidth $B = \\mathcal{O}(N)$ as $K_{\\rm global} = \\mathcal{O}[(N/\\Delta)\\log(N/\\epsilon)]$ (Claeys et al. 2019, Takahashi et al. 2024).",
+   "limits": "Requires geometrically local Hamiltonians and a non-vanishing instantaneous spectral gap $\\Delta > 0$ along the entire driving path.",
+   "tools": [
+    "finite-time sinc filtering",
+    "Lieb–Robinson bounds",
+    "Chebyshev polynomial expansion",
+    "quasi-adiabatic continuation",
+    "Krylov complexity"
+   ],
+   "figure": "S0.F1",
+   "figure_url": "https://arxiv.org/html/2611.36406v1/lr_bare_combined_L12.svg",
+   "figure_caption": "Figure 1: Localized Chebyshev approximations for ground-state transport in the mixed-field Ising chain. (a) Final infidelity versus the number of odd Chebyshev terms $K$ for $L=12$ , comparing global and localized expansions of radius $R$ . (b) Minimum $K$ required to achieve $1-\\mathcal{F}\\leq 10^{-2}$ as a function of system size. All approximations are constructed directly for $1/\\omega$ , without finite-time filtering.",
+   "figure_gloss": "Ground-state infidelity versus number of odd Chebyshev terms $K$ (left) and minimum $K$ for infidelity $\\leq 10^{-2}$ versus chain length $L$ (right), contrasting the linear growth of global driving with the saturated order of localized driving.",
+   "code": ""
+  },
+  "seen": "2026-11-30",
+  "model": "gemini-3.7-flash",
+  "shape": 5,
+  "depth": "full"
+ },
+ "2611.35955": {
+  "fields": {
+   "kind": "new method",
+   "result": "Ground-state energies of nuclear shell-model Hamiltonians matched exact diagonalization for $^{48}$Ca (20 qubits), $^{28}$Si (24 qubits), and $^{60}$Zn (44 qubits) using quantum subspace sampling repaired by symmetry-constrained linear programming.",
+   "question": "Can sample-based Krylov quantum diagonalization (SqDRIFT) compute nuclear shell-model ground states on noisy superconducting hardware?",
+   "prior": "",
+   "limits": "Restricted to phenomenological effective two-body shell-model Hamiltonians. Classical projection of the Hamiltonian onto sampled bit strings forms the computational bottleneck.",
+   "tools": [
+    "ibm_basquecountry superconducting processor",
+    "SqDRIFT Krylov sampling",
+    "qDRIFT Hamiltonian simulation",
+    "symmetry-constrained configuration recovery via PuLP",
+    "Fire Opal error mitigation"
+   ],
+   "figure": "S4.F2",
+   "figure_url": "https://arxiv.org/html/2611.35955v1/three_isotopes-energies_vs_bs-errorbars-crte-qctrl.svg",
+   "figure_caption": "Figure 2: Approximate ground state energy $\\tilde{E}_{\\mathrm{gs}}$ for 48 Ca, 28 Si, and 60 Zn. Panels (a), (c), and (e) show the energies obtained using 10%, 20%, …, 100% of the (non-unique) determinants $\\mathcal{S}$ randomly sub-sampled, with replacement, from the bit strings distribution measured on ibm_basquecountry . Panels (b), (d), and (f) show $\\tilde{E}_{\\mathrm{gs}}$ as a function of subspace dimension corresponding to the sub-sampled bit strings. Different markers indicate different bit string acquisition stages with varying amounts of additional classical post-processing similarly to Figure 1 . Each data point corresponds to an average of 10 different sub-samplings instances. Shaded areas and error bars show the standard deviation over these. The horizontal black lines indicate the exact energies of the ground $E_{\\mathrm{gs}}$ and the first excited $E_{\\mathrm{1ex}}$ states, and the gray area shows half of the energy gap used in ( 14 ); for 48 Ca, $E_{\\mathrm{1ex}}=-72.13753$ MeV is much higher than $\\tilde{E}_{\\mathrm{gs}}$ and therefore is not shown.",
+   "figure_gloss": "Approximate ground-state energy versus percentage of sampled bit strings for $^{48}$Ca, $^{28}$Si, and $^{60}$Zn, showing convergence toward the exact diagonalization energy as configuration recovery and symmetry extensions are included.",
+   "code": ""
+  },
+  "seen": "2026-11-30",
+  "model": "gemini-3.7-flash",
+  "shape": 5,
+  "depth": "full"
+ },
+ "2611.36879": {
+  "fields": {
+   "kind": "new result",
+   "result": "The 4D toric code retains self-correction under arbitrary weak local perturbations $\\|V\\|_{\\rm loc} \\leq \\epsilon_0$ throughout a uniform low-temperature region $T \\leq T_0$ down to $T=0$. Stored logical information survives under quasi-local thermal dynamics for memory times scaling as $e^{\\Omega(L)}$.",
+   "question": "Can a self-correcting quantum memory exist in thermal equilibrium beyond idealized, exactly solvable Hamiltonians when subjected to generic weak local perturbations?",
+   "prior": "Expansion around ideal thermal states worked only for $\\epsilon \\lesssim e^{-c\\Delta/T}$, and thermal averaging reached only $\\epsilon \\lesssim T$, both failing as $T \\to 0$.",
+   "limits": "Applies to local stabilizer codes with locally erasable excitations and locally invisible logical information ($1 \\leq q \\leq D-2$ higher-form symmetries) on bounded-degree cellulations; excludes quantum LDPC codes with non-constant redundancy rank $h$.",
+   "tools": [
+    "imaginary-time linked-cluster expansion",
+    "topological Peierls argument",
+    "entropy bridge",
+    "ideal syndrome decoder"
+   ],
+   "figure": "S0.F2",
+   "figure_url": "https://arxiv.org/html/2611.36879v1/fig2.svg",
+   "figure_caption": "Figure 2: Stability region and scope of the condition. (a) The $(\\epsilon,T)$ plane (schematic): earlier results on the axes; an ideal-state expansion controls only a sliver closing as $T\\to 0$ , thermal averaging only the wedge $\\epsilon\\lesssim T$ , this work the rectangle $\\epsilon<\\epsilon_{0}$ , $T<T_{0}$ , uniform down to $T=0$ . (b) Generalized toric codes with qubits on the $p$ -cells of a $D$ -dimensional torus: filled, the condition holds and $\\binom{D}{p}$ logical qubits are protected; open, one excitation type is point-like.",
+   "figure_gloss": "Schematic stability diagram in the perturbation strength $\\epsilon$ versus temperature $T$ plane, comparing the rectangular region $\\epsilon < \\epsilon_0, T < T_0$ established here against prior methods whose stability windows vanish as $T \\to 0$. Also depicts code dimensionality conditions and logical qubit counts.",
+   "code": ""
+  },
+  "seen": "2026-11-30",
+  "model": "gemini-3.7-flash",
+  "shape": 5,
+  "depth": "full"
+ },
+ "2611.36462": {
+  "fields": {
+   "kind": "new method",
+   "result": "Lifting causal-ordering restrictions from fermionic Gaussian unitary networks allows directed loops while preserving global single-particle unitarity, decomposing translation-invariant contractions into independent momentum sectors for stochastic Brillouin-zone optimization.",
+   "question": "Can fermionic Gaussian unitary networks incorporate directed loops and periodic boundary conditions while maintaining strict global unitarity?",
+   "prior": "was restricted to directed acyclic graphs via cosine-sine decomposition where causal ordering prevented cyclic network topologies (Xie et al. 2024)",
+   "limits": "Bond dimension must scale with time for dispersive bands due to entanglement growth; requires $I - U_{BB}$ to be invertible for contraction.",
+   "tools": [
+    "fermionic Gaussian unitary networks",
+    "Majorana and Bogoliubov self-contraction rules",
+    "Brillouin-zone momentum-space decomposition",
+    "scale-invariant layered zipper ansatz",
+    "matrix product operator conversion"
+   ],
+   "figure": "S8.F3",
+   "figure_url": "https://arxiv.org/html/2611.36462v1/error_vs_time.png",
+   "figure_caption": "Figure 3: Unitary-network approximation of real-time evolution. We compare the dispersive Qi–Wu–Zhang Hamiltonian $H_{\\mathrm{QWZ}}$ ( $m=1.5$ ) with the flat-band Hamiltonian $H_{\\mathrm{flat}}=I-2P_{\\mathrm{QWZ}}$ . (a,b) Maximum operator-norm and mean Frobenius-norm errors, respectively, over lattice momenta as functions of $T/\\pi$ . (c,d) Pairwise Euclidean distances between local-unitary parameter vectors for flat and dispersive bands, respectively, using a shared color scale. Parameters at adjacent times generally remain close. For flat-band evolution, deviations near $T=0$ and $T=\\pi$ arise because the evolution is proportional to the identity, allowing physical and bond degrees of freedom to decouple and redundant bond parameters to represent the same physical operation. (e,f) Parameter trajectories for flat and dispersive bands, respectively, projected onto the first two principal components, with color indicating $T/\\pi$ .",
+   "figure_gloss": "Operator-norm and Frobenius-norm errors versus time $t$ for real-time evolution under the dispersive Qi-Wu-Zhang model compared to its flat-band counterpart. Dispersive band errors grow rapidly beyond a short time horizon, whereas flat-band error remains bounded and periodic.",
+   "code": ""
+  },
+  "seen": "2026-11-30",
+  "model": "gemini-3.7-flash",
+  "shape": 5,
+  "depth": "full"
  }
 }
