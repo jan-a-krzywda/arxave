@@ -171,7 +171,7 @@ export function actionsHtml(item, state = {}) {
   }
 
   parts.push(link('pa-chat', chatUrl(item),
-    '<span class="chat-icon" aria-hidden="true"></span>Chat 🤖'));
+    '<span class="chat-icon" aria-hidden="true"></span>Chat'));
 
   const md = s.md && s.repo
     ? '<a class="pa-md" href="#" data-act="md" data-id="' + escapeHtml(id) + '">⤓ the post as .md</a>'
