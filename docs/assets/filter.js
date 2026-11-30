@@ -894,6 +894,7 @@
       .replace(/"/g, '&quot;').replace(/'/g, '&#39;');
   }
 
+  // ── chat-link helpers ───────────────────────────────────────────────
   function chatUrl(stone) {
     var id = stone && stone.arxiv_id ? stone.arxiv_id : '';
     var title = stone && stone.title ? stone.title : id;
