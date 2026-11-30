@@ -908,7 +908,7 @@
   }
 
   function chatLinkHtml(stone) {
-    return '<a class="chat-link" href="' + escapeHtml(chatUrl(stone)) + '" target="_blank" rel="noopener">Chat 🤖</a>';
+    return '<a class="chat-link" href="' + escapeHtml(chatUrl(stone)) + '" target="_blank" rel="noopener"><span class="chat-icon" aria-hidden="true"></span>Chat</a>';
   }
 
   /* Author names arrive straight out of the .bbl, so a fair number still wear
