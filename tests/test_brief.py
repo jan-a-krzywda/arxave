@@ -40,6 +40,10 @@ def test_chat_url_contains_encoded_prompt():
     assert 'https://arxiv.org/abs/2401.1' in query
     assert 'A (test) paper' in query
     assert 'The authors claim' in query
+    assert 'The authors claim:' in query
+    assert 'at most 8' in query
+    assert 'Methods, setup and experiments belong here' in query
+    assert 'Phrase each as' not in query
     assert 'Do you have any questions about this paper?' in query
 
 

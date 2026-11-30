@@ -14,6 +14,10 @@ test('chatUrl builds the exact DDG AI Chat prompt', () => {
   assert.ok(q.includes('https://arxiv.org/abs/2401.00001'));
   assert.ok(q.includes('A paper Title'));
   assert.ok(q.includes('The authors claim'));
+  assert.ok(q.includes('The authors claim:'));
+  assert.ok(q.includes('at most 8'));
+  assert.ok(q.includes('Methods, setup and experiments belong here'));
+  assert.ok(!q.includes('Phrase each as'));
   assert.ok(q.includes('Do you have any questions about this paper?'));
 });
 

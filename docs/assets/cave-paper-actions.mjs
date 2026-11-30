@@ -138,9 +138,9 @@ export function chatUrl(item) {
   const title = oneLine(item && item.title) || id;
   const prompt = `Please read the arXiv paper "${title}" (https://arxiv.org/abs/${id} ; PDF: https://arxiv.org/pdf/${id}).
 
-1. Summary: write a short, neutral summary (one paragraph) of what the paper does.
-2. Claims: list every claim the paper makes as a numbered list. Phrase each as "The authors claim ...". Do not say whether a claim is true, strong, weak, novel or important.
-Be as non-judgmental as possible: no praise, no criticism, no assessment of quality or significance. Only note when something is unclear in the text itself.
+1. Summary: write a short, neutral summary (one paragraph) of what the paper does and how. Methods, setup and experiments belong here, not in the claims.
+2. The authors claim: then a numbered list of the paper's central claims only (at most 8, fewer if the paper makes fewer; merge related ones; one sentence each). A claim is something the paper asserts as a finding, result, capability or conclusion. Write each item as the assertion itself, without repeating "The authors claim". Do not list as claims: what the authors built, ran or measured; apparatus or method details; background and motivation; limitations; future work.
+Be as non-judgmental as possible: no praise, no criticism, no assessment of quality, truth or significance. Only note when something is unclear in the text itself.
 3. Finish by asking me: "Do you have any questions about this paper?"`;
   return 'https://duckduckgo.com/?ia=chat&q=' + encodeURIComponent(prompt);
 }
