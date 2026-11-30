@@ -9352,15 +9352,15 @@
  "2611.37161": {
   "fields": {
    "kind": "new method",
-   "result": "Developed modular gate-based QUBO framework providing explicit quantum circuit constructions across three basis sets and parameter initialization via trotterized quantum annealing and neural networks. Neural network initialization outperforms standard initialization, alongside analytic estimates of circuit runs needed to reach global minimum.",
-   "question": "How to systematically construct, initialize, and execute variational quantum circuits for solving QUBO problems across gate-based quantum architectures?",
+   "result": "Developed framework mapping QUBO instances into gate circuits across three basis sets with trotterized quantum annealing and neural network initialization, showing neural network parameter seeding outperforms standard initialization.",
+   "question": "How to systematically construct, initialize, and execute variational quantum algorithms for QUBO problems on gate-based quantum architectures?",
    "prior": "",
-   "limits": "Evaluated in noisy intermediate-scale quantum (NISQ) regime.",
+   "limits": "Demonstrated within NISQ circuit limitations and evaluated on estimated number of runs to reach global minimum.",
    "tools": [
-    "trotterized quantum annealing",
-    "neural network parameter initialization",
+    "QUBO mapping",
     "variational quantum algorithms",
-    "QUBO mapping to quantum circuits"
+    "trotterized quantum annealing",
+    "neural network parameter initialization"
    ],
    "figure": "",
    "figure_url": "",
@@ -9644,14 +9644,14 @@
  "2611.37539": {
   "fields": {
    "kind": "new method",
-   "result": "Introduced regularized Monte-Carlo shallow-circuit (RMSC) estimator for quantum Hockey-stick divergence. Sample complexity scales quasi-quadratically with inverse precision and is completely independent of qubit count.",
-   "question": "How to estimate the quantum Hockey-stick divergence on near-term hardware without deep circuits, exponential sample complexity, or heuristic optimization?",
+   "result": "Introduced regularized Monte-Carlo shallow-circuit (RMSC) estimator for quantum Hockey-stick divergence with sample complexity scaling quasi-quadratically in inverse precision, independent of qubit count.",
+   "question": "Can the quantum Hockey-stick divergence between unknown quantum states be estimated efficiently on shallow, near-term quantum circuits without exponential sample scaling or heuristic training?",
    "prior": "",
-   "limits": "Requires classical post-processing to eliminate regularization bias; assumes shallow-circuit execution within near-term gate fidelities.",
+   "limits": "Requires shallow quantum circuits and gate fidelity matched to auditing precision. Relies on regularized approximation with classical debiasing.",
    "tools": [
-    "regularized Monte-Carlo shallow circuits (RMSC)",
-    "classical post-processing bias removal",
-    "quantum differential privacy auditing"
+    "regularized Monte-Carlo shallow-circuit (RMSC) estimator",
+    "classical post-processing debiasing",
+    "quantum differential privacy audit"
    ],
    "figure": "",
    "figure_url": "",
@@ -9923,6 +9923,271 @@
    "figure_url": "https://arxiv.org/html/2611.37575v1/six_dlog_phase_boundaries.png",
    "figure_caption": "Figure S5: Optimal thresholds for six codes under spacetime decoherence, including the $\\mathbb{BB}(\\bar{1},\\bar{1},3,3)$ code used to illustrate the procedure. The phase boundaries shown are computed using expansion orders $N=60$ for the two BB codes, $N=178$ for the 3D color code, $N=68$ for Haah’s code, $N=68$ for the checkerboard code, and $N=88$ for the X-cube code. Blue solid curves correspond to representative Dlog–Padé approximants $[13/12]$ in (a,b), $[35/40]$ in (c), $[14/14]$ in (d,e), and $[18/18]$ in (f), while black dashed curves denote the Nishimori line. Vertical blue dashed lines in (c)–(f) connect the collision points to their projections on the $p$ axis. Shaded bands indicate threshold uncertainty ranges. The two BB codes have nearly identical optimal thresholds, $p_{\\mathrm{th}}=0.029(2)$ , despite their different maximal logical-qubit counts, $k_{\\max}=16$ and $26$ [ 12 ] . The optimal thresholds for the 3D color, Haah’s, checkerboard, and X-cube codes are $p_{\\mathrm{th}}=0.011(1)$ , $0.034(2)$ , $0.034(1)$ , and $0.022(1)$ , respectively.",
    "figure_gloss": "Phase boundaries and Nishimori lines for six codes under spacetime decoherence; intersections identify optimal fault-tolerance thresholds.",
+   "code": ""
+  },
+  "seen": "2026-11-30",
+  "model": "gemini-3.7-flash",
+  "shape": 5,
+  "depth": "full"
+ },
+ "2611.35242": {
+  "fields": {
+   "kind": "new result",
+   "result": "Realized complete $[[7,1,3]]_{d=3}$ Steane qutrit code with fault-tolerant state preparation fidelity of $\\text{F}=0.947(7)$ for $|0\\rangle_{\\rm L}$ and average logical single-qutrit Clifford gate fidelity of $\\text{F}=0.9923(4)$. Logical magic-state $|T\\rangle_{\\rm L}$ prepared fault-tolerantly with fidelity $\\text{F}=0.96(3)$.",
+   "question": "Can scalable quantum error correction codes and fault-tolerant logical operations be experimentally implemented on higher-dimensional qudits?",
+   "prior": "",
+   "limits": "Post-selected on non-trivial syndrome outcomes via repeat-until-success verification. Up to 81 logical gates tested.",
+   "tools": [
+    "macroscopic linear Paul trap",
+    "ten $^{40}\\text{Ca}^+$ ions",
+    "transversal Clifford operations",
+    "Mølmer-Sørensen two-qutrit gates",
+    "flag-fault-tolerant syndrome extraction"
+   ],
+   "figure": "S3.F3",
+   "figure_url": "https://arxiv.org/html/2611.35242v1/RandomizedBenchmarking.png",
+   "figure_caption": "Figure 3: Randomized benchmarking of local Clifford gates on one logical qutrit. A schematic overview of the sequence is presented above the data plot. The protocol consists of an initial fault-tolerant preparation of the $\\mathinner{|0\\rangle}_{\\rm L}$ -state, followed by the application of n transversal logical Clifford gates. The n -th gate is chosen to be the inverse of the product of all previous operations. In the absence of errors, the overall Clifford sequence should therefore implement the identity operation. Finally, the system is measured in its $Z$ -basis and projected into the code space with a virtual (ideal) round of error correction. Grey points correspond to individual random Clifford sequences. For every randomization, we execute the preparation circuit 100 times. This leads to a stochastic spread in acceptance rate, which results in individual points with limited statistics, causing a large spread in the measured fidelity. The red dashed line shows an exponential fit of the fidelity decaying with the number of gates. While this provides a useful proxy for the average gate performance, the exponential model is not strictly valid in the QEC context, see text for details. The blue dotted line represents a more accurate model based on an individual physical error rate, which does take into account the correction of single errors.",
+   "figure_gloss": "Survival fidelity of the logical qutrit state as a function of the number of applied transversal Clifford gates, demonstrating an average fidelity per Clifford gate of 0.9923(4).",
+   "code": ""
+  },
+  "seen": "2026-11-30",
+  "model": "gemini-3.7-flash",
+  "shape": 5,
+  "depth": "full"
+ },
+ "2611.35391": {
+  "fields": {
+   "kind": "theory",
+   "result": "Polarization relative to the internuclear axis tunes resonant virtual-photon dipole-dipole forces between identical $^{88}\\mathrm{Sr}$ atoms in subradiant Dicke states from repulsive (parallel) with asymptotic velocity $v_{\\infty} \\approx 0.8863~\\mathrm{m/s}$ to attractive (transverse) with lifetime $\\tau^{\\perp}_{-} = 57.9~\\mathrm{ns}$ at $50~\\mathrm{nm}$ initial separation.",
+   "question": "Can the entanglement- and polarization-dependent interatomic forces of dark Dicke states be directly detected via single-molecule wave-packet dynamics and fluorescence imaging?",
+   "prior": "",
+   "limits": "Single pair of spinless $^{88}\\mathrm{Sr}$ atoms, dipole approximation, 1D relative motion without trap potentials during flight.",
+   "tools": [
+    "QED S-matrix matching",
+    "Ehrenfest theorem dynamics",
+    "subwavelength optical lattices",
+    "fluorescence cavity detection"
+   ],
+   "figure": "S4.F4",
+   "figure_url": "https://arxiv.org/html/2611.35391v1/pra_fig4.png",
+   "figure_caption": "Figure 4: Impact of the polarization-dependent interactions in the wave-packet propagation of two 88 Sr atoms. The latter are initialized in the subradiant Dicke state with (a) parallel and (b) transverse polarization relative to their internuclear axis. The black dashed line in panel (a) stems from a semiclassical approximation of the mean position. The Dicke states are prepared by employing the blue MOT transition $5{}^{1}S_{0}\\to 5{}^{1}P_{1}$ . The initial state of the two atoms is a Gaussian wave packet centered at $x_{0}=50\\,\\mathrm{nm}$ with a width of $w=10\\,\\mathrm{nm}$ .",
+   "figure_gloss": "Probability density $|\rvert\\psi(x,t)|\rvert^{2}$ versus relative atomic coordinate $x$ and time $t$ for subradiant Dicke states. Parallel polarization leads to wave-packet repulsion; transverse polarization produces fragmentation and dynamical trapping in potential wells.",
+   "code": ""
+  },
+  "seen": "2026-11-30",
+  "model": "gemini-3.7-flash",
+  "shape": 5,
+  "depth": "full"
+ },
+ "2611.35131": {
+  "fields": {
+   "kind": "new method",
+   "result": "Iterative inverse eigenvalue procedure yields site spacings and on-site energy profiles enabling perfect single-excitation mirroring with complete spectral linearity in power-law ($1\\le\\alpha\\le 6$) and next-nearest-neighbour spin-$1/2$ chains up to $N=100$. Required site-dependent energy profiles remain non-negligible even as $\\alpha\\to 6$, asymptotically approaching $\\Delta B_{\\max}\\to 10\\cdot J_{\\max}$ as $\\alpha\\to 1$.",
+   "question": "How can site positions and on-site energies be engineered in long-range and next-nearest-neighbour spin chains to achieve perfect single-excitation mirroring across all sites via a fully linear spectrum?",
+   "prior": "",
+   "limits": "Numerical single-excitation subspace; assumes zero temperature and time-independent Hamiltonian parameters; does not prove mathematical uniqueness of inverse-problem solutions beyond tridiagonal matrices.",
+   "tools": [
+    "iterative inverse eigenvalue solver",
+    "isotropic XX spin chain Hamiltonian",
+    "disorder sensitivity analysis"
+   ],
+   "figure": "S7.F10",
+   "figure_url": "https://arxiv.org/html/2611.35131v1/fig_3a.svg",
+   "figure_caption": "Figure 10: An $\\alpha=4$ , $N=11$ -site power-law LR chain, inspired by the experimental ‘PST’ experiment conducted within [ 11 ] . The upper-panel shows the PSEM allowed by the modulation of both the positions and on-site energies, whilst the lower-panel presents results when only the positions are adjusted within this effective- $\\alpha$ LR model. In the latter, we note that the highest peaks remain aligned showing robustness to the $B_{i}=0$ perturbation. (See also figure 11 in the Appendix).",
+   "figure_gloss": "Transfer fidelity dynamics versus dimensionless time for an $N=11$, $\\alpha=4$ spin chain. Top panel shows unit-fidelity mirroring across all sites with engineered on-site fields; bottom panel shows degraded mirroring when on-site fields are set to zero.",
+   "code": ""
+  },
+  "seen": "2026-11-30",
+  "model": "gemini-3.7-flash",
+  "shape": 5,
+  "depth": "full"
+ },
+ "2611.36388": {
+  "fields": {
+   "kind": "new method",
+   "result": "Analytic probabilistic protocol produces perfect $q$-component single-mode cat states asymptotically as amplitude $\\alpha \\to \\infty$ with lower-bounded success probability $q^{-(q-1)}$ using Kerr gates and a DFT interferometer. Deterministic iterated Kerr-displacement sequences achieve $>99.0\\%$ fidelity at finite stage depths, reaching $99.0\\%$ fidelity for $L=1$ Bell cats at $m=23$ stages.",
+   "question": "How can rotationally symmetric many-component cat states and their cat-encoded Bell pairs be produced deterministically or probabilistically using optical Kerr nonlinearities?",
+   "prior": "Cat state generation protocols were predominantly limited to two- or four-component cats ($L=0, 1$), with higher-order Bell cat generation previously demonstrated for $L=1$ using beam-splitter post-selection (Su et al. 2019).",
+   "limits": "Probabilistic scheme requires large amplitude $\\alpha \\gg 1$ for unit fidelity; Bell cat post-selection works only for a subset of orders and has vanishing success probability; deterministic protocols rely on numerical optimization of gate parameters and lossless operations.",
+   "tools": [
+    "Kerr nonlinear gates",
+    "Discrete Fourier Transform (DFT) interferometry",
+    "displacement gates",
+    "Fock space numerical optimization",
+    "coherent state basis expansions"
+   ],
+   "figure": "S5.F11",
+   "figure_url": "https://arxiv.org/html/2611.36388v1/opt_fidelities.svg",
+   "figure_caption": "Figure 11: Fidelities to $|\\tilde{0}_{L}\\rangle$ achieved by numerically optimising the initial amplitude and displacements for a given number of stages and at each indicated order of the cat code. For $L~=~\\{1,2,3\\}$ , the target amplitudes of the cat states were $\\alpha_{t}~=~\\{3.2,4.7,6.0\\}$ . Vertical dashed lines indicate the first cases exceeding $99.0\\%$ fidelity.",
+   "figure_gloss": "State fidelity to the logical cat state plotted against the number of Kerr-displacement stages for cat code orders $L=1, 2, 3$ at amplitudes $\\alpha_t = 3.2, 4.7, 6.0$, showing deterministic convergence past $99\\%$ fidelity as circuit depth increases.",
+   "code": ""
+  },
+  "seen": "2026-11-30",
+  "model": "gemini-3.7-flash",
+  "shape": 5,
+  "depth": "full"
+ },
+ "2611.35078": {
+  "fields": {
+   "kind": "new method",
+   "result": "Introduced HDH, an open Python library mapping quantum circuits, MBQC patterns, quantum walks, and quantum cellular automata into hypergraphs to partition distributed quantum programs under hard per-device qubit limits.",
+   "question": "How to represent and compare distributed quantum partitioning strategies across heterogeneous computational models under strict hardware capacity constraints?",
+   "prior": "Prior abstractions treat per-device qubit limits as soft penalties rather than hard constraints.",
+   "limits": "Circuit export currently supports only Qiskit and PennyLane formats.",
+   "tools": [
+    "Hybrid Dependency Hypergraphs (HDH)",
+    "Hypergraph partitioning algorithms",
+    "Qiskit, Cirq, PennyLane, and Amazon Braket SDK interfaces"
+   ],
+   "figure": "",
+   "figure_url": "",
+   "figure_caption": "",
+   "figure_gloss": "",
+   "code": ""
+  },
+  "seen": "2026-11-30",
+  "model": "gemini-3.7-flash",
+  "shape": 5,
+  "depth": "abstract"
+ },
+ "2611.35335": {
+  "fields": {
+   "kind": "new result",
+   "result": "Compiling reported currencies to realizable second-order product-formula circuits reveals method-dependent cost overheads reaching $3\\times 10^6$ for double-bracket thermofield double preparation on critical TFIM and $2\\times 10^7$ on Heisenberg, but at most $1.7$ for local driving.",
+   "question": "How do leading near-term quantum thermal-state preparation algorithms compare when evaluated on a common gate set with matched trace-distance accuracy?",
+   "prior": "",
+   "limits": "Small 1D spin chains ($n\\leq 12$), noiseless circuit simulation, fixed 200-call tuning budget cap per arm per $\\beta$, second-order Strang Trotterization without SWAP routing.",
+   "tools": [
+    "second-order product-formula compilation",
+    "exact statevector simulation",
+    "trace-distance matched grid",
+    "CNOT-ladder and native $R_{ZZ}$ cost models"
+   ],
+   "figure": "S3.F4",
+   "figure_url": "https://arxiv.org/html/2611.35335v1/figs/dbtfd_vs_systembath.png",
+   "figure_caption": "Figure 4: The oracle/circuit split at $n=6$ . The two DB-TFD curves are the same algorithm at the same accuracies, priced under its own query accounting (green) and as a realizable group-commutator circuit (purple). Faint markers are the individual swept configurations behind each frontier. The system–bath curves flatten onto their bias floors.",
+   "figure_gloss": "Reachable trace distance versus cumulative two-qubit gates showing the divergence between oracle query counting and actual realizable circuit implementations for DB-TFD alongside system-bath and Lindbladian baselines at $n=6$.",
+   "code": ""
+  },
+  "seen": "2026-11-30",
+  "model": "gemini-3.7-flash",
+  "shape": 5,
+  "depth": "full"
+ },
+ "2611.35188": {
+  "fields": {
+   "kind": "new result",
+   "result": "Fourier Neural Operator calculates 2D surface ion trap electric potential fields with 0.02% error and 0.53 ms GPU inference time, speeding full-field generation over standard numerical solvers.",
+   "question": "Which neural network architecture best approximates electric potential fields and trap parameters in surface electrode ion traps while reducing numerical simulation time?",
+   "prior": "Solid angle method runs in 7.8 ms on CPU; COMSOL finite element method takes 980 ms on CPU.",
+   "limits": "Restricted to 2D five-rail surface electrode geometries discretized on a $50\\times 50$ grid. Excludes regions where pseudopotential exceeds 0.3 eV via masking.",
+   "tools": [
+    "Fourier Neural Operator (FNO)",
+    "Convolutional Neural Network (CNN)",
+    "Fully-Connected Layers (FCL)",
+    "Solid Angle Method (SAM)",
+    "COMSOL Electrostatics FEM"
+   ],
+   "figure": "S2.F2",
+   "figure_url": "https://arxiv.org/html/2611.35188v1/fno_new_bigtext.png",
+   "figure_caption": "Figure 2: FNO architecture diagram showing Fourier layers with spectral transformations. The network processes inputs through an encoder, 6 Fourier layers with frequency truncation, and a projection layer to generate 50 $\\times$ 50 output fields. This image was made with the help of Alexander Lenail’s tool NN-SVG.",
+   "figure_gloss": "Network architecture showing an MLP encoder mapping electrode parameters into spatial representations, 6 spectral Fourier layers truncated to $(26,26)$ modes, and a projection layer outputting the $50\\times 50$ potential field.",
+   "code": ""
+  },
+  "seen": "2026-11-30",
+  "model": "gemini-3.7-flash",
+  "shape": 5,
+  "depth": "full"
+ },
+ "2611.37887": {
+  "fields": {
+   "kind": "new method",
+   "result": "Simulates $e^{-itH}$ to precision $\\varepsilon$ with $O(t\\log^{4/3+o(1)}(t/\\varepsilon))$ exponentials, and circuit depth $O(t\\log^{2+o(1)}(Nt/\\varepsilon))$ for local Hamiltonians on $N$ sites, using a single product formula without ancilla qubits.",
+   "question": "Can a deterministic, ordered product of exponentials $e^{-i\\tau H_a}$ acting on system qubits alone approximate $e^{-itH}$ to precision $\\varepsilon$ with $O(t\\,\\mathrm{polylog}(t/\\varepsilon))$ exponentials?",
+   "prior": "Suzuki-Trotter with optimized order used $t\\,e^{O(\\sqrt{\\log(t/\\varepsilon)})}$ exponentials, and multiproduct formulae required $O(\\log\\log(t/\\varepsilon))$ ancillas.",
+   "limits": "Long-time regime $t$; error bounds rely on sufficiently large order $q$ or $\\delta \\le \\rho_0/q$; exact exponentials $e^{-i\\tau H_a}$ assumed available.",
+   "tools": [
+    "polygon cancellation",
+    "auxiliary time reparametrization",
+    "Strang splitting",
+    "BCH-type comparison generator"
+   ],
+   "figure": "S1.F1",
+   "figure_url": "https://arxiv.org/html/2611.37887v1/figure1.svg",
+   "figure_caption": "Figure 1: Combining approximations additively and multiplicatively. Suppose we want to simulate the time evolution $U=e^{-iHt}$ for time $t=1$ . Each bar is a circuit acting on the system qubits (gray wires), divided into Strang stages whose widths are proportional to their physical time steps. (a) Suzuki’s recursion. One step $S_{p}(\\Delta)$ of order $p$ is repeated $1/\\Delta$ times. Each step consists of $5^{p/2-1}$ Strang stages, shown for $p=4$ ; the shaded stage has a negative time step. (b) Richardson extrapolation cancels errors by a linear combination, with coefficients $a_{j}$ , of Strang approximations $S_{2}(\\Delta_{j})^{1/\\Delta_{j}}$ with uniform time steps $\\Delta_{j}$ . Multiproduct formulae implement this linear combination coherently with ancilla qubits. When applied to measured expectation values, it needs no ancilla qubits but does not produce a single unitary. (c) The polygon product instead multiplies approximations $Q_{j}=Q(\\delta_{j})$ and their exact inverses (shaded). Left: the vertices of a regular $2q$ -gon, here $q=3$ , projected onto the vertical axis, give the squared auxiliary time steps $\\delta_{j}^{2}=\\delta^{2}\\sin^{2}(\\pi j/(2q))$ , and their signs alternate between $Q_{j}$ and $Q_{j}^{-1}$ . Cutting the polygon at the vertex $\\delta_{0}=0$ , which contributes the identity, and unwrapping it gives the order of the factors. Bottom right: each $Q(\\delta)$ places its Strang stages at equal steps $\\delta$ in auxiliary time, which the map $f$ sends to unequal physical time steps, so that $\\delta$ can take any positive real value ( Sec. IV ). Note that no ancilla qubits are used.",
+   "figure_gloss": "Comparison of error cancellation architectures for unit-time evolution. It contrasts Suzuki's recursion (a) and linear combination Richardson extrapolation (b) with the multiplicative polygon product (c), which uses alternating forward and inverse Strang stages at non-uniform step sizes without ancillas.",
+   "code": ""
+  },
+  "seen": "2026-11-30",
+  "model": "gemini-3.7-flash",
+  "shape": 5,
+  "depth": "full"
+ },
+ "2611.37362": {
+  "fields": {
+   "kind": "new method",
+   "result": "Analytic ancilla-free synthesis of generic $n$-qubit unitaries reduces asymptotic CNOT gate count to $\\frac{85}{192}4^{n}-\\frac{3}{2}2^{n}+\\frac{8}{3}$, a 3.4% reduction over the state-of-the-art Block-ZXZ decomposition; a numerical heuristic variant reaches $\\frac{41}{96}4^{n}-\\frac{9}{8}2^{n}+\\frac{2}{3}$ (6.8% reduction).",
+   "question": "Can ancilla-free quantum circuit synthesis of an arbitrary unitary matrix achieve a lower CNOT count by exploiting spectral equivalence up to permutation and diagonal unitaries?",
+   "prior": "Optimized Block-ZXZ decomposition achieved $\\frac{22}{48}4^{n}-\\frac{3}{2}2^{n}+\\frac{5}{3}$ CNOTs (Krol et al. 2024).",
+   "limits": "Analytic construction is universal. The 6.8% heuristic variant is proven only on a subset of non-zero Haar measure, with universality remaining conjectural based on numerical convergence.",
+   "tools": [
+    "quantum multiplicative inverse eigenvalue problem (QMIEP)",
+    "PD-equivalence and PD-migration",
+    "antipodal spectrum engineering",
+    "Haar-random unitary benchmarking"
+   ],
+   "figure": "",
+   "figure_url": "",
+   "figure_caption": "",
+   "figure_gloss": "",
+   "code": "https://github.com/kupl/qmiep-artifact"
+  },
+  "seen": "2026-11-30",
+  "model": "gemini-3.7-flash",
+  "shape": 5,
+  "depth": "full"
+ },
+ "2611.36025": {
+  "fields": {
+   "kind": "theory",
+   "result": "Two-magnon dynamics in long-range spin chains with $1/r^{\\alpha}$ exchange display emergent dynamical scale invariance $\\psi(\\lambda x,\\lambda^z t)=\\lambda^{-1/2}\\psi(x,t)$ at two-body resonance, occurring across broad interaction regimes $3/2<\\alpha<2$ (homogeneous) and $2<\\alpha<3$ (impurity).",
+   "question": "Can resonantly interacting magnons in long-range quantum spin systems exhibit universal dynamical scaling governed by a nonquadratic dispersion?",
+   "prior": "",
+   "limits": "Restricted to two-magnon sector at zero total momentum in the low-energy continuum limit ($|k|\\ll 1$); validated via finite-chain numerics ($L \\le 1000$).",
+   "tools": [
+    "analytical two-body quench dynamics",
+    "lattice wavepacket simulation",
+    "scaling distance analysis",
+    "hybrid analog-digital trapped-ion protocol"
+   ],
+   "figure": "S0.F2",
+   "figure_url": "https://arxiv.org/html/2611.36025v1/Fig2.png",
+   "figure_caption": "Figure 2: Two-magnon dynamics and scaling distance $\\mathcal{D}$ in the homogeneous spin chain with $\\alpha=1.75$ and total momentum $Q=0$ . The scaling distance is calculated using 9 scaled initial states with $\\lambda=2\\sim 10$ incrementally, which are evolved using relative-coordinate cutoffs $L=1000$ . (a) Left: The heat plot of scaling distance for Gaussian initial wave packets at different $J_{z}/J$ and evolution time $t$ . Red(blue) markers indicate the (off-)resonance regime. Right: the time-averaged distance $\\overline{\\mathcal{D}}$ for Gaussian (orange), sinc (blue), and super-Gaussian (green) initial wave packets. Dashed lines in (a) mark the analytical value of the two-magnon resonance $J_{z}^{*}/J=2.446$ . (b),(c): The rescaled density profile $\\widetilde{\\rho}_{\\lambda}(x)$ of different scaling $\\lambda$ at evolution time $tJ=0.4$ (b) and $tJ=2.5$ (c). Upper panels of (b),(c): off-resonant regime $J_{z}/J=3.5$ (blue triangle and blue square). Lower panels of (b),(c): strongly interacting resonance regime $J_{z}/J=2.45$ (red triangle and red diamond).",
+   "figure_gloss": "Scaling distance $\\mathcal{D}$ versus $J_z/J$ and time, and rescaled density profiles $\\widetilde{\\rho}_\\lambda(x)$ at different $\\lambda$, demonstrating sharp profile collapse specifically at the resonance $J_z^*/J=2.446$.",
+   "code": ""
+  },
+  "seen": "2026-11-30",
+  "model": "gemini-3.7-flash",
+  "shape": 5,
+  "depth": "full"
+ },
+ "2611.36192": {
+  "fields": {
+   "kind": "theory",
+   "result": "Nonreciprocal transport emerges when Rashba coupling and Zeeman field break mirror and time-reversal symmetries, and is amplified by an order of magnitude in the Coulomb-blockade regime as interaction strength $U$ increases. Bias reversal drives population exchange strictly between the two singly occupied states $|10\\rangle$ and $|01\\rangle$ without net charge accumulation.",
+   "question": "How do many-body statistical correlations and Coulomb interaction affect nonreciprocal charge conduction across a geometrically symmetric quantum dot?",
+   "prior": "Without interaction ($U=0$), the nonreciprocal factor reaches only about $-5\\%$ in a narrow low-$E_F$ window and remains roughly an order of magnitude smaller than in the Coulomb-blockaded regime.",
+   "limits": "Model restricted to lowest quasibound state; assumes $\\delta$-function tunnel barriers, uniform reservoir potential shifts, and no net charge accumulation or recombination in leads.",
+   "tools": [
+    "master-equation approach",
+    "Rashba spin-orbit coupling",
+    "Zeeman splitting",
+    "multiple-reflection cavity dynamics"
+   ],
+   "figure": "S0.F3",
+   "figure_url": "https://arxiv.org/html/2611.36192v1/figure3.svg",
+   "figure_caption": "Figure 3: (Color online) (a) Nonreciprocal factor as a function of Rashba coupling $\\alpha_{R}$ , and (b) nonreciprocal factor, symmetric conductance $G_{s}$ and antisymmetric conductance $10G_{a}$ as functions of Coulomb interaction $U$ . Fixed parameters are $V_{\\text{barrier}}=5$ and $E_{0}=1$ .",
+   "figure_gloss": "Nonreciprocal factor, symmetric conductance $G_s$, and antisymmetric conductance $10G_a$ plotted against Rashba coupling $\\alpha_R$ and Coulomb interaction $U$. Rectification grows strongly as the dot enters the Coulomb-blockade regime.",
    "code": ""
   },
   "seen": "2026-11-30",

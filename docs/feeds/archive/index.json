@@ -7,9 +7,17 @@
         {
           "date": "2026-11-30",
           "feeds": {
+            "atoms-ions-photons": {
+              "items": 8,
+              "paydirt": 4
+            },
+            "fault-tolerant-architecture": {
+              "items": 8,
+              "paydirt": 6
+            },
             "qs-a": {
-              "items": 7,
-              "paydirt": 3
+              "items": 8,
+              "paydirt": 4
             },
             "qs-b": {
               "items": 8,
@@ -17,31 +25,43 @@
             },
             "qs-c": {
               "items": 8,
-              "paydirt": 5
+              "paydirt": 7
             },
             "qs-d": {
-              "items": 6,
-              "paydirt": 1
+              "items": 8,
+              "paydirt": 2
             },
             "qs-e": {
               "items": 8,
-              "paydirt": 1
+              "paydirt": 3
             },
             "qs-f": {
               "items": 8,
-              "paydirt": 7
+              "paydirt": 8
             },
             "qs-g": {
               "items": 8,
-              "paydirt": 6
+              "paydirt": 8
             },
             "qs-h": {
               "items": 8,
-              "paydirt": 7
+              "paydirt": 5
             },
             "qs-i": {
               "items": 8,
-              "paydirt": 6
+              "paydirt": 5
+            },
+            "quantum-algorithms": {
+              "items": 8,
+              "paydirt": 5
+            },
+            "quantum-simulation": {
+              "items": 8,
+              "paydirt": 2
+            },
+            "solid-state-qubits": {
+              "items": 8,
+              "paydirt": 3
             }
           }
         },
