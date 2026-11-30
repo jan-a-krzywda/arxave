@@ -32,6 +32,7 @@
  * Flags:
  *   --categories   comma-separated arXiv categories (required)
  *   --lookback     weekdays of history to warm as well (default 1: tonight only)
+ *   --wait-feed    minutes to wait for an empty weekday feed (default 0)
  *   --max-results  per-category cap on the search-API window (default 2000)
  *   --presets      directory of preset claims to warm as well (docs/presets)
  *   --endpoint     dig-cache URL (default: the project's deployed function)
@@ -81,6 +82,16 @@ const PAGE_ATTEMPTS = 4;
 const RETRY_BASE_MS = 10_000;
 const PUT_CHUNK = 200;   // stays under the function's MAX_ITEMS
 const READ_CHUNK = 500;  // stays under the function's MAX_SHAS
+export const FEED_POLL_MS = 5 * 60_000;
+
+export function shouldWaitForFeed({ stoneCount, failureCount, now, waitedMs, waitMs }) {
+  return waitMs > waitedMs &&
+    stoneCount === 0 &&
+    failureCount === 0 &&
+    now instanceof Date &&
+    now.getUTCDay() >= 1 &&
+    now.getUTCDay() <= 5;
+}
 
 /* The polite-pool contact OpenAlex asks for. Only affects rate limiting, and
    only the warmer's own requests — the page sends its own. */
@@ -831,42 +842,69 @@ async function main() {
   }
 
   // Dedupe across categories: a cross-listed paper is one abstract, not two.
-  const seen = new Set();
-  const stones = [];
-  const failures = [];
-  const builtOn = new Set();
-  for (const cat of categories) {
-    try {
-      const feed = await fetchAbstracts(cat);
-      if (feed.builtOn) builtOn.add(feed.builtOn);
-      const before = stones.length;
-      for (const s of feed.stones) {
-        if (seen.has(s.arxivId)) continue;
-        seen.add(s.arxivId);
-        stones.push(s);
+  async function readFeeds() {
+    const seen = new Set();
+    const stones = [];
+    const failures = [];
+    const builtOn = new Set();
+    for (const cat of categories) {
+      try {
+        const feed = await fetchAbstracts(cat);
+        if (feed.builtOn) builtOn.add(feed.builtOn);
+        const before = stones.length;
+        for (const s of feed.stones) {
+          if (seen.has(s.arxivId)) continue;
+          seen.add(s.arxivId);
+          stones.push(s);
+        }
+        console.log(`warm-dig: feed ${cat}: ${feed.stones.length} new/cross, ` +
+                    `${stones.length - before} not already seen`);
+      } catch (err) {
+        failures.push(`${cat} → ${err.message}`);
       }
-      console.log(`warm-dig: feed ${cat}: ${feed.stones.length} new/cross, ` +
-                  `${stones.length - before} not already seen`);
-    } catch (err) {
-      failures.push(`${cat} → ${err.message}`);
     }
+    return { seen, stones, failures, builtOn };
   }
+
+  let { seen, stones, failures, builtOn } = await readFeeds();
 
   /* Warming yesterday is not a warm run, and it must not exit 0. See
      feedBuildDate: every abstract is already cached, so the numbers look
      healthier than a real run does. */
-  const today = new Date().toISOString().slice(0, 10);
-  const stale = [...builtOn].filter((d) => d < today);
-  if (builtOn.size && stale.length === builtOn.size) {
-    console.error(
-      `warm-dig: the feed is still ${[...builtOn].join(', ')} — arXiv has not ` +
-      `built ${today} yet (it rebuilds ~04:00 UTC). Warming this would cache ` +
-      `yesterday again. Run later.`,
-    );
-    process.exit(3);
+  function checkStaleFeed() {
+    const today = new Date().toISOString().slice(0, 10);
+    const stale = [...builtOn].filter((d) => d < today);
+    if (builtOn.size && stale.length === builtOn.size) {
+      console.error(
+        `warm-dig: the feed is still ${[...builtOn].join(', ')} — arXiv has not ` +
+        `built ${today} yet (it rebuilds ~04:00 UTC). Warming this would cache ` +
+        `yesterday again. Run later.`,
+      );
+      process.exit(3);
+    }
+    if (stale.length) {
+      console.warn(`warm-dig: some feeds are still on ${stale.join(', ')}, not ${today}`);
+    }
   }
-  if (stale.length) {
-    console.warn(`warm-dig: some feeds are still on ${stale.join(', ')}, not ${today}`);
+  checkStaleFeed();
+
+  const waitMs = parseInt(arg('wait-feed', '0'), 10) * 60_000;
+  let waitedMs = 0;
+  while (shouldWaitForFeed({
+    stoneCount: stones.length,
+    failureCount: failures.length,
+    now: new Date(),
+    waitedMs,
+    waitMs,
+  })) {
+    const waitedMinutes = waitedMs / 60_000;
+    const waitMinutes = waitMs / 60_000;
+    console.log(`warm-dig: today's feed is empty on a weekday — arXiv may not have filled it yet; ` +
+                `checking again in 5 min (waited ${waitedMinutes} of ${waitMinutes} min)`);
+    await new Promise((resolve) => setTimeout(resolve, FEED_POLL_MS));
+    ({ seen, stones, failures, builtOn } = await readFeeds());
+    checkStaleFeed();
+    waitedMs += FEED_POLL_MS;
   }
   /* An empty announcement feed is NOT an empty night's work, and conflating
      the two made `--lookback` unreachable on exactly the days it is for.
