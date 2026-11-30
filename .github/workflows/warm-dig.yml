@@ -42,7 +42,7 @@ on:
         type: string
       # Same deal — no default, so the repo variable stays meaningful.
       lookback:
-        description: 'Weekdays to warm, tonight included — blank uses ARXAVE_WARM_LOOKBACK, then 2'
+        description: 'Weekdays to warm, tonight included — blank uses ARXAVE_WARM_LOOKBACK, then 3'
         type: string
       dry_run:
         description: 'Embed but write nothing'
@@ -120,10 +120,13 @@ jobs:
           # Optional, and only raises OpenAlex's allowance: the warm asks about
           # one name per new paper's last author and caches the answers.
           OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
+        # Wait for weekday RSS filling after the empty-feed incident; extend
+        # the lookback after a holiday gap leaves earlier weekdays cold.
         run: |
           node warm-dig.mjs \
             --categories "${{ inputs.categories || vars.ARXAVE_WARM_CATEGORIES || 'quant-ph, cond-mat.mes-hall' }}" \
-            --lookback "${{ inputs.lookback || vars.ARXAVE_WARM_LOOKBACK || '2' }}" \
+            --lookback "${{ inputs.lookback || vars.ARXAVE_WARM_LOOKBACK || '3' }}" \
+            --wait-feed 90 \
             --presets ../docs/presets \
             --author-signal ../docs/feeds/author-signal \
             --embed-local \

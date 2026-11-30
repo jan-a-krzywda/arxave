@@ -17,12 +17,43 @@ import { fileURLToPath } from 'node:url';
 
 import {
   bareArxivId, cacheKeyText, coreEmbedText, coreRefs, cutoffDate, deLatex, DIM, doiKey,
-  embedChunk, feedBuildDate, fetchEarlier, MODEL, parseAtom, parseFeed,
+  embedChunk, FEED_POLL_MS, feedBuildDate, fetchEarlier, MODEL, parseAtom, parseFeed,
   presetUnits, reconstructAbstract, resolveEndpoint, withinCutoff, withPageText,
+  shouldWaitForFeed,
 } from './warm-dig.mjs';
 import { paperEmbedText, parseAnnouncementRSS, parseAtomEntries } from '../docs/assets/sieve-ui.mjs';
 
 const DEFAULT = 'https://ugxxakguqgpxpdfhgtsb.supabase.co/functions/v1/dig-cache';
+
+test('weekday feed waiting helper', () => {
+  const monday = new Date('2026-11-30T06:15Z');
+  const saturday = new Date('2026-11-28T06:15Z');
+  const sunday = new Date('2026-11-29T06:15Z');
+  const waitMs = 90 * 60_000;
+
+  assert.equal(shouldWaitForFeed({
+    stoneCount: 0, failureCount: 0, now: monday, waitedMs: 0, waitMs,
+  }), true);
+  assert.equal(shouldWaitForFeed({
+    stoneCount: 0, failureCount: 0, now: saturday, waitedMs: 0, waitMs,
+  }), false);
+  assert.equal(shouldWaitForFeed({
+    stoneCount: 0, failureCount: 0, now: sunday, waitedMs: 0, waitMs,
+  }), false);
+  assert.equal(shouldWaitForFeed({
+    stoneCount: 5, failureCount: 0, now: monday, waitedMs: 0, waitMs,
+  }), false);
+  assert.equal(shouldWaitForFeed({
+    stoneCount: 0, failureCount: 1, now: monday, waitedMs: 0, waitMs,
+  }), false);
+  assert.equal(shouldWaitForFeed({
+    stoneCount: 0, failureCount: 0, now: monday, waitedMs: waitMs, waitMs,
+  }), false);
+  assert.equal(shouldWaitForFeed({
+    stoneCount: 0, failureCount: 0, now: monday, waitedMs: 0, waitMs: 0,
+  }), false);
+  assert.equal(FEED_POLL_MS, 300_000);
+});
 
 /* Tests must not sit through arXiv's real three-second courtesy gap. */
 const NO_WAIT = { sleep: async () => {} };
