@@ -9352,15 +9352,15 @@
  "2611.37161": {
   "fields": {
    "kind": "new method",
-   "result": "Developed modular QUBO-solving framework on gate-based quantum architectures. Includes circuit construction in three basis sets, neural network and trotterized quantum annealing parameter initialization, and estimates run count needed to find global minimum.",
-   "question": "How to systematically construct, initialize, and execute variational quantum circuits to solve QUBO problems on NISQ devices?",
-   "prior": "Standard random parameter initialization for variational quantum optimization algorithms.",
-   "limits": "NISQ-era conditions with limited qubit counts and gate noise.",
+   "result": "Developed modular gate-based framework for Quadratic Unconstrained Binary Optimization (QUBO) using explicit circuit construction in three basis sets and neural network initialization of variational parameters that outperforms standard initialization.",
+   "question": "How to systematically construct quantum circuits and initialize variational parameters to solve QUBO problems on NISQ gate-based architectures?",
+   "prior": "",
+   "limits": "Demonstrated for NISQ-era gate-based quantum architectures.",
    "tools": [
     "variational quantum algorithms",
-    "QUBO mapping",
     "trotterized quantum annealing",
-    "neural network parameter initialization"
+    "neural network parameter initialization",
+    "QUBO matrix mapping"
    ],
    "figure": "",
    "figure_url": "",
@@ -9644,14 +9644,14 @@
  "2611.37539": {
   "fields": {
    "kind": "new method",
-   "result": "RMSC estimates quantum Hockey-stick divergence with sample complexity quasi-quadratic in inverse precision, completely independent of qubit count, on shallow circuits with classical post-processing debiasing.",
-   "question": "Can quantum Hockey-stick divergence be estimated efficiently on near-term hardware without exponential samples, deep fault-tolerant circuits, or heuristic training?",
+   "result": "Developed regularized Monte-Carlo shallow-circuit (RMSC) estimator for quantum Hockey-stick divergence with sample complexity quasi-quadratic in inverse precision and independent of qubit count.",
+   "question": "Can quantum Hockey-stick divergence between unknown states be estimated on near-term hardware without deep circuits or exponential sample scaling?",
    "prior": "",
-   "limits": "Requires auditing precision matching near-term circuit depth and gate fidelities; demonstrated within quantum differential privacy auditing context.",
+   "limits": "Requires classical post-processing to eliminate regularization bias; targeted to shallow circuits matching current gate fidelities.",
    "tools": [
-    "regularized Monte-Carlo method on shallow circuits (RMSC)",
+    "regularized Monte-Carlo shallow circuits (RMSC)",
     "classical post-processing debiasing",
-    "quantum differential privacy audit"
+    "quantum differential privacy auditing"
    ],
    "figure": "",
    "figure_url": "",
@@ -10580,6 +10580,79 @@
    "figure_caption": "Figure 7: Hardware benchmarks of CD-3 and Adaptive-CD-3 for $\\text{C}{\\vphantom{\\text{X}}}_{\\smash[t]{\\text{6}}}\\text{H}{\\vphantom{\\text{X}}}_{\\smash[t]{\\text{6}}}$ [ $\\mathrm{CAS}(4,4)$ ] on the ibm_basquecountry processor. (a) Absolute energy deviations $\\Delta E_{\\mathrm{abs}}$ [Eq. ( 13 )] across five bond distances. Error bars indicate the estimator-reported standard deviations of the energy estimates. Solid, dashed, and dash-dotted lines correspond to Raw, Readout-mitigated, and ZNE results, respectively. (b) Percentage reduction in absolute energy error achieved by ZNE relative to the Raw configuration, $\\eta_{\\mathrm{ZNE}}$ [Eq. ( 17 )].",
    "figure_gloss": "Absolute energy deviation relative to active-space FCI (panel a) and ZNE error-mitigation percentage improvement (panel b) versus C-C bond length in benzene on ibm_basquecountry, comparing CD-3 and Adaptive-CD-3 before and after ZNE.",
    "code": "https://github.com/Ruoqian-Xu/Resource-Efficient-Counterdiabatic-VQE-in-Symmetry-Reduced-Active-Spaces"
+  },
+  "seen": "2026-12-01",
+  "model": "gemini-3.7-flash",
+  "shape": 5,
+  "depth": "full"
+ },
+ "2611.40634": {
+  "fields": {
+   "kind": "new result",
+   "result": "Deterministic spin-photon interface yields time-bin spin-photon entanglement fidelity $>90\\%$, CHSH Bell inequality violation, and multipartite GHZ entanglement directly verified up to 4 qubits.",
+   "question": "Can high-fidelity spin control, indistinguishable photon emission, and multiphoton entanglement generation be combined deterministically in a single solid-state nanophotonic device?",
+   "prior": "",
+   "limits": "Operated at 4 K with an in-plane magnetic field of 5 T. Dominant Bell-state infidelities stem from optical excitation errors (2.9%), phonon-induced pure dephasing (2.8%), and finite optical cyclicity (1.5%).",
+   "tools": [
+    "InAs quantum dot electron spin",
+    "planar photonic-crystal waveguide",
+    "nuclear spin cooling",
+    "dynamical decoupling (CPMG-like refocusing)",
+    "time-bin encoding"
+   ],
+   "figure": "S4.F4",
+   "figure_url": "https://arxiv.org/html/2611.40634v1/Fig4.png",
+   "figure_caption": "Figure 4: Measured and projected multiphoton entanglement fidelities . a) GHZ state fidelity as a function of the number of qubits. Blue dots: measured data from the present device as it runs today. Blue diamonds: extension of the device’s performance to higher qubit numbers. Red stars: the current device with an optimally timed pulse sequence, free of detector dead time (cf. main text). Purple triangles: projection at a higher magnetic field of $9$ T along with the optimal pulse sequence, which simultaneously improves the spin properties and optical excitation fidelity with larger Zeeman splittings. Green circles: projection with higher cyclicity and indistinguishability, marking the start of the fault-tolerant regime. b) Simulated entanglement infidelity for Bell states, split into spin components (blue) and photonic components (red). Spin coherence error refers to contributions from imperfect echo rephasing, while spin control errors include spin-rotation and spin initialization infidelities. The spin contribution is expected to reach the fault-tolerant level with a larger magnetic field, while the photonic contribution requires both a higher cyclicity and further suppression of phonon-induced decoherence.",
+   "figure_gloss": "GHZ state fidelity plotted against qubit count (left) and Bell-state infidelity error breakdown by physical origin (right). Fidelities match microscopic simulations and project genuine entanglement exceeding 50% up to 8 qubits under optimized sequences.",
+   "code": ""
+  },
+  "seen": "2026-12-01",
+  "model": "gemini-3.7-flash",
+  "shape": 5,
+  "depth": "full"
+ },
+ "2611.40935": {
+  "fields": {
+   "kind": "new result",
+   "result": "Realized logical entangling gate on single-ion spin-cat qubits with detected-erasure post-selection infidelity of $1.9(1.3)\\times 10^{-5}$ ($95\\%$ upper bound $4\\times 10^{-5}$). Gate flags $99.97\\%$ of errors as erasures.",
+   "question": "Can an entangling gate between single-atom multilevel logical qubits be engineered so its dominant errors are detected or corrected locally by the code?",
+   "prior": "",
+   "limits": "Infidelity conditioned on no detected erasure. Relies on post-selection of erasures requiring an outer code for fault-tolerance. Raw gate errors and photon scattering not eliminated without detection.",
+   "tools": [
+    "spin-cat encoding in ${}^{40}\\text{Ca}^{+}$ $D_{5/2}$ manifold ($J=5/2$)",
+    "cryogenic surface-electrode trap",
+    "bichromatic Raman spin-dependent force linear in $\\hat{J}_{z}$",
+    "RF and tensor light-shift $\\mathrm{SU}(6)$ control"
+   ],
+   "figure": "S2.F2",
+   "figure_url": "https://arxiv.org/html/2611.40935v1/fig_logical_entangling_gate.png",
+   "figure_caption": "Figure 2: Logical entangling gate benchmarking and correction of motional errors. a, Parity oscillations of the logical Bell state, raw and with error detection. Lines are fits and shaded bands are $1\\sigma$ fit uncertainties. b, Experimental results for logical Bell-state error versus injected Raman power offset for unmitigated, error-corrected, and error-detected gates, demonstrating decreased error from both error detection and correction. Lines and shaded bands show predictions from independent measurements with $1\\sigma$ uncertainties, and error bars denote $1\\sigma$ fidelity uncertainties. Vertical line and shaded region show estimated break-even power offset value and its uncertainty. Inset: the three parity scans taken at a 1.11% power offset. c, Logical Bell-state infidelity versus the magnitude $|\\alpha|$ of a spin-independent displacement with random phase applied midway through the first loop of the gate (top axis, corresponding kick duration), raw, with recovery (corrected) and with error detection. Vertical line and shaded region show estimated break-even mid-gate kick error value and its uncertainty. Inset: infidelity with error detection on an expanded scale. Lines are predictions from independent calibrations, with $1\\sigma$ bands. Recovery lowers the error for $|\\alpha|>0.7(1)$ . d, Pulse sequence for encoding, entangling, decoding, two-mode error correction, parity analysis, erasure detection and readout; optional stages are shown in dashed boxes. e, Autonomous recovery sequence used for error correction of logical Bell states. First, if necessary ( c ), the error populations of the states are swapped: $\\Ket{\\mathcal{E}_{1}\\mathbb{0}}\\leftrightarrow\\Ket{\\mathcal{E}_{2}\\mathbb{0}}$ and $\\Ket{\\mathcal{E}_{1}\\mathbb{1}}\\leftrightarrow\\Ket{\\mathcal{E}_{2}\\mathbb{1}}$ . Then a two-tone, two-photon drive is used to move the two ions’ errors into orthogonal superpositions of the COM and stretch modes while recovering the error-free logical state (Methods). Error bars are $1\\sigma$ statistical uncertainties. Trials per point: 100 (raw) and 400 (detected) in a ; 4,900 (raw and corrected) and 7,300 (detected) per offset, doubled at zero offset in b ; 2,100 (raw and corrected) and 1,600 (detected) in c .",
+   "figure_gloss": "Parity oscillations of the logical Bell state before and after error detection, and Bell-state infidelity versus injected Raman intensity and motional noise under error correction and detection.",
+   "code": ""
+  },
+  "seen": "2026-12-01",
+  "model": "gemini-3.7-flash",
+  "shape": 5,
+  "depth": "full"
+ },
+ "2611.40907": {
+  "fields": {
+   "kind": "new result",
+   "result": "Dispersive resonator-qubit punchout shift persists up to 2 K in Nb/Al/AlOx/Al/Nb multilayer transmons, with $T_{1}=1.5$–$2.5$ µs and $T_{2}^{*}=2.0$–$3.0$ µs at 50 mK for an 8.755 GHz qubit.",
+   "question": "Can proximity-coupled Nb/Al/AlOx/Al/Nb Josephson junctions support transmon dispersive coupling and coherence at temperatures well above dilution refrigerator limits?",
+   "prior": "Coherence and dispersive operation up to 0.87 K using Nb multilayer junctions (Anferov et al. 2025); standard Al reference transmon degraded by 500 mK.",
+   "limits": "Substantial thermal occupation at 2 K for 5.77 GHz resonator and 8.755 GHz qubit; coherence times tracked only up to 400 mK; possible residual sidewall dielectric TLS loss.",
+   "tools": [
+    "Nb/Al/AlOx/Al/Nb multilayer Josephson junctions",
+    "power-dependent resonator punchout spectroscopy",
+    "Usadel-equation proximity modelling",
+    "thermal master equation QuTiP simulations"
+   ],
+   "figure": "S5.F5",
+   "figure_url": "https://arxiv.org/html/2611.40907v1/Figures/figures_NbAl/6_punchout_2x2.png",
+   "figure_caption": "Figure 5 : Punchout sweeps of the readout resonator at $50\\,\\mathrm{mK}$ , $1\\,\\mathrm{K}$ , $1.6\\,\\mathrm{K}$ , and $2\\,\\mathrm{K}$ . The probe powers are specified at the room-temperature VNA output rather than at the chip. The dispersive frequency shift between the low- and high-power resonances remains visible up to $2\\,\\mathrm{K}$ , where the resonance becomes less well defined.",
+   "figure_gloss": "Readout resonator transmission vs probe frequency across varying drive powers, showing persistent frequency separation between low-power dressed and high-power punchout states from 50 mK up to 2 K.",
+   "code": ""
   },
   "seen": "2026-12-01",
   "model": "gemini-3.7-flash",

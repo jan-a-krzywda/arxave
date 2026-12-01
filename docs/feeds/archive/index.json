@@ -8,28 +8,28 @@
           "date": "2026-12-01",
           "feeds": {
             "qs-a": {
-              "items": 7,
-              "paydirt": 2
-            },
-            "qs-b": {
-              "items": 8,
-              "paydirt": 5
-            },
-            "qs-c": {
               "items": 8,
               "paydirt": 4
             },
+            "qs-b": {
+              "items": 8,
+              "paydirt": 6
+            },
+            "qs-c": {
+              "items": 8,
+              "paydirt": 8
+            },
             "qs-d": {
-              "items": 6,
-              "paydirt": 1
+              "items": 7,
+              "paydirt": 2
             },
             "qs-e": {
-              "items": 6,
+              "items": 8,
               "paydirt": 2
             },
             "qs-f": {
               "items": 8,
-              "paydirt": 7
+              "paydirt": 8
             },
             "qs-g": {
               "items": 8,
@@ -37,7 +37,7 @@
             },
             "qs-h": {
               "items": 8,
-              "paydirt": 8
+              "paydirt": 6
             },
             "qs-i": {
               "items": 8,

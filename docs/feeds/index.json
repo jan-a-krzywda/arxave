@@ -15,38 +15,38 @@
     },
     "qs-a": {
       "name": "Spin qubit devices and figures of merit",
-      "items": 7,
-      "paydirt": 2,
+      "items": 8,
+      "paydirt": 4,
       "updated": "2026-12-01"
     },
     "qs-b": {
       "name": "Gate and device benchmarking",
       "items": 8,
-      "paydirt": 5,
+      "paydirt": 6,
       "updated": "2026-12-01"
     },
     "qs-c": {
       "name": "Application benchmarks",
       "items": 8,
-      "paydirt": 4,
+      "paydirt": 8,
       "updated": "2026-12-01"
     },
     "qs-d": {
       "name": "Calibration, tuning and drift",
-      "items": 6,
-      "paydirt": 1,
+      "items": 7,
+      "paydirt": 2,
       "updated": "2026-12-01"
     },
     "qs-e": {
       "name": "Control electronics and cryogenics",
-      "items": 6,
+      "items": 8,
       "paydirt": 2,
       "updated": "2026-12-01"
     },
     "qs-f": {
       "name": "Software stack: compilers and pulse level",
       "items": 8,
-      "paydirt": 7,
+      "paydirt": 8,
       "updated": "2026-12-01"
     },
     "qs-g": {
@@ -58,7 +58,7 @@
     "qs-h": {
       "name": "Error correction route",
       "items": 8,
-      "paydirt": 8,
+      "paydirt": 6,
       "updated": "2026-12-01"
     },
     "qs-i": {
