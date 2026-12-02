@@ -5,10 +5,9 @@
     <title>The Dig — Calibration, tuning and drift</title>
     <link>https://arxave.com/?preset=qs-d</link>
     <atom:link href="https://arxave.com/feeds/qs-d.xml" rel="self" type="application/rss+xml"/>
-    <description>Papers relevant to operating, benchmarking, integrating and using a semiconductor spin-qubit quantum computer of at least 16 qubits that is co-located with and integrated into an HPC system. Today&apos;s arXiv announcement, ranked against the Calibration, tuning and drift preset. Today&apos;s ranked reading list is led by 2611.39462, a Read-rated paper quantifying a sub-2-microsecond FPGA-to-GPU quantum error-correction decoding round trip and clarifying how control electronics and decoding can be routed to HPC resources; the remaining Skim-rated items provide adjacent context, including an error-correctable entangling gate for single-ion logical qubits in 2611.40935, deterministic multiphoton entanglement in a semiconductor electron-spin device in 2611.40634, dual-bath ground-state preparation with reduced two-qubit gate counts in 2611.39932, topology-constrained differentiable ansatz search in 2611.37440, and a modular QUBO-to-gate-circuit framework with variational-parameter initialization in 2611.37161.</description>
-    <arxave:summary>Today&apos;s ranked reading list is led by 2611.39462, a Read-rated paper quantifying a sub-2-microsecond FPGA-to-GPU quantum error-correction decoding round trip and clarifying how control electronics and decoding can be routed to HPC resources; the remaining Skim-rated items provide adjacent context, including an error-correctable entangling gate for single-ion logical qubits in 2611.40935, deterministic multiphoton entanglement in a semiconductor electron-spin device in 2611.40634, dual-bath ground-state preparation with reduced two-qubit gate counts in 2611.39932, topology-constrained differentiable ansatz search in 2611.37440, and a modular QUBO-to-gate-circuit framework with variational-parameter initialization in 2611.37161.</arxave:summary>
+    <description>Papers relevant to operating, benchmarking, integrating and using a semiconductor spin-qubit quantum computer of at least 16 qubits that is co-located with and integrated into an HPC system. Today&apos;s arXiv announcement, ranked against the Calibration, tuning and drift preset.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 01 Dec 2026 06:34:58 GMT</lastBuildDate>
-    <pubDate>Tue, 01 Dec 2026 06:34:58 GMT</pubDate>
+    <lastBuildDate>Wed, 02 Dec 2026 05:21:35 GMT</lastBuildDate>
+    <pubDate>Wed, 02 Dec 2026 05:21:35 GMT</pubDate>
   </channel>
 </rss>
