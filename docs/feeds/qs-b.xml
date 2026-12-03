@@ -5,9 +5,10 @@
     <title>The Dig — Gate and device benchmarking</title>
     <link>https://arxave.com/?preset=qs-b</link>
     <atom:link href="https://arxave.com/feeds/qs-b.xml" rel="self" type="application/rss+xml"/>
-    <description>Papers relevant to operating, benchmarking, integrating and using a semiconductor spin-qubit quantum computer of at least 16 qubits that is co-located with and integrated into an HPC system. Today&apos;s arXiv announcement, ranked against the Gate and device benchmarking preset.</description>
+    <description>Papers relevant to operating, benchmarking, integrating and using a semiconductor spin-qubit quantum computer of at least 16 qubits that is co-located with and integrated into an HPC system. Today&apos;s arXiv announcement, ranked against the Gate and device benchmarking preset. Today’s ranked reading list is led by 2612.04055, a must-read on common decoherence sweet spots and long Hahn-echo coherence in aligned hole spin qubits, followed by skims on real-time QEC decoding and HPC offload (2612.02257, 2612.01694), scalable compilation and variational compilation (2612.04231, 2612.03441), calibration-faithful digital twins (2612.00700), compact charge/spin-qubit models for cryogenic control co-simulation (2612.01906), and helium cryogenic plant integration for quantum data centers (2612.04207).</description>
+    <arxave:summary>Today’s ranked reading list is led by 2612.04055, a must-read on common decoherence sweet spots and long Hahn-echo coherence in aligned hole spin qubits, followed by skims on real-time QEC decoding and HPC offload (2612.02257, 2612.01694), scalable compilation and variational compilation (2612.04231, 2612.03441), calibration-faithful digital twins (2612.00700), compact charge/spin-qubit models for cryogenic control co-simulation (2612.01906), and helium cryogenic plant integration for quantum data centers (2612.04207).</arxave:summary>
     <language>en-us</language>
-    <lastBuildDate>Wed, 02 Dec 2026 06:20:10 GMT</lastBuildDate>
-    <pubDate>Wed, 02 Dec 2026 06:20:10 GMT</pubDate>
+    <lastBuildDate>Thu, 03 Dec 2026 06:12:17 GMT</lastBuildDate>
+    <pubDate>Thu, 03 Dec 2026 06:12:17 GMT</pubDate>
   </channel>
 </rss>
