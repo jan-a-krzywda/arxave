@@ -10662,15 +10662,15 @@
  "2612.02583": {
   "fields": {
    "kind": "new result",
-   "result": "Fabricated waveguide-coupled Fishbone photonic crystal cavities in thin-film 4H-SiC maintain intrinsic quality factor $Q_{\\mathrm{int}} \\approx 1.7 \\times 10^4$ while external quality factor $Q_{\\mathrm{ext}}$ follows simulated coupling designs.",
-   "question": "Can waveguide-coupled TM photonic crystal cavities in 4H-SiCOI be fabricated with engineered outcoupling to optimize remote entanglement generation for V2 color centers?",
+   "result": "Fabricated waveguide-coupled Fishbone photonic crystal cavities for $V_2$ centers in 4H-SiC maintain intrinsic quality factors $Q_i \\approx 1.7 \\times 10^4$ while external coupling rates match simulations, projecting substantial rate-fidelity trade-off enhancements for Barrett-Kok remote entanglement.",
+   "question": "Can waveguide-coupled photonic crystal cavities in thin-film 4H-SiC reliably achieve engineered outcoupling while preserving high intrinsic quality factors for color-center-based remote entanglement?",
    "prior": "",
-   "limits": "Entanglement rates and fidelity trade-offs are evaluated via numerical modeling based on measured cavity parameters rather than demonstrated remote entanglement.",
+   "limits": "Entanglement rates and fidelities are derived from numerical modeling using measured cavity parameters rather than live remote-entanglement demonstrations.",
    "tools": [
-    "4H-silicon carbide on insulator (SiCOI)",
-    "Fishbone photonic crystal cavity",
-    "Barrett-Kok entanglement protocol modeling",
-    "finite-difference time-domain (FDTD) simulations"
+    "waveguide-coupled Fishbone photonic crystal cavities",
+    "thin-film 4H-silicon carbide (SiCOI)",
+    "$V_2$ silicon vacancy color centers",
+    "Barrett-Kok entanglement protocol modeling"
    ],
    "figure": "",
    "figure_url": "",
@@ -11000,14 +11000,14 @@
  "2612.01272": {
   "fields": {
    "kind": "new result",
-   "result": "Evolutionary optimization identifies two micromagnet designs for EDSR silicon spin qubits: one yielding robust position-tolerant performance with maximum $Q = 10.4$ ($Q \\ge 10$ over 6800 nm$^2$), the other peaking at $Q = 370$ with tolerance area reduced to 67 nm$^2$.",
-   "question": "How can micromagnet geometries be optimized in multi-quantum-dot arrays to maximize qubit quality factor $Q$ while preserving addressability?",
+   "result": "Evolutionary optimization yields two distinct micromagnet designs: one achieves maximum quality factor $Q = 10.4$ with a broad position-tolerance area of 6800 nm$^2$ maintaining $Q \\ge 10$; the other achieves peak $Q = 370$ but restricts the $Q \\ge 10$ tolerance area to 67 nm$^2$.",
+   "question": "How to optimize micromagnet geometry in multiple quantum dot arrays to balance spin-qubit quality factor against individual addressability and positional tolerance.",
    "prior": "",
-   "limits": "Numerical simulation only; assumes specific constraints on individual addressability and dot geometry.",
+   "limits": "Numerical simulation only; assumes specific addressability constraints and planar quantum dot array layout.",
    "tools": [
     "evolutionary algorithm",
-    "micromagnet-assisted EDSR simulation",
-    "silicon spin-qubit array model"
+    "micromagnet-assisted electric-dipole spin resonance (EDSR)",
+    "numerical magnetic field simulation"
    ],
    "figure": "",
    "figure_url": "",
@@ -11267,14 +11267,14 @@
  "2612.01754": {
   "fields": {
    "kind": "new method",
-   "result": "Calculated exciton binding energy and radiative decay times in CdSe/ZnTe type-II core/shell quantum dots across varying layer radii using an axisymmetric self-consistent finite element approach.",
-   "question": "How do core and shell radii dictate exciton binding energy and radiative recombination time in type-II spherical quantum dots?",
+   "result": "Exciton binding energy and radiative decay times computed via an axisymmetric self-consistent finite element framework in CdSe/ZnTe type-II core/shell quantum dots as functions of layer radii.",
+   "question": "How to accurately compute exciton binding energy and radiative lifetime in spherical type-II core/shell quantum dots despite the multi-dimensional excitonic interaction Hamiltonian?",
    "prior": "",
-   "limits": "Restricted to axial symmetry; assumes no external fields or fields aligned strictly parallel to the symmetry axis.",
+   "limits": "Restricted to structures with axial symmetry; no external fields or fields aligned strictly along symmetry axis; simulation only.",
    "tools": [
     "axisymmetric finite element model",
     "self-consistent iterative method",
-    "CdSe/ZnTe core/shell quantum dots"
+    "effective mass approximation"
    ],
    "figure": "",
    "figure_url": "",
@@ -11290,13 +11290,13 @@
  "2612.04207": {
   "fields": {
    "kind": "theory",
-   "result": "Centralized helium cryogenic plant integration offers thermodynamic efficiency and operational cost advantages over distributed cryocoolers for precooling dilution refrigerators at future quantum computing data center scales.",
-   "question": "Whether centralized helium cryogenic plants outperform conventional cryocooler-based precooling for scaling superconducting qubit quantum data centers.",
+   "result": "Centralized helium cryogenic plants evaluated as replacement for cryocoolers in precooling large-scale dilution refrigerators to liquid helium temperatures for superconducting quantum data centers.",
+   "question": "Whether centralized helium cryogenic plants offer efficiency and cost advantages over individual cryocoolers for precooling dilution refrigerators in future quantum computing data centers.",
    "prior": "",
-   "limits": "Theoretical and economic modeling assuming large-scale quantum data center workloads.",
+   "limits": "Theoretical and economic modeling assuming large-scale quantum data centers using superconducting qubits and $^3\\text{He}/^4\\text{He}$ dilution refrigerators.",
    "tools": [
-    "thermodynamic efficiency analysis",
-    "cryogenic plant integration modeling",
+    "thermodynamic efficiency modeling",
+    "cryogenic plant integration analysis",
     "cost assessment"
    ],
    "figure": "",
@@ -11386,15 +11386,14 @@
  "2612.02109": {
   "fields": {
    "kind": "review",
-   "result": "Surveys the open quantum system framework for quarkonium dynamics in the quark-gluon plasma, focusing on Lindblad-form quantum master equations, color transitions, decoherence, and connections to semiclassical transport.",
-   "question": "How can quarkonium nonequilibrium dynamics, dissociation, and suppression in the quark-gluon plasma be described systematically using open quantum system master equations?",
+   "result": "Surveys the open quantum system framework and Lindblad master equations for non-equilibrium quarkonium evolution in the QGP, mapping relations between quantum master equations, complex or stochastic potentials, and semiclassical Boltzmann transport.",
+   "question": "How can open quantum systems and quantum master equations describe non-equilibrium quarkonium dynamics, color transitions, and suppression in a quark-gluon plasma?",
    "prior": "",
-   "limits": "Timescale hierarchy depends on bound state size; requires separation of environmental and intrinsic quarkonium timescales.",
+   "limits": "Hierarchy of timescales dependent on bound-state size; relies on weak coupling or non-relativistic effective field theory approximations for the heavy quark-antiquark pair.",
    "tools": [
-    "open quantum systems",
+    "open quantum systems framework",
     "Lindblad quantum master equation",
-    "effective field theories",
-    "stochastic and complex potentials",
+    "potential non-relativistic QCD (pNRQCD)",
     "semiclassical Boltzmann transport"
    ],
    "figure": "",
@@ -11460,15 +11459,16 @@
  "2612.01535": {
   "fields": {
    "kind": "new method",
-   "result": "Consensus matching with Relay-BP fallback achieves 4.0-9.1 times lower mean decoding time and 6.4-6.8 times lower 99.9th-percentile time at equal logical error rate, or 1.7-3.0 times lower logical error rate at equal mean time.",
-   "question": "Can minimum-weight perfect matching be used as the primary decoder stage for non-matchable QLDPC codes under circuit-level noise to improve runtime?",
-   "prior": "Relay-BP alone on the same benchmarks.",
-   "limits": "Simulated circuit-level noise on $[[144, 12, 12]]$ bivariate bicycle and $[[225, 9, 6]]$ hypergraph product codes.",
+   "result": "Consensus matching reduces mean decoding time by 4.0-9.1 times and 99.9th-percentile time by 6.4-6.8 times relative to Relay-BP at equal logical error rate; lowers logical error rate by 1.7-3.0 times at equal mean decoding time.",
+   "question": "Can minimum-weight perfect matching decode non-matchable QLDPC codes under circuit-level noise without relying primarily on belief propagation?",
+   "prior": "Relay-BP alone on the same codes.",
+   "limits": "Numerical simulations on $[[144, 12, 12]]$ bivariate bicycle code and $[[225, 9, 6]]$ hypergraph product code under circuit-level noise.",
    "tools": [
     "consensus matching",
     "minimum-weight perfect matching (MWPM)",
-    "Relay belief propagation (Relay-BP) fallback",
-    "dual cost updates"
+    "dual updates",
+    "Relay-BP fallback",
+    "circuit-level noise simulation"
    ],
    "figure": "",
    "figure_url": "",
@@ -11483,16 +11483,16 @@
  },
  "2612.01970": {
   "fields": {
-   "kind": "new method",
-   "result": "Discovered unique magic state distillation protocol based on two-qubit stabilizer codes using a $[\\[2, 1, 1\\]]$ repetition code. Distills noisy inputs toward target state $\\cos(\\theta_\\star/2)|0\\rangle+\\sin(\\theta_\\star/2)|1\\rangle$ with $\\theta_\\star\\approx0.996$, reducing non-Clifford gate count in single-qubit synthesis.",
+   "kind": "new result",
+   "result": "Unique MSD protocol based on two-qubit stabilizer codes achieves distillation using a $[[2, 1, 1]]$ repetition code toward target state $\\cos(\\theta_\\star/2)|0\\rangle+\\sin(\\theta_\\star/2)|1\\rangle$ with $\\theta_\\star\\approx0.996$. Adding rotation associated with this state to Clifford+$T$ reduces average non-Clifford gate counts for single-qubit synthesis at fixed accuracy.",
    "question": "What is the smallest magic state distillation protocol based on qubit stabilizer codes?",
-   "prior": "Smallest known stabilizer-code magic state distillation protocol used a $[\\[3, 1, 1\\]]$ code.",
-   "limits": "Circuit-level noise evaluated via logical-level numerical simulations; distillable region restricted to specific input noise regimes.",
+   "prior": "Smallest known qubit stabilizer MSD protocol used a $[[3, 1, 1]]$ code.",
+   "limits": "Distills specific noisy input states under circuit-level noise; logical distillation demonstration tested under $[[7, 1, 3]]$ Steane code.",
    "tools": [
-    "$[\\[2, 1, 1\\]]$ repetition code",
-    "stabilizer formalism",
-    "gate synthesis with Clifford+$T$",
-    "$[\\[7, 1, 3\\]]$ Steane code simulations"
+    "$[[2, 1, 1]]$ repetition code",
+    "magic state distillation",
+    "Clifford+$T$ gate synthesis",
+    "$[[7, 1, 3]]$ Steane code simulation"
    ],
    "figure": "",
    "figure_url": "",
@@ -11653,15 +11653,15 @@
  "2612.03515": {
   "fields": {
    "kind": "new method",
-   "result": "Fermionic extension of or-represented quantum algebra (ORQA) dynamically tracks restricted fermionic operator strings, simulating Trotterized quantum annealing on $8\\times 8$ Fermi-Hubbard lattice and LUCJ circuits up to decacene $\\mathrm{C}_{42}\\mathrm{H}_{24}$. Early-evaluation heuristic cuts circuit simulation complexity by several orders of magnitude with zero accuracy loss.",
-   "question": "How to scale sparse operator-propagation dynamics directly to fermionic systems governed by quadratic and quartic operators without mapping to spins?",
-   "prior": "Standard ORQA was limited to spin systems.",
-   "limits": "Restricted to dynamics approximated accurately by truncated sets of fermionic operator strings; relies on Trotterization.",
+   "result": "Fermionic extension of or-represented quantum algebra (ORQA) dynamically tracks restricted fermionic operator strings, simulating Trotterized quantum annealing on an $8\\times 8$ spinless Fermi-Hubbard lattice and local unitary cluster Jastrow circuits up to decacene $\\mathrm{C}_{42}\\mathrm{H}_{24}$.",
+   "question": "Can sparse operator-propagation techniques be extended directly to quadratic and quartic fermionic dynamics to enable large-scale simulations in quantum chemistry and condensed matter?",
+   "prior": "",
+   "limits": "Approximation accuracy depends on truncation of dynamically generated fermionic operator strings; tested on spinless Fermi-Hubbard models and planar polycyclic aromatic hydrocarbons.",
    "tools": [
     "fermionic or-represented quantum algebra (ORQA)",
     "sparse fermionic operator propagation",
-    "Trotterized real- and imaginary-time evolution",
-    "early-evaluation heuristic"
+    "early-evaluation heuristic",
+    "Trotterized circuit simulation"
    ],
    "figure": "",
    "figure_url": "",
@@ -11814,6 +11814,175 @@
    "figure_caption": "Figure 5: Magnitude of the process matrix $\\lvert\\chi\\rvert$ reconstructed under unitary evolution in the Pauli basis $\\{I,X,Y,Z\\}$ for the $t_{g}=49.33~\\mathrm{ns}$ control sequence. (a) Process matrix before correction of the accumulated relative phase, with $F_{\\rm process}=1.564\\%$ . (b) Process matrix after applying the output phase correction, yielding $F_{\\rm process}=99.810\\%$ . The wireframe indicates the ideal identity process, and both panels use the same scale.",
    "figure_gloss": "Process matrix magnitudes in the Pauli basis before and after applying an output relative phase correction $\\theta = -165.6^{\\circ}$, boosting process fidelity from 1.564% to 99.810%.",
    "code": ""
+  },
+  "seen": "2026-12-03",
+  "model": "gemini-3.7-flash",
+  "shape": 5,
+  "depth": "full"
+ },
+ "2612.01736": {
+  "fields": {
+   "kind": "theory",
+   "result": "Classically computable global expectations (such as parity moments or QAOA score moments) certify quantum benchmark performance without yielding a classical replacement or simulator. Turning such benchmark guarantees into classical algorithms that match performance requires much stronger conditional access, known Fourier support, or explicit circuit descriptions.",
+   "question": "Does the ability to classically benchmark a quantum heuristic algorithm at scale without running it inherently enable a classical algorithm to reproduce or replace its performance?",
+   "prior": "",
+   "limits": "Applies to heuristic optimization (QAOA, decoded quantum interferometry) and generative models (IQP circuit Born machines); ideal, noise-free circuit assumptions.",
+   "tools": [
+    "Fourier analysis of Boolean functions",
+    "Heisenberg propagation on bounded-degree causal cones",
+    "statistical-query and small-bias distribution bounds",
+    "Hölder and Cauchy–Schwarz moment bounds"
+   ],
+   "figure": "",
+   "figure_url": "",
+   "figure_caption": "",
+   "figure_gloss": "",
+   "code": ""
+  },
+  "seen": "2026-12-03",
+  "model": "gemini-3.7-flash",
+  "shape": 5,
+  "depth": "full"
+ },
+ "2612.02180": {
+  "fields": {
+   "kind": "new result",
+   "result": "Elliptical $80\\times 40\\text{ nm}$ V-MTJs achieve field-free stochastic switching with lower bitstream bias than circular counterparts, passing $97\\%$ of NIST SP 800-22 tests with lightweight LFSR conditioning.",
+   "question": "Can shape-induced in-plane anisotropy eliminate the requirement for external magnetic fields in voltage-controlled magnetic tunnel junction entropy sources?",
+   "prior": "",
+   "limits": "Tested across 20 pairs of elliptical and circular devices on a single wafer; requires post-processing conditioning circuit to pass NIST SP 800-22 test suite.",
+   "tools": [
+    "elliptical and circular V-MTJ nanopillars",
+    "voltage-controlled magnetic anisotropy (VCMA)",
+    "micromagnetic simulations",
+    "LFSR-inspired conditioning circuit"
+   ],
+   "figure": "",
+   "figure_url": "",
+   "figure_caption": "",
+   "figure_gloss": "",
+   "code": ""
+  },
+  "seen": "2026-12-03",
+  "model": "gemini-3.7-flash",
+  "shape": 5,
+  "depth": "abstract"
+ },
+ "2612.02666": {
+  "fields": {
+   "kind": "new result",
+   "result": "Adaptive quantum kernels achieved higher test balanced accuracy than selected classical baselines in 20 of 25 comparisons (80% of cases) across five small real-world datasets. Kernel classifier optimization produced an average gain of 13.8 percentage points in mean test balanced accuracy.",
+   "question": "Can adaptive quantum kernels achieve higher classification performance than classical models when trained on small, real-world datasets?",
+   "prior": "Classical baselines selected via five-fold cross-validation among support vector machines (linear, RBF, sigmoid, polynomial), logistic regression, nearest neighbours, random forests, and multilayer perceptrons.",
+   "limits": "Evaluated only on five binary datasets with $10^2$ to $10^3$ samples; simulated classically on GPUs rather than physical quantum hardware; Bayes error rates unknown.",
+   "tools": [
+    "amplitude encoding",
+    "data reuploading parameterized quantum circuits",
+    "kernel classifier optimization",
+    "five-fold cross-validation"
+   ],
+   "figure": "S4.F5",
+   "figure_url": "https://arxiv.org/html/2612.02666v1/fig_5_balanced_accuracy_differences.svg",
+   "figure_caption": "Figure 5: Difference in test balanced accuracy $\\Delta_{s}$ , defined in Eq. ( 14 ), between the quantum results for $f_{\\mathrm{fin}}$ and the results obtained after selecting among all classical methods listed in Sec. 4.2 . Each quantum value is the average over five repetitions for the corresponding dataset and split. Each symbol represents one train–test split, and different symbols identify the datasets. Positive values indicate higher quantum test balanced accuracy, while negative values indicate higher classical test balanced accuracy.",
+   "figure_gloss": "Difference in test balanced accuracy $\\Delta_s$ between the adaptive quantum kernel and the best classical baseline across five random train-test splits for each dataset. Points above zero indicate higher accuracy for the quantum model.",
+   "code": ""
+  },
+  "seen": "2026-12-03",
+  "model": "gemini-3.7-flash",
+  "shape": 5,
+  "depth": "full"
+ },
+ "2612.00806": {
+  "fields": {
+   "kind": "new result",
+   "result": "Minimizing hardware noise in symmetry-breaking VQE does not require minimizing the pair-flip budget $\\varepsilon$; accuracy is controlled by relieving rotation angles on the conserving Ising channel $R_{zz}$. Nonlocal links lose advantage under correlated two-qubit faults, but collective-Ising scheduling allows nonlocal-Ising layouts to beat nearest-neighbor layouts under parallel dephasing.",
+   "question": "Does minimizing noisy error in a symmetry-breaking VQE require pinching the symmetry-breaking budget to the smallest threshold that closes the reachability deficit, or does hardware vulnerability originate elsewhere?",
+   "prior": "",
+   "limits": "Spin chains up to $N=10$, depth $L \\le 4$, no finite-shot sampling noise, and no pulse-level crosstalk.",
+   "tools": [
+    "variational quantum eigensolver",
+    "exact state-vector and density-matrix simulations",
+    "reverse-mode adjoint perturbation theory",
+    "correlated two-qubit Pauli noise model"
+   ],
+   "figure": "S5.F4",
+   "figure_url": "https://arxiv.org/html/2612.00806v1/fig4_stageE_boundary.svg",
+   "figure_caption": "Figure 4: Architectural boundaries, gate-family dephasing dilution, and resource normalizations ( $N=8,L=2,\\alpha_{H}=1.5,\\varepsilon=0.24$ , held-out seeds $5\\text{--}14$ means). (a) Fixed per-gate error $p=10^{-3}$ versus $K$ across Ideal-1q, Asym-1q, and Corr-2q (raw $e_{p}$ and verified $e_{\\mathrm{sv}}$ ); inset shows $e_{\\mathrm{clean}}(K)$ for $\\alpha_{H}=0.5$ (blue circles), $1.0$ (orange squares), and $1.5$ (purple triangles). (b) Paired difference $\\Delta e_{p}^{(a)}=e_{p}^{(a)}-e_{p}^{(\\mathrm{NN})}$ (dimensionless fractions on a symmetric-logarithmic symlog ordinate, $95\\%$ paired bootstrap intervals, where $\\Delta e_{p}^{(a)} 15 ) for Ideal-1q and Corr-2q, respectively. (c) Gate-family decomposition of intensive pure-dephasing cost $F_{Z}=\\sum_{f}w_{f}F_{Z}^{(f)}$ , showing within-family reduction in Complete, where within-family softening accounts for $90\\%\\text{--}98\\%$ of the gain and lowers $F_{Z}^{(G_{+})}$ to $0.240$ . (d) Resource-model comparison at fixed fault exposure $\\lambda=0.30$ (Ideal-1q Z-only vs Corr-2q) and $T_{2}$ -limited parallel depth ( $p_{\\mathrm{tick}}=10^{-3}$ , Pairwise vs optimistic Global- $R_{zz}$ ); open circles highlight the optimal topologies under fixed- $\\lambda$ Ideal-1q Z-only (Complete) and $T_{2}$ Global- $R_{zz}$ (Hybrid).",
+   "figure_gloss": "Noisy energy error and verified susceptibility plotted against gate count across five circuit topologies. It shows nearest-neighbor layouts outperforming nonlocal architectures under pairwise scheduling, while collective execution flips the advantage back to nonlocal Ising links.",
+   "code": ""
+  },
+  "seen": "2026-12-03",
+  "model": "gemini-3.7-flash",
+  "shape": 5,
+  "depth": "full"
+ },
+ "2612.02413": {
+  "fields": {
+   "kind": "new result",
+   "result": "Every bounded-arity Clifford+$T$ circuit on $n$ qubits of depth $D$ admits an exact, clean implementation in constant fanout depth $h_*$ and width $\\mathrm{poly}(n) 2^{\\mathcal{O}(D^2)}$. Clifford+$T$ circuits of depth $\\mathcal{O}(\\sqrt{\\log n})$ compress to the same fixed depth $h_*$ using polynomial width.",
+   "question": "How does the width of an exact constant-depth fanout implementation scale with the depth $D$ of the target quantum circuit?",
+   "prior": "Generic constant-depth fanout synthesis (Nehoran, Slote, Yuen 2026; Cao 2026) required $2^{\\mathcal{O}(n)}$ width regardless of circuit depth, while sequential handling of non-Clifford corrections required depth $\\mathcal{O}(d)$ for $T$-depth $d$. Compressing local non-local quantum computation gadgets via generic flattening yielded double-exponential width $2^{2^{\\mathcal{O}(D)}}$.",
+   "limits": "Bounded-arity gates; exact simulation restricted to Clifford+$T$ circuits, while extending to arbitrary bounded-arity gates introduces an inverse-polynomial approximation error via single-qubit rotation synthesis; fanout depth $h_* \\le 10^4$ is unoptimized.",
+   "tools": [
+    "measurement-based gate teleportation",
+    "coherent $T$-correction rail-swap gadgets",
+    "catalytic diagonal merging",
+    "Hadamard-diagonal chain reduction"
+   ],
+   "figure": "S5.F13",
+   "figure_url": "https://arxave.com/figures/2612.02413-S5.F13.svg",
+   "figure_caption": "Figure 13: The original pair $D_{2}H_{Y_{1}}D_{1}$ (top) and its one-pass implementation (bottom), in time order. The dashed box expands $U_{\\rm prep}$ into $H_{W_{1}}$ , the parity-controlled swaps, the hop $CZ$ and fixed Bell basis gates, and $U_{F}$ . The merged diagonal $D^{\\prime}=D_{\\rm combined}$ precedes the readout Hadamards. The hop record controls a layer of $\\mathsf{CNOT}$ s ( $\\mathsf{CNOT}_{Y_{1}\\to W_{1}}$ ) onto $W_{1}$ . Each singlet parity $m_{S}(r,\\beta_{\\kappa})$ controls a $Z$ on every wire in $S\\subseteq W_{1}\\cup Y_{2}$ .",
+   "figure_gloss": "Comparison of a sequential two-layer block $D_2 H_{Y_1} D_1$ (top) and its compressed one-pass catalytic implementation (bottom). The preparation unitaries run in parallel on fresh auxiliary wires, leaving a single merged diagonal block $D'$ and Bell readout at constant depth.",
+   "code": "https://github.com/marten2/shallow-circuits-additional-material"
+  },
+  "seen": "2026-12-03",
+  "model": "gemini-3.7-flash",
+  "shape": 5,
+  "depth": "full"
+ },
+ "2612.04107": {
+  "fields": {
+   "kind": "new method",
+   "result": "Prepare-and-measure QKD protocol AY19 achieves an asymptotic secure key rate of $R_{AY19}=\\frac{1}{4}Y\\left(1-2h(e_{BC})\\right)$ under a split-trust adversary model, outperforming BBM92 ($R_{BBM92}=Y^2\\left(1-2h(e_{BC})\\right)$) at 30 dB transmission loss per channel.",
+   "question": "Can a prepare-and-measure quantum key distribution protocol relax full transmitter trust while maintaining composable security under the $\\epsilon$-framework?",
+   "prior": "BB84 requires full trust in the transmitter with key rate $R_{BB84}=Y\\left(1-2h(e_B)\\right)$, while trustless entanglement-based BBM92 suffers from compounded channel loss $Y^2$.",
+   "limits": "Holds under collective attacks (coherent security not proven). Valid only if adversary controls either the channel/external interface OR transmitter memory, but not both simultaneously.",
+   "tools": [
+    "AY19 protocol",
+    "Portmann-Renner $\\epsilon$-security framework",
+    "smooth min-entropy",
+    "decoy-state method",
+    "quantum leftover hash lemma"
+   ],
+   "figure": "S6.F3",
+   "figure_url": "https://arxiv.org/html/2612.04107v1/AY19_SKRvsQBER.jpg",
+   "figure_caption": "Figure 3: Secure Key Rate per bit sent as a function of the total QBER for transmission loss of 30 dB per channel. BB84 yields the highest secure key rate, but requires full trust in Alice; BBM92 yields the lowest secure key rate but requires no trust in Alice. AY19 falls in between these two protocols, both in terms of secure key rate and trust assumptions.",
+   "figure_gloss": "Secure key rate per bit sent as a function of total QBER for 30 dB transmission loss per channel, showing AY19 intermediate between BB84 and BBM92 across all QBER values.",
+   "code": ""
+  },
+  "seen": "2026-12-03",
+  "model": "gemini-3.7-flash",
+  "shape": 5,
+  "depth": "full"
+ },
+ "2612.03554": {
+  "fields": {
+   "kind": "new method",
+   "result": "Decomposes complex-parameterized excitation unitaries $\\mathcal{U}_A(\\tau) = \\exp[\\tau \\hat{A} - \\tau^* \\hat{A}^\\dagger]$ with $\\tau = \\theta e^{i\\lambda}$ exactly into $e^{i\\lambda\\hat{N}} \\exp[\\theta(\\hat{A} - \\hat{A}^\\dagger)] e^{-i\\lambda\\hat{N}}$ whenever $[\\hat{N},\\hat{A}] = \\hat{A}$. Eliminates inner Trotter errors and preserves molecular-orbital rephasing invariance by reducing phase conjugations to local $R_z$ gates.",
+   "question": "How can complex-parameterized fermionic excitation unitaries be implemented exactly on quantum circuits without inner Trotter approximations?",
+   "prior": "Inner Trotterization of real and imaginary generator parts, which exhibits phase-dependent fidelity drops and breaks molecular-orbital rephasing invariance.",
+   "limits": "Eliminates Trotter errors within each individual excitation unitary only, not between sequential terms in factorized ansatzes; tested numerically via statevector simulation on BH and an $\\mathrm{H}_6$ ring.",
+   "tools": [
+    "polar factorization",
+    "Jordan-Wigner transformation",
+    "Variational Quantum Eigensolver (VQE)",
+    "London orbitals"
+   ],
+   "figure": "S4.F10",
+   "figure_url": "https://arxiv.org/html/2612.03554v1/h6_random_phase_test_eclair_new.svg",
+   "figure_caption": "Figure 10 : Random orbital-phase test for the H 6 ring. The 1024 random orbital-phase samples were generated by NumPy’s PCG64 pseudorandom-number generator with seed 20260904 and reused at all magnetic-field angles. The upper panels show the UCCSD energy deviation from FCI, $E_{\\mathrm{UCCSD}}-E_{\\mathrm{FCI}}$ , and the lower panels show the corresponding kinetic angular-momentum deviation, $\\Lambda_{\\theta,\\mathrm{UCCSD}}-\\Lambda_{\\theta,\\mathrm{FCI}}$ . Panel (a) shows the results over the full angular range, while panel (b) enlarges views of the regions highlighted by the blue rectangles in panel (a), corresponding to $61^{\\circ}\\leq\\theta_{B}\\leq 64.5^{\\circ}$ . The solid pink line denotes UCCSD (Polar), the dotted blue line denotes the median of UCCSD (Trotter), and the shaded regions indicate the 16–84% interval and the sampled min–max range of UCCSD (Trotter).",
+   "figure_gloss": "Deviations of UCCSD energy ($E_{\\mathrm{UCCSD}}-E_{\\mathrm{FCI}}$) and kinetic angular momentum from FCI versus magnetic-field polar angle $\\theta_B$ across 1024 random molecular-orbital rephasings in an $\\mathrm{H}_6$ ring. Polar factorization stays perfectly invariant, while Trotterization exhibits substantial phase-dependent dispersion.",
+   "code": "https://github.com/QS-laboratory/eclair-qchem"
   },
   "seen": "2026-12-03",
   "model": "gemini-3.7-flash",

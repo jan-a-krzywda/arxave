@@ -9,8 +9,8 @@
     },
     "fault-tolerant-architecture": {
       "name": "Fault-tolerant architecture",
-      "items": 5,
-      "paydirt": 3,
+      "items": 4,
+      "paydirt": 2,
       "updated": "2026-12-03"
     },
     "qs-a": {
@@ -34,13 +34,13 @@
     "qs-d": {
       "name": "Calibration, tuning and drift",
       "items": 8,
-      "paydirt": 5,
+      "paydirt": 4,
       "updated": "2026-12-03"
     },
     "qs-e": {
       "name": "Control electronics and cryogenics",
       "items": 8,
-      "paydirt": 4,
+      "paydirt": 3,
       "updated": "2026-12-03"
     },
     "qs-f": {
@@ -69,20 +69,20 @@
     },
     "quantum-algorithms": {
       "name": "Quantum algorithms",
-      "items": 6,
-      "paydirt": 2,
+      "items": 8,
+      "paydirt": 4,
       "updated": "2026-12-03"
     },
     "quantum-simulation": {
       "name": "Quantum simulation and many-body",
       "items": 8,
-      "paydirt": 7,
+      "paydirt": 5,
       "updated": "2026-12-03"
     },
     "solid-state-qubits": {
       "name": "Solid-state qubits",
       "items": 8,
-      "paydirt": 2,
+      "paydirt": 3,
       "updated": "2026-12-03"
     }
   }
