@@ -10824,7 +10824,7 @@
    "figure_gloss": "Normalized single-core runtime versus composite reduction $Q_{\\mathrm{agg}}$ (left) and reduction percentages for four gate-count metrics (right) across compiler generations G0–G33 on 130 unseen large circuits compared to Qiskit O3.",
    "code": "https://github.com/ZhangTao1999/LuWu_Quantum_Compiler"
   },
-  "seen": "2026-12-03",
+  "seen": "2026-12-04",
   "model": "gemini-3.7-flash",
   "shape": 5,
   "depth": "full"
@@ -10848,7 +10848,7 @@
    "figure_gloss": "Bars show native operations, depth, atom count, and execution time as percentages of the host workflow, along with absolute fidelity and acceptance rates across 44 neutral-atom tasks.",
    "code": "https://github.com/15735121580-jpg/wangximo-keyan/tree/main/openquantum-vqa-harness"
   },
-  "seen": "2026-12-03",
+  "seen": "2026-12-04",
   "model": "gemini-3.7-flash",
   "shape": 5,
   "depth": "full"
@@ -10921,7 +10921,7 @@
    "figure_gloss": "Effective longitudinal spin-electric susceptibility $\\xi$ as a function of magnetic-field angles $\\phi_{\\mathbf{B}}$ and $\\theta_{\\mathbf{B}}$ for each qubit. Dark regions highlight overlapping sweet spots where charge-noise sensitivity drops concurrently for both qubits.",
    "code": ""
   },
-  "seen": "2026-12-03",
+  "seen": "2026-12-04",
   "model": "gemini-3.7-flash",
   "shape": 5,
   "depth": "full"
@@ -11039,7 +11039,7 @@
    "figure_gloss": "Cumulative count (top) and rate (bottom) of 5-qubit correlated error events plotted against elapsed time and acquisition time after cooldown. The rate surges around day 26 before dropping by over an order of magnitude.",
    "code": ""
   },
-  "seen": "2026-12-03",
+  "seen": "2026-12-04",
   "model": "gemini-3.7-flash",
   "shape": 5,
   "depth": "full"
@@ -11161,7 +11161,7 @@
    "figure_gloss": "State-averaged MAE, RMSE, and $R^2$ of four parameters ($J$, $\\chi$, $\\gamma$, $\\gamma_m$) versus drive duration. A drive spanning 12.5% of the observation window captures nearly all error reduction, achieving $R^2 > 0.96$.",
    "code": ""
   },
-  "seen": "2026-12-03",
+  "seen": "2026-12-04",
   "model": "gemini-3.7-flash",
   "shape": 5,
   "depth": "full"
@@ -11290,14 +11290,14 @@
  "2612.04207": {
   "fields": {
    "kind": "theory",
-   "result": "Centralized helium cryogenic plants evaluated as replacement for cryocoolers in precooling large-scale dilution refrigerators to liquid helium temperatures for superconducting quantum data centers.",
-   "question": "Whether centralized helium cryogenic plants offer efficiency and cost advantages over individual cryocoolers for precooling dilution refrigerators in future quantum computing data centers.",
+   "result": "Evaluates centralized helium cryogenic plants as an alternative to cryocoolers for precooling $^3\\text{He}/^4\\text{He}$ dilution refrigerators to liquid helium temperatures in large-scale superconducting qubit facilities.",
+   "question": "Can centralized helium cryogenic plants resolve efficiency and cost scaling limits of cryocooler-based precooling for large-scale quantum computers?",
    "prior": "",
-   "limits": "Theoretical and economic modeling assuming large-scale quantum data centers using superconducting qubits and $^3\\text{He}/^4\\text{He}$ dilution refrigerators.",
+   "limits": "Theoretical efficiency and cost evaluation; focused on superconducting qubit facility scale.",
    "tools": [
-    "thermodynamic efficiency modeling",
-    "cryogenic plant integration analysis",
-    "cost assessment"
+    "helium cryogenic plant modeling",
+    "dilution refrigerator thermal analysis",
+    "thermodynamic efficiency evaluation"
    ],
    "figure": "",
    "figure_url": "",
@@ -11305,7 +11305,7 @@
    "figure_gloss": "",
    "code": ""
   },
-  "seen": "2026-12-03",
+  "seen": "2026-12-04",
   "model": "gemini-3.7-flash",
   "shape": 5,
   "depth": "abstract"
@@ -11378,7 +11378,7 @@
    "figure_gloss": "Magnetization on the 51-qubit heavy-hex lattice plotted against Floquet cycle count. The fit-free Gibbs prediction of the effective Hamiltonian accounts for slow heating and tracks error-mitigated quantum device data within a one-standard-deviation theory band.",
    "code": ""
   },
-  "seen": "2026-12-03",
+  "seen": "2026-12-04",
   "model": "gemini-3.7-flash",
   "shape": 5,
   "depth": "full"
@@ -11572,7 +11572,7 @@
    "figure_gloss": "Root-mean-square ground-state energy error as a function of maximum parallelization $P$ and total Hamiltonian evolution time $T_H$, showing the algorithm follows $P^{-1}$ scaling.",
    "code": ""
   },
-  "seen": "2026-12-03",
+  "seen": "2026-12-04",
   "model": "gemini-3.7-flash",
   "shape": 5,
   "depth": "full"
@@ -11718,7 +11718,7 @@
    "figure_gloss": "Final DMRG variational energy relative to compressed SCI initialization across bond dimensions $D \\in \\{128, 256, 512\\}$ for transition-metal complexes, showing proposed seeding suppresses spin contamination and reaches lower energies.",
    "code": ""
   },
-  "seen": "2026-12-03",
+  "seen": "2026-12-04",
   "model": "gemini-3.7-flash",
   "shape": 5,
   "depth": "full"
@@ -11791,7 +11791,7 @@
    "figure_gloss": "Layer-dependent sequence-averaged infidelity and non-Gaussian contrast $\\Delta\\epsilon_{\\mathrm{NG}}$ across 160 Clifford layers ($2.4\\,\\mu\\mathrm{s}$). It shows a $+1.11\\times 10^{-2}$ non-Gaussian infidelity shift that collapses by $\\sim 380\\times$ when cross-gate auxiliary-density-operator memory is reset at each layer boundary.",
    "code": ""
   },
-  "seen": "2026-12-03",
+  "seen": "2026-12-04",
   "model": "gemini-3.7-flash",
   "shape": 5,
   "depth": "full"
@@ -11985,6 +11985,732 @@
    "code": "https://github.com/QS-laboratory/eclair-qchem"
   },
   "seen": "2026-12-03",
+  "model": "gemini-3.7-flash",
+  "shape": 5,
+  "depth": "full"
+ },
+ "2612.04655": {
+  "fields": {
+   "kind": "theory",
+   "result": "Classical feedback QFI is strictly bounded by $\\min_{k}[k^{2}\\mathrm{QFI}(\\theta)_{\\mathcal{C}}+(N-k)\\mathrm{QFIG}(\\theta)_{\\mathcal{C}}]$; coherent feedback-control with a single memory qubit attains asymptotic rate $\\mathcal{R}_{\\mathrm{coh}}(0)=(1-\\epsilon)/\\epsilon$, outperforming the classical limit $\\mathcal{R}_{\\mathrm{cl}}(0)=(1-\\epsilon)^{\\lceil r_*\\rceil}(\\epsilon \\lceil r_*\\rceil^{2}+r_*)$ with $r_*=(1-\\epsilon)/\\epsilon$.",
+   "question": "When does the extra experimental overhead of coherent feedback-control provide a genuine metrological advantage over every classical feedback protocol?",
+   "prior": "",
+   "limits": "Channel with loss rate $\\epsilon$ and phase encoding at $\\theta=0$. Classical strategies restricted to entanglement-breaking memory channels between sequential queries.",
+   "tools": [
+    "quantum combs",
+    "quantum Fisher information",
+    "symmetric logarithmic derivative metric",
+    "Wigner-Yanase information"
+   ],
+   "figure": "S0.F3",
+   "figure_url": "https://arxiv.org/html/2612.04655v1/Dennis_channels_und_plots.svg",
+   "figure_caption": "Figure 3: Advantage in electron-mediated phase sensing. (a) Phase transfer from an electron to a trapped ion through measurement and feed-forward, subject to electron loss. Coherent feedback-control improves the asymptotic information rate whether the detection record is (b) discarded or (c) used. In (b), one has the certified lower bound on the coherent-to-classical ratio whereas (c) gives the exact ratio.",
+   "figure_gloss": "Phase sensing precision versus electron loss rate $\\epsilon$. Shows coherent feedback-control information rates outperforming classical feedback-control rates whether detection records are discarded or retained.",
+   "code": ""
+  },
+  "seen": "2026-12-04",
+  "model": "gemini-3.7-flash",
+  "shape": 5,
+  "depth": "full"
+ },
+ "2612.04508": {
+  "fields": {
+   "kind": "new result",
+   "result": "Stoichiometric antiferromagnet $\\mathrm{Er}_{2}\\mathrm{O}_{3}$ retains optical homogeneous linewidths down to 10.9(1) kHz with sub-gigahertz inhomogeneous linewidths, coupling optical transitions directly to host magnons via an optical sideband.",
+   "question": "Can coherent optical transitions coexist with and couple to collective magnons within a fully concentrated stoichiometric Kramers magnet?",
+   "prior": "was 250 MHz inhomogeneous broadening in stoichiometric Kramers magnet $^{7}\\mathrm{LiErF}_{4}$ (Kraemer 2012)",
+   "limits": "Polycrystalline sample averaging over random grain orientations; model does not resolve whether satellite clock-like doublets originate from ion pairs or defect coupling.",
+   "tools": [
+    "photoluminescence-excitation spectroscopy",
+    "two-pulse photon echo",
+    "differential cryogenic reflection spectroscopy",
+    "polycrystalline stoichiometric $\\mathrm{Er}_{2}\\mathrm{O}_{3}$"
+   ],
+   "figure": "Sx3.F3",
+   "figure_url": "https://arxiv.org/html/2612.04508v1/fig3.png",
+   "figure_caption": "Fig. 3: Magnon-controlled optical coherence. a , Homogeneous linewidths $\\Gamma_{h}$ from two-pulse photon echoes (circled values, in kHz), overlaid on the photoluminescence lifetime map of Fig. 2 b. Crosses mark positions with no measurable echo, where the echo decayed within a few pulse separations of the shortest usable separation ( $\\approx 3.6~\\mu\\mathrm{s}$ ; Supplementary Information 5.1 Echo analysis ). The narrowest linewidth, on the $+53~\\mathrm{GHz}$ satellite at zero field, is highlighted in orange (inset: zero-field PLE around this satellite). The same satellite at 100 and 200 mT is marked in the colors used in b . b , Temperature dependence of $\\Gamma_{h}$ for the $+53~\\mathrm{GHz}$ satellite at 0, 100 and 200 mT, with fits to equation ( 1 ). Temperatures are measured at the mixing chamber. c , Activation energy $\\Delta/h$ from the fits in b (filled circles) and the sideband onset (open squares) versus magnetic field. The onset is defined as where the photoluminescence lifetime begins to drop in Fig. 2 b (Methods). Lines are guides to the eye. Error bars are $1\\sigma$ fit uncertainties, except for the onset, where they are half the width of the lifetime edge.",
+   "figure_gloss": "Homogeneous linewidth $\\Gamma_{h}$ measured by photon echoes overlaid on photoluminescence lifetime as a function of magnetic field and laser detuning, showing field-induced switching of optical coherence by the magnon spectrum.",
+   "code": ""
+  },
+  "seen": "2026-12-04",
+  "model": "gemini-3.7-flash",
+  "shape": 5,
+  "depth": "full"
+ },
+ "2612.06317": {
+  "fields": {
+   "kind": "new result",
+   "result": "Strong electron mobility suppression arises directly from electron-phonon entanglement entropy growing and saturating near 2 bits for $g \\geq 2J$. Mid-circuit phonon-number measurements act as a quantum eraser, restoring the electron wave-packet spreading width toward uncoupled values.",
+   "question": "Can real-time fermion-boson entanglement dynamics and decoherence be directly observed and manipulated via mid-circuit monitoring in a quantum simulator?",
+   "prior": "",
+   "limits": "Local phonon space truncated to $n_{\\mathrm{ph}} \\le 3$ (2 qubits per site) or $\\le 7$, 1D chains of $L=6$ or $L=7$ sites, Trotter time step $\\Delta t = 0.25$, and symmetry-based postselection.",
+   "tools": [
+    "ibm_phoenix superconducting quantum processor",
+    "Trotterized quantum simulation",
+    "Jordan-Wigner fermion-qubit mapping",
+    "binary Fock phonon encoding",
+    "quantum state tomography with zero-noise extrapolation"
+   ],
+   "figure": "S0.F3",
+   "figure_url": "https://arxiv.org/html/2612.06317v1/fig2cm.png",
+   "figure_caption": "Fig. 3: Entanglement-driven polaron slowing and measurement-induced recovery. a, Measured electron density $n_{\\mathrm{e}}(x,t)$ (top) and electron–phonon density correlation $\\chi_{\\mathrm{e\\text{--}ph}}(r,t)$ at distance $r$ from the electron (bottom), showing the co-moving phonon cloud and suppressed spreading at larger $g$ . b, Spreading width $\\sigma(t)$ compared with the uncoupled exact result (dotted line). c, Late-time-averaged normalized spreading width $\\bar{\\sigma}(g)/\\bar{\\sigma}(0)$ alongside the inverse effective mass $m/m^{*}$ of an infinite chain (open squares), capturing polaron mass enhancement. d, Single-particle spectral function $A(k,\\omega)$ showing bandwidth narrowing and Franck–Condon sub-bands, overlaid with the free-electron and strong-coupling dispersions (red lines; Supplementary Section S6 ). e, Spreading width $\\sigma(t=3)$ at $g=1.5J$ versus the number of mid-circuit measurements of the phonon number (red circles) and displacement (blue squares), where Fock-state projections restore spreading toward the uncoupled value (black circle shows the unmeasured circuit). Gray circles show the reference circuit ( $g=10^{-3}J$ ) with phonon-number measurements. Points denote device data, lines show exact circuit simulations, and error bars represent bootstrap standard deviations.",
+   "figure_gloss": "Electron spreading width and electron-phonon correlations plotted against time and coupling $g$. Demonstrates the slowdown of electron wave-packet propagation with stronger phonon coupling, alongside its recovery under periodic mid-circuit measurements of the phonon number.",
+   "code": ""
+  },
+  "seen": "2026-12-04",
+  "model": "gemini-3.7-flash",
+  "shape": 5,
+  "depth": "full"
+ },
+ "2612.05692": {
+  "fields": {
+   "kind": "theory",
+   "result": "Molecular modulation in hydrogen-filled hollow-core anti-resonant fibers transfers quadrature squeezing to converted frequencies, reaching minimum quadrature variance $\\langle\\Delta X^2\\rangle_{\\min}\\approx e^{-2r}/4 + e^{2r}/(64\\alpha_H^2)$, yielding squeezing beyond 40 dB below vacuum over a few meters.",
+   "question": "Can molecular modulation in gas-filled anti-resonant optical fibers efficiently transfer the quadrature squeezing of a light field during frequency conversion?",
+   "prior": "",
+   "limits": "Neglects anti-Stokes generation assuming ground-state molecules at room temperature, treats gas molecules as non-interacting two-level systems, and neglects Stark shifts.",
+   "tools": [
+    "quantum Raman interaction Hamiltonian",
+    "Holstein-Primakoff approximation",
+    "Lindstedt-Poincaré perturbation method"
+   ],
+   "figure": "S4.F7",
+   "figure_url": "https://arxiv.org/html/2612.05692v1/minimum_value_Fig7_v5.svg",
+   "figure_caption": "Figure 7 : Minimum value of the $X$ field quadrature variance of the converted mode for different values of the squeezing parameter of the input mixing mode. These results are obtained using Eq. ( 24 ) for three different values of the molecular coherence $\\alpha_{H}=5\\times 10^{4}$ (squares), $5\\times 10^{5}$ (triangles), $5\\times 10^{6}$ (circles). The analytical results are compared with the values corresponding to the squeezed vacuum state itself $e^{-2r}/4$ (line A), and the upper bounds $e^{2r}/64\\alpha_{H}^{2}$ with $\\alpha_{H}=5\\times 10^{4}$ (line B), $5\\times 10^{5}$ (line C), $5\\times 10^{6}$ (line D).",
+   "figure_gloss": "Minimum converted-mode quadrature variance plotted against input squeezing parameter $r$ across three molecular coherence amplitudes $\\alpha_H$. Minimum variance reaches an optimal floor dictated by $\\alpha_H$ before degrading at higher $r$.",
+   "code": ""
+  },
+  "seen": "2026-12-04",
+  "model": "gemini-3.7-flash",
+  "shape": 5,
+  "depth": "full"
+ },
+ "2612.04771": {
+  "fields": {
+   "kind": "new result",
+   "result": "Single-mode vacuum squeezing of $0.61\\pm 0.10$ dB and anti-squeezing variance of 19 dB generated in an integrated linear Fabry-Perot microcavity.",
+   "question": "Can an integrated linear Fabry-Perot Bragg grating cavity suppress parasitic four-wave-mixing channels and generate single-mode squeezed light?",
+   "prior": "",
+   "limits": "Off-chip squeezing limited by $6.88\\pm 0.2$ dB total loss (escape efficiency $74.0\\%$, system loss $5.57\\pm 0.2$ dB) and detection phase noise.",
+   "tools": [
+    "300-nm-thick $\\mathrm{Si_3N_4}$ Fabry-Perot Bragg grating cavity",
+    "dual-pump four-wave mixing",
+    "balanced homodyne detection"
+   ],
+   "figure": "S0.F5",
+   "figure_url": "https://arxiv.org/html/2612.04771v1/figures/Squeezing_vs_power_0904.png",
+   "figure_caption": "Figure 5: (a) Measured anti-squeezing and squeezing as a function of on-chip pump power. (b) Fitted and inferred on-chip squeezing as a function of on-chip pump power. The 76.6% $\\eta_{\\mathrm{esc}}$ is fitted with the same squeezer, and the 97% $\\eta_{\\mathrm{esc}}$ is measured from a different waveguide on the same chip. The blue region is achievable by further escape efficiency engineering.",
+   "figure_gloss": "Measured squeezing and anti-squeezing noise relative to shot noise (dB) versus on-chip pump power (mW), along with fitted and inferred on-chip squeezing curves.",
+   "code": ""
+  },
+  "seen": "2026-12-04",
+  "model": "gemini-3.7-flash",
+  "shape": 5,
+  "depth": "full"
+ },
+ "2612.06205": {
+  "fields": {
+   "kind": "new method",
+   "result": "Displacement sensing operated at up to $n_{\\mathrm{th}}=1400\\pm 100$ thermal photons, equivalent to noise temperature $>300$ K. Reached single-quadrature sensitivity equivalent to ideal homodyne using $130\\times$ more rounds at $n_{\\mathrm{th}}\\approx 300$, and intensity sensitivity equivalent to ideal heterodyne using $200\\times$ more rounds at $n_{\\mathrm{th}}\\approx 70$.",
+   "question": "Can quantum displacement sensing remain effective when the bosonic sensor is in a highly occupied thermal state and continuously coupled to a thermal bath?",
+   "prior": "Homodyne and heterodyne detection sensitivity degrade with increasing $n_{\\mathrm{th}}$ (Gaussian state squeezing achieves at best sensitivity scaling as $1/n_{\\mathrm{th}}$ and requires $23$ dB squeezing at $n_{\\mathrm{th}}=100$ to match the vacuum baseline).",
+   "limits": "Circuit depth optimization trained on digital simulations assuming initial vacuum without decoherence; deeper circuits degrade faster under thermal noise; effective noise is Markovian engineered Johnson noise at 6 GHz.",
+   "tools": [
+    "superconducting aluminum 3D cavity",
+    "transmon ancilla qubit",
+    "echoed conditional displacement gates",
+    "injected broadband Johnson microwave noise",
+    "DQC1-inspired interferometric protocol"
+   ],
+   "figure": "S3.F2",
+   "figure_url": "https://arxiv.org/html/2612.06205v1/fig2.png",
+   "figure_caption": "Figure 2: Sensing displacements along a specific quadrature axis. a. The task is to estimate the component of a weak displacement along a particular quadrature. b. The experimental cat-state sensing protocol entangles the oscillator with the qubit through an echoed conditional displacement and is naturally robust to the oscillator’s initial state. c. Schematic Wigner functions of the oscillator, conditioned on the ground and excited states of the qubit, at various stages of the protocol and experimental parameters. Both trajectories start out at the same phase space location. In the absence of decoherence, the trajectories of the two qubit-conditioned states at the end of the protocol coincide exactly, perfectly enclosing an area in phase space. Decoherence prevents the trajectories from perfectly overlapping at the end of the protocol, reducing the sensitivity. d. Experimental Fisher information as a function of the mean thermal occupation $n_{\\mathrm{th}}$ of the oscillator for different cat sizes $\\beta$ . The smallest cat states considered remain sensitive to displacements for $n_{\\mathrm{th}}$ beyond $10^{3}$ . As a baseline, we include the Fisher information for ideal homodyne measurement. We also plot the Fisher information at multiple samples $S$ , for $S=10$ and $S=100$ . Additionally, we plot the Fisher information for the idealized version of our protocol and SU(1,1) interferometry, at $n=1$ , which achieve a sensitivity independent of $n_{\\mathrm{th}}$ .",
+   "figure_gloss": "Plots displacement sensitivity and Fisher information versus thermal photon occupation $n_{\\mathrm{th}}$, showing the ancilla protocol maintains high sensitivity up to $n_{\\mathrm{th}}\\approx 1000$ whereas ideal homodyne detection degrades rapidly.",
+   "code": ""
+  },
+  "seen": "2026-12-04",
+  "model": "gemini-3.7-flash",
+  "shape": 5,
+  "depth": "full"
+ },
+ "2612.05136": {
+  "fields": {
+   "kind": "theory",
+   "result": "In the thermodynamic limit of the Rabi-Hubbard model, ground-state QFI for cavity frequency $\\omega$ exhibits exponential scaling with photon-number density $\\bar{n}$ (${\\mathcal{I}}_{\\omega}\\propto e^{2\\pi\\bar{n}}$), whereas for atomic splitting $\\Delta$, lattice collectivity reduces time-resource scaling from ${\\mathcal{I}}_{\\Delta}\\sim T^4$ at finite $N$ to $\\sim T^3$.",
+   "question": "How do photon hopping and collective low-energy modes in a lattice of local Rabi units modify critical metrological scaling under resource constraints and dissipation?",
+   "prior": "For isolated quantum Rabi models in the large atomic-splitting limit, QFI scaling exhibits Heisenberg scaling (${\\mathcal{I}}_{\\omega}\\sim\\bar{n}^2$) with respect to photon number density and ${\\mathcal{I}}_{\\Delta}\\sim T^4$ with preparation time.",
+   "limits": "Large atomic-splitting limit $\\eta=\\Delta/\\omega\\to\\infty$, small hopping amplitude $|J|$, and normal phase ($g_1 \\le g_{1c}$). Under photon loss $\\kappa$, exponential scaling reduces to standard quantum limit (${\\mathcal{I}}_\\omega^{\\rm ss}\\sim N\\bar{n}_{\\rm ss}T_{\\rm ss}$).",
+   "tools": [
+    "Schrieffer-Wolff transformation",
+    "Bogoliubov squeezing transformation",
+    "Quantum Fisher information calculation",
+    "Self-consistent numerical diagonalization"
+   ],
+   "figure": "S3.F4",
+   "figure_url": "https://arxiv.org/html/2612.05136v1/QFI_scaling_T.png",
+   "figure_caption": "Figure 4: (a) Ground-state QFI normalized by the time resource, $\\mathcal{I}_{\\omega}/T^{2}$ , as a function of the photon number density $\\bar{n}$ . The main panel is shown on a semilogarithmic scale, while the inset is shown on a log-log scale. (b) Ground-state QFI $\\mathcal{I}_{\\Delta}$ as a function of the protocol duration $T$ on a log-log scale. Blue circles and purple triangles denote the numerical results for $N=4$ and $N=1000$ , respectively, and the dashed lines show the corresponding fits. Other parameters are fixed at $J=-0.05\\omega$ and $\\gamma=0.1$ .",
+   "figure_gloss": "Normalized QFI ${\\mathcal{I}}_{\\omega}/T^2$ versus photon density $\\bar{n}$ (a) showing exponential scaling in the thermodynamic limit ($N=1000$) versus quadratic scaling at small $N=4$ (inset), and ${\\mathcal{I}}_{\\Delta}$ versus adiabatic preparation time $T$ (b) showing scaling change from $T^4$ to $T^3$.",
+   "code": ""
+  },
+  "seen": "2026-12-04",
+  "model": "gemini-3.7-flash",
+  "shape": 5,
+  "depth": "full"
+ },
+ "2612.06039": {
+  "fields": {
+   "kind": "new method",
+   "result": "Optimized frequency-modulated pulse sequences reduce logical-qubit entangling gate out-of-Lamb-Dicke infidelity by over two orders of magnitude to order $10^{-4}$ at $\\eta=0.1$.",
+   "question": "How can laser pulse sequences be efficiently optimized to suppress out-of-Lamb-Dicke infidelities in multi-level trapped-ion entangling gates?",
+   "prior": "Optimally calibrated rectangular gates retain infidelities around $10^{-2}$ at $\\eta=0.1$.",
+   "limits": "Numerical results assume noiseless two-ion simulation; experimental tests verify trajectory closure on single-ion phase-space dynamics rather than full two-ion multi-level entangling operations.",
+   "tools": [
+    "fifth-order Magnus expansion",
+    "third-order $\\eta$ Dyson expansion",
+    "frequency-modulated pulse shaping",
+    "single-ion $^{40}\\text{Ca}^+$ Raman driving"
+   ],
+   "figure": "S3.F5",
+   "figure_url": "https://arxiv.org/html/2612.06039v1/comp_w_walsh.svg",
+   "figure_caption": "Figure 5: Duration-matched infidelity comparison between Walsh-modulated gates, multi-loop rectangular gates, and our FM sequences. The QuTiP-validated OOLD error is computed for $\\eta=0.1$ and $\\Omega=2\\pi\\times$200\\text{\\,}\\mathrm{kHz}$$ . The first point in the comparison (duration-matched with Walsh- $1$ ) starts with $N=16$ pulses. For each subsequent point, $N$ is increased in proportion to the new gate time, such that the duration of each pulse is roughly constant. For each Walsh and multi-loop point, we perform a compensation of the overall phase-space areas to account for the Debye-Waller reduction of the SDF.",
+   "figure_gloss": "Gate infidelity plotted against gate duration for multi-loop rectangular pulses, Walsh modulation, and the optimized frequency-modulated sequences at $\\eta=0.1$. The optimized sequences suppress out-of-Lamb-Dicke errors by up to three orders of magnitude relative to rectangular multi-loop pulses and by a factor of 8.1 relative to Walsh modulation at equal duration.",
+   "code": ""
+  },
+  "seen": "2026-12-04",
+  "model": "gemini-3.7-flash",
+  "shape": 5,
+  "depth": "full"
+ },
+ "2612.05984": {
+  "fields": {
+   "kind": "new method",
+   "result": "Cultivates $|T\rangle$ states on bicycle chain codes via Steane-code switching, achieving per-$T$-state error rate $\\varepsilon_T = 4.31\\times 10^{-7}$ at $215$ qubit$\\cdot$rounds per state (megaquop) and $5.91\\times 10^{-10}$ at $2.45\\times 10^3$ qubit$\\cdot$rounds per state (gigaquop).",
+   "question": "Can high-fidelity, addressable magic states be prepared directly on high-rate quantum LDPC codes without large auxiliary adapter codes or high space overhead?",
+   "prior": "Topological cultivation had a 3.0- to 31-fold (megaquop) and 1.7- to 42-fold (gigaquop) larger space-time volume per state; prior bicycle-chain cultivation had about 5-fold larger volume and over 100-fold higher error rate (Yu et al. 2026).",
+   "limits": "Circuit-level depolarizing noise at $p = 10^{-3}$; numerical simulation via Monte Carlo sampling; code parameter choices fixed to $m=7$ or $m=13$.",
+   "tools": [
+    "bicycle chain codes",
+    "Steane code cultivation",
+    "measurement-based code switching",
+    "transversal Clifford double checks",
+    "soft-output postselection"
+   ],
+   "figure": "S5.F6",
+   "figure_url": "https://arxiv.org/html/2612.05984v1/comparison_volumes.svg",
+   "figure_caption": "Figure 6: Error rate per delivered magic state against space-time volume per magic state $V_{T}$ , in qubit $\\cdot$ rounds, at uniform depolarizing noise $p=10^{-3}$ . Refs. [ 28 , 34 ] report volumes in qubit $\\cdot$ gate layers; we recount them in qubit $\\cdot$ rounds from their circuits and factory layout ( Section E Appendix E.3 ). (a) Megaquop regime, one operating point per scheme, as listed in Table 4 . For the CCZ factory of Ref. [ 34 ] the filled and open hexagons give the volume per $\\lvert T\\rangle$ -equivalent state under CCZ and T usage; the caveats of its entry and of that of Ref. [ 16 ] are given with the table. (b) Gigaquop regime, as listed in the same table; Ref. [ 16 ] has no scheme in this regime, and the volumes of Ref. [ 34 ] are counted from the code sizes and acceptance it reports ( Section E Appendix E.3 ).",
+   "figure_gloss": "Error rate per delivered magic state $\\varepsilon_T$ versus space-time volume per magic state $V_T$ (in qubit$\\cdot$rounds) at uniform depolarizing rate $p=10^{-3}$, comparing this protocol across megaquop and gigaquop regimes to topological cultivation and other high-rate architectures.",
+   "code": ""
+  },
+  "seen": "2026-12-04",
+  "model": "gemini-3.7-flash",
+  "shape": 5,
+  "depth": "full"
+ },
+ "2612.06046": {
+  "fields": {
+   "kind": "new method",
+   "result": "Square-free decomposition achieves quantum advantage on 960-bit integers with square-free part up to 320 bits, running in under an hour to under a day using approximately 1900 logical qubits.",
+   "question": "How can the qubit and gate overheads of quantum square-free integer decomposition via Jacobi symbol evaluation be minimized for fault-tolerant architectures?",
+   "prior": "Halves the Toffoli and logical qubit counts compared to the explicit implementation of Kahanamoku-Meyer et al. (2025); classical factoring algorithms (Mulder 2025) take several years for 960-bit inputs.",
+   "limits": "Structured composites $N=A^2 B$; assumes fault-tolerant superconducting surface code or bicycle architectures.",
+   "tools": [
+    "non-restoring modular division",
+    "uniform superposition of odd inputs",
+    "LLL simultaneous Diophantine approximation",
+    "serial CCZ consumption analysis"
+   ],
+   "figure": "S3.SS1.fig1",
+   "figure_url": "https://arxave.com/figures/2612.06046-S3.SS1.fig1.svg",
+   "figure_caption": "",
+   "figure_gloss": "",
+   "code": ""
+  },
+  "seen": "2026-12-04",
+  "model": "gemini-3.7-flash",
+  "shape": 5,
+  "depth": "full"
+ },
+ "2612.05937": {
+  "fields": {
+   "kind": "new method",
+   "result": "Vector quantum ISA (Xqv) lowers fault-tolerant quantum program size up to 41$\\times$ and accelerates execution up to 128$\\times$ (82$\\times$ geometric mean at surface code distance $d=15$) compared to a scalar baseline.",
+   "question": "How can fault-tolerant quantum circuits be compiled into an assembly-level instruction set and simulated at the cycle level to model classical compute overheads?",
+   "prior": "Prior architectural simulation lacks quantum instruction semantics and control electronics models; prior compilers focus on circuit optimization without lowering to hardware-executable ISAs.",
+   "limits": "Offline compilation of static logical primitives; closed-loop QEC decoders and real-time Pauli tracking orchestrators not simulated in loop.",
+   "tools": [
+    "Q-CAST toolchain",
+    "LLVM compiler plugin",
+    "gem5 cycle-level architectural simulator",
+    "RISC-V vector ISA extension (Xqv)",
+    "Parameterized quantum controller model"
+   ],
+   "figure": "S5.F14",
+   "figure_url": "https://arxiv.org/html/2612.05937v1/speedup_xqv_xqs.svg",
+   "figure_caption": "Figure 14 . Per-benchmark and geomean speedups of Xqv runtimes vs. Xqs. Both use their best compiler-architecture co-designs. Black lines correspond to the joint co-design over all benchmarks.",
+   "figure_gloss": "Execution speedup of the vectorized architecture (Xqv) over the scalar baseline (Xqs) across multiple surface-code primitives at code distances $d=11$ and $d=15$.",
+   "code": "https://github.com/aknapen/qcast/tree/main"
+  },
+  "seen": "2026-12-04",
+  "model": "gemini-3.7-flash",
+  "shape": 5,
+  "depth": "full"
+ },
+ "2612.05901": {
+  "fields": {
+   "kind": "new method",
+   "result": "Steiner PEPS yields bond dimension $8$ for the $[[144,12,12]]$ gross code, enabling exact maximum-likelihood decoding via transfer-matrix contraction with cost reduced by a factor of $2^{12}$ via virtual anyon flux symmetries.",
+   "question": "Can bivariate bicycle codes and related topological quantum codes be represented as local projected entangled-pair states with low bond dimension to enable maximum-likelihood decoding?",
+   "prior": "",
+   "limits": "Bit-flip noise with error-free syndrome measurements; exact decoding cost scales exponentially with torus short-side length; extension to depolarizing noise squares transfer-matrix dimension.",
+   "tools": [
+    "Steiner PEPS",
+    "transfer-matrix contraction",
+    "maximum-likelihood decoding",
+    "virtual flux symmetries",
+    "boundary matrix product states"
+   ],
+   "figure": "S4.F9",
+   "figure_url": "https://arxiv.org/html/2612.05901v1/gross_ler_6x6.svg",
+   "figure_caption": "Figure 9: Logical error rate of the $[[72,12,6]]$ , $[[108,8,10]]$ and $[[144,12,12]]$ codes for exact MLD and for BP+OSD, with OSD of order $0$ (BP+OSD-0) and with a combination sweep of order $10$ (BP+OSD-CS(10)). For each code, all decoders see the same errors: $8000$ at $p=0.04$ , $5000$ at $p=0.05$ and $0.06$ , and $2000$ from $p=0.07$ on. BP is min-sum with scaling factor $0.625$ , at most $1000$ iterations and the true $p$ as prior.",
+   "figure_gloss": "Logical error rate versus bit-flip error rate $p$ for $[[72,12,6]]$, $[[108,8,10]]$, and $[[144,12,12]]$ bivariate bicycle codes comparing exact maximum-likelihood decoding to belief propagation with ordered-statistics decoding.",
+   "code": "https://github.com/fault-intolerant/bbpeps"
+  },
+  "seen": "2026-12-04",
+  "model": "gemini-3.7-flash",
+  "shape": 5,
+  "depth": "full"
+ },
+ "2612.06131": {
+  "fields": {
+   "kind": "new result",
+   "result": "Constructed deterministic quantum channel exhibiting superadditivity of classical communication with 150 input qubits and 50 output qubits, yielding classical capacity gap $\\mathcal{C}(\\widehat{\\Phi_{P}}) - \\chi_{\\max}(\\widehat{\\Phi_{P}}) > 2 \\times 10^{-8}$ nats via a 50-qubit code test and $2^{17}$ deterministic unitary errors.",
+   "question": "Can deterministic quantum channels exhibiting superadditivity of classical capacity be constructed with realistic, non-astronomical qubit counts?",
+   "prior": "was roughly $3.8\\times 10^{7}$ input qubits for closed-form constructions (prior permutation-unitary approaches required $\\sim 10^{24}$ qubits)",
+   "limits": "Channel uses idealized projective measurements and error-free feedforward replacement; superadditivity gap is small ($>2\\times 10^{-8}$ nats).",
+   "tools": [
+    "quantum error-correcting stabilizer codes",
+    "Knill-Laflamme defect bounds",
+    "binary measurement with classical feedforward",
+    "method of conditional expectations (derandomization)"
+   ],
+   "figure": "S0.F2",
+   "figure_url": "https://arxave.com/figures/2612.06131-S0.F2.svg",
+   "figure_caption": "Figure 2: The 50-qubit example. (a) The 50 qubits and the code test. Each horizontal line is a qubit, and the lowest line stands for 40 qubits. The control qubits $A_{1},\\ldots,A_{5}$ are paired with the data qubits $B_{1},\\ldots,B_{5}$ by the checks $X_{A_{j}}X_{B_{j}}$ of the code ( 8 ). The data qubits form $\\mathbb{C}^{2}\\otimes\\mathbb{C}^{m}$ with $m=2^{44}$ , where $\\mathbb{C}^{2}$ is the qubit $B_{1}$ . The five CNOT gates $U_{1}$ map the checks to $X_{A_{j}}$ , each control qubit is measured in the basis $\\lvert\\pm\\rangle$ , and the gates $U_{1}$ are applied again. (b) Circuit for the channel $\\Phi_{P}$ . The last gates $U_{1}$ of the code test cancel against the gates $U_{1}$ of the error $U_{i}=D_{i}U_{1}$ in ( 14 ). The label $i$ is carried by 17 qubits in the uniform superposition, which select the rotation together with the control qubits and are then discarded. The outcome is $s=0$ if all five control qubits are found in $\\lvert+\\rangle$ . Finally $\\mathcal{D}^{0}$ is the identity and $\\mathcal{D}^{1}$ replaces the 50 qubits by the maximally mixed state.",
+   "figure_gloss": "Circuit structure for the 50-qubit channel $\\Phi_P$, showing the five-check syndrome measurement on five control and 45 data qubits alongside the controlled unitary error selection circuit on 17 ancilla qubits.",
+   "code": ""
+  },
+  "seen": "2026-12-04",
+  "model": "gemini-3.7-flash",
+  "shape": 5,
+  "depth": "full"
+ },
+ "2612.06277": {
+  "fields": {
+   "kind": "new method",
+   "result": "Extracts energy-resolved interface trap density $D_{\\mathrm{it}}(E)$ in Si/SiGe heterostructures from shifts in low-temperature threshold voltage $V_{\\mathrm{th}}$ versus cooling bias $V_{\\mathrm{bc}}$. Annealing for 15 minutes at $400~^\\circ\\mathrm{C}$ reduced $D_{\\mathrm{it}}(E)$ by several times across the bandgap.",
+   "question": "How can the energy-dependent interface-trap density be measured directly in situ on undoped accumulation-mode Si/SiGe spin-qubit structures at cryogenic temperatures?",
+   "prior": "",
+   "limits": "Only measures traps that equilibrate at room temperature and freeze at low temperature; cannot distinguish interface traps from bulk or oxide traps; extracting absolute energy requires numerical electrostatic simulation and an estimated freezing temperature $T_{\\mathrm{f}}$.",
+   "tools": [
+    "bias-cooled $D_{\\mathrm{it}}$ extraction (BCDE)",
+    "Si/SiGe field-effect transistor",
+    "self-consistent Poisson solver",
+    "cryogenic transport measurements at 4 K"
+   ],
+   "figure": "S0.F4",
+   "figure_url": "https://arxiv.org/html/2612.06277v1/Fig4.svg",
+   "figure_caption": "Figure 4: Measuring $D_{\\mathrm{it}}(E)$ using bias cooling. (a) Measurement of $V_{\\mathrm{th}}$ vs. $V_{\\mathrm{bc}}$ for an FET before and after annealing. (b) $D_{\\mathrm{it}}(E)$ extracted from the values in (a) using the uncorrected process and (c) the energy- and temperature-corrected process assuming $T_{\\mathrm{f}}=160~$\\mathrm{K}$$ .",
+   "figure_gloss": "Measured threshold voltage $V_{\\mathrm{th}}$ versus cooling bias $V_{\\mathrm{bc}}$ (panel a) and extracted interface-trap density $D_{\\mathrm{it}}(E)$ across the bandgap (panels b, c) for an accumulation-mode Si/SiGe FET before and after forming-gas annealing.",
+   "code": ""
+  },
+  "seen": "2026-12-04",
+  "model": "gemini-3.7-flash",
+  "shape": 5,
+  "depth": "full"
+ },
+ "2612.05627": {
+  "fields": {
+   "kind": "new result",
+   "result": "Measurement-based fan-out gates reduce discrete-time quantum walk CNOT depth per step to $O(1)$ on a 1D line; hybrid circuits outperform unitary DTQW for position size $n \\ge 7$ and dynamic circuits outperform unitary for $n \\ge 12$.",
+   "question": "Can dynamic circuits with mid-circuit measurements and feed-forward reduce discrete-time quantum walk circuit depth and improve fidelity on noisy quantum hardware?",
+   "prior": "Unitary momentum-space discrete-time quantum walks required $O(n)$ two-qubit gate depth per evolution step and an $O(n^2)$ gate QFT requiring all-to-all connectivity.",
+   "limits": "1D line qubit connectivity; mid-circuit measurement duration (1380 ns or 2180 ns) introduces idle spectator-qubit decoherence; evaluated up to 15 evolution steps and 25 position qubits.",
+   "tools": [
+    "IBM Quantum Heron processor (ibm_boston)",
+    "measurement-based fan-out gate",
+    "semiclassical quantum Fourier transform (SQFT)",
+    "mid-circuit measurements and classical feed-forward"
+   ],
+   "figure": "S4.F3",
+   "figure_url": "https://arxiv.org/html/2612.05627v1/single-step_benchmark_exp.png",
+   "figure_caption": "Figure 3: Single-step DTQW scalability benchmark comparing the unitary, dynamic, and hybrid circuit architectures on a 1D hardware topology. The probability $P(|x=-1\\rangle)$ is plotted as a function of the number of position qubits $n$ for the left-shift benchmark (from $x=0$ to $x=-1$ ) as shown in the inset, where the initial state is $|\\Psi(0)\\rangle=|0\\rangle_{c}\\otimes|x=0\\rangle$ and the coin is an identity gate. Curves labeled “( measure )” and “( measure_2 )” denote implementations of MCM using the standard measurement instruction (2180 ns) and the faster measurement instruction (1380 ns) on ibm_boston , respectively. The error bars represent one standard deviation across the 10 independent runs.",
+   "figure_gloss": "Single-step success probability $P(x=-1)$ versus number of position qubits $n$ on a 1D chain. Unitary performance drops sharply above $n = 6$, while hybrid and dynamic circuits maintain higher success rates up to $n = 25$.",
+   "code": ""
+  },
+  "seen": "2026-12-04",
+  "model": "gemini-3.7-flash",
+  "shape": 5,
+  "depth": "full"
+ },
+ "2612.04756": {
+  "fields": {
+   "kind": "new result",
+   "result": "Increasing evaluation budget $B=KS$ modestly strengthens adversarial attacks on stochastic QNNs, but reallocating resources between mask coverage $K$ and shot precision $S$ at fixed budget has small and directionally inconsistent effects. Validation-selected SPSA yields weaker attacks than parameter shift across all 18 predeclared strata per dataset.",
+   "question": "How do stochastic-support mask coverage $K$ and measurement shot precision $S$ interact under finite resource budgets in adaptive adversarial evaluations of stochastic quantum neural networks?",
+   "prior": "",
+   "limits": "Ideal-circuit classical simulation without device hardware noise, decoherence, or readout error. Evaluated on 1-qubit and 2-qubit classifiers on synthetic Circle and Moons datasets up to a maximum budget of $B=2048$.",
+   "tools": [
+    "finite-shot Born-rule Monte Carlo simulation",
+    "parameter shift",
+    "simultaneous perturbation stochastic approximation (SPSA)",
+    "projected sign ascent",
+    "analytic Bernoulli-weighted mask-support oracle"
+   ],
+   "figure": "S4.F2",
+   "figure_url": "https://arxiv.org/html/2612.04756v1/fig2_budget_allocation_effects.svg",
+   "figure_caption": "Figure 2: Budget increases modestly strengthen attacks, whereas fixed-budget mask–shot reallocations are small and heterogeneous. Each point is a predeclared stratum’s five-seed paired effect within one dataset; diamonds summarize the displayed fixed strata descriptively. Negative robust-accuracy effects and positive conditioned-success effects indicate stronger attacks. Circle and Moons remain separate, and allocation effects are small and directionally mixed.",
+   "figure_gloss": "Five-seed paired effects across strata on robust accuracy, margin, conditioned attack success, and final loss. Shows that increasing the budget $B$ consistently strengthens attacks, while reallocating between $K$ and $S$ yields near-zero, inconsistent shifts.",
+   "code": ""
+  },
+  "seen": "2026-12-04",
+  "model": "gemini-3.7-flash",
+  "shape": 5,
+  "depth": "full"
+ },
+ "2612.04667": {
+  "fields": {
+   "kind": "theory",
+   "result": "Expectation values and correlation functions of states $\\rho_{\\mathcal{P}_{\\ell}}(H)$ can be evaluated efficiently classically when pilot states have classical approximate representations. Hamiltonians defined by an anticommutation graph condition admit pilot states as matrix product states with bond dimension $\\ell+1$, generalizing known HDQI classes.",
+   "question": "Under what conditions can classical algorithms match the performance of Hamiltonian decoded quantum interferometry (HDQI)?",
+   "prior": "HDQI previously prepared purifications of $\\rho_{\\mathcal{P}_{\\ell}}(H)$ on quantum hardware for two specific restricted Hamiltonian classes, with unknown boundaries of quantum advantage.",
+   "limits": "Restricted to Hamiltonians whose anticommutation graphs allow low-bond-dimension pilot state representations and to observables reducible to classical inner products.",
+   "tools": [
+    "matrix product states",
+    "Hamiltonian decoded quantum interferometry (HDQI)",
+    "anticommutation graph analysis",
+    "classical tensor contraction"
+   ],
+   "figure": "",
+   "figure_url": "",
+   "figure_caption": "",
+   "figure_gloss": "",
+   "code": ""
+  },
+  "seen": "2026-12-04",
+  "model": "gemini-3.7-flash",
+  "shape": 5,
+  "depth": "abstract"
+ },
+ "2612.06260": {
+  "fields": {
+   "kind": "new method",
+   "result": "Autoregressive algorithm samples from Pauli expectation values with locally normalized valid probabilities, bounding total sampling error by conditional mutual information decay plus reduced-density-matrix error. Matches depth-6 warm-started QAOA up to $100\\,000$ qubits and replicates 49-qubit Krylov diagonalization at $1.21\\times 10^{8}$ samples in 12 seconds on eight CPU cores.",
+   "question": "When can classical sampling produce accurate measurement outcomes using only approximate classical representations of quantum states?",
+   "prior": "Existing classical techniques could not sample depth-6 warm-started QAOA circuits beyond a few hundred qubits (Egger 2021).",
+   "limits": "Requires rapid decay of conditional mutual information (spatial Markovianity) and small patch support for reduced states.",
+   "tools": [
+    "autoregressive sampling",
+    "Patchwork Pauli Propagation",
+    "conditional mutual information",
+    "Schr\\\"odinger-picture Pauli updates",
+    "local Born probability normalization"
+   ],
+   "figure": "S3.F2",
+   "figure_url": "https://arxiv.org/html/2612.06260v1/qaoa_sampling.svg",
+   "figure_caption": "Figure 2 : Sampling warm-started QAOA on up to $10^{5}$ qubits. (a) Distribution of the cut fraction on a graph of $1000$ qubits for samples of the exact circuit (dots) and for our samples (histograms), from the warm start ( $L=0$ ) to depth $L=6$ . Inset: KLD between the Born distribution and our sampled distribution of the depth-6 state against the context size $D$ , split into CMI error and state error [Eq. ( 17 )], averaged over two graphs of $1000$ qubits. (b) KLD per qubit against the number of qubits at depths 2, 4 and 6, for single graphs (light dots) and averaged over graphs (dark dots). (c) Average cut fraction of our samples (blue) and the estimates of Ref. [ 42 ] (grey) against the number of qubits, at depth 6 (upper curves) and for the warm start (lower curves). Dashed line: upper bound on the maximum cut fraction of large random 3-regular graphs [ 38 ] .",
+   "figure_gloss": "Distribution of cut fractions for warm-started QAOA up to depth $L=6$ on 1000 qubits, comparing exact circuit sampling (dots) with the patchwork Pauli sampler (histograms). Inset plots Kullback-Leibler divergence showing accuracy maintained across depths.",
+   "code": ""
+  },
+  "seen": "2026-12-04",
+  "model": "gemini-3.7-flash",
+  "shape": 5,
+  "depth": "full"
+ },
+ "2612.04521": {
+  "fields": {
+   "kind": "new method",
+   "result": "Two-qubit brickwork circuits preparing short-range correlated matrix product states up to $N=300$ sites achieve circuit depth scaling $\\tau = O(\\xi\\,\\mathrm{polylog}(N/\\xi\\epsilon))$, with no explicit dependence on the target bond dimension $\\chi_{\\mathrm{targ}}$.",
+   "question": "Can quantum many-body ground states represented as matrix product states be compiled into shallow two-qubit circuits with depth scaling optimally in correlation length without exponential overhead during classical optimization?",
+   "prior": "Existing constructive algorithms yield $O(\\log N)$ depth but multi-qubit gates whose decomposition into two-qubit gates incurs circuit depth polynomial in bond dimension $\\chi_{\\mathrm{targ}}$ (Smith 2023), while exact variational cost-function evaluations scale as $2^\\tau$.",
+   "limits": "Classical simulation of 1D short-range correlated (area-law) states only. Optimization can stall or gradient norm can diverge if truncation splits degenerate singular values.",
+   "tools": [
+    "TEBD-style intermediate MPS truncation",
+    "automatic differentiation (custom pullbacks)",
+    "Riemannian gradient optimization (L-BFGS)",
+    "DMRG"
+   ],
+   "figure": "S0.F2",
+   "figure_url": "https://arxiv.org/html/2612.04521v1/fig2_3panel.svg",
+   "figure_caption": "Figure 2: Depth $\\tau$ of the brickwork circuit required to prepare the $\\chi_{\\rm{targ}}=2$ family of MPS with tunable correlation length $\\xi$ to global error $\\epsilon$ . (a) States of $N=100$ sites with different values of $\\xi$ . Inset shows $\\tau/\\xi\\sim\\log(1/\\xi\\epsilon)$ scaling. (b) States with fixed $\\xi\\approx 4$ and increasing sizes $N$ . (c) CNOT depth required to prepare the $\\xi=4$ state with a fidelity of $90\\%$ , compared with the “Sequential RG” scheme proposed in Ref. [ 35 ] .",
+   "figure_gloss": "Brickwork circuit depth $\\tau$ versus global error $\\epsilon$ across correlation lengths $\\xi$ and system sizes $N$. Inset displays collapse demonstrating $\\tau/\\xi \\sim \\log(1/\\xi\\epsilon)$ scaling, alongside comparison of two-qubit CNOT depth against Sequential RG schemes.",
+   "code": ""
+  },
+  "seen": "2026-12-04",
+  "model": "gemini-3.7-flash",
+  "shape": 5,
+  "depth": "full"
+ },
+ "2612.05423": {
+  "fields": {
+   "kind": "new method",
+   "result": "Extracts unique transport parameters for a CdS nanowire by coupling local-illumination surface-potential mapping and photocurrent measurements to 3D finite-element modeling: electron mobility $\\mu_e = 2.28\\cdot 10^1\\text{ cm}^2\\text{ V}^{-1}\\text{ s}^{-1}$, hole mobility $\\mu_h = 7.7\\cdot 10^{-11}\\text{ cm}^2\\text{ V}^{-1}\\text{ s}^{-1}$, and bimolecular recombination factor $1.45\\cdot 10^{-17}\\text{ cm}^3\\text{ s}^{-1}$.",
+   "question": "Can intrinsic charge-transport parameters, local band structure, and carrier redistribution in nanoscale semiconductor devices be quantitatively determined by combining spatially resolved electrical and optical scanning-probe techniques with physical modeling?",
+   "prior": "Gate-dependent transport on similar CdS nanowires yielded an electron mobility four orders of magnitude lower (Lengle 2025), while hole diffusion coefficients from transient absorption spectroscopy implied mobilities two orders of magnitude higher (Utterback et al. 2019).",
+   "limits": "Single 34 nm-diameter CdS nanowire device; hole transport is dominated by slow surface hopping, and photocarriers strongly perturb internal electric fields rather than acting as weak probes.",
+   "tools": [
+    "heterodyne Kelvin probe force microscopy (KPFM)",
+    "laser-scanning photocurrent microscopy",
+    "finite-element modeling (COMSOL Multiphysics)",
+    "CdS nanowire device with In/Au contacts"
+   ],
+   "figure": "S1.F2",
+   "figure_url": "https://arxiv.org/html/2612.05423v1/SPcrosssection.svg",
+   "figure_caption": "Figure 2: Line profiles of the surface potential along the NW. Solid lines represent experimental KPFM data, dashed lines are computed. (a) Center illumination without applied bias. (b) A positive bias of 2 V applied to the source contact, without (black lines) and with (red lines) illumination near the drain contact.",
+   "figure_gloss": "Measured and simulated surface-potential profiles along the nanowire under local center illumination at zero bias, and under +2 V source bias with and without local drain-contact illumination.",
+   "code": ""
+  },
+  "seen": "2026-12-04",
+  "model": "gemini-3.7-flash",
+  "shape": 5,
+  "depth": "full"
+ },
+ "2612.05534": {
+  "fields": {
+   "kind": "new result",
+   "result": "Krylov Time Reversal with Bayesian pencil denoising and bootstrap thresholding yields relative ground-state energy error versus DMRG of $6.5\\cdot 10^{-3}$ on 35 qubits and $9.3\\cdot 10^{-2}$ on 55 qubits.",
+   "question": "Can Krylov quantum diagonalization produce stable ground-state energy estimates on noisy near-term quantum processors without controlled unitaries or ancillae?",
+   "prior": "",
+   "limits": "Requires Hamiltonian admitting time-reversal operator $T$ ($T=T^\\dagger, T^2=\\mathbb{I}$, $\\{H,T\\}=0$) and reference state stabilizing $T$; evaluated on 1D $\\mathbb{Z}_2$-Higgs lattice gauge theory.",
+   "tools": [
+    "ibm_basquecountry",
+    "Krylov Time Reversal (KTR)",
+    "Bayesian convex pencil denoising",
+    "sample bootstrapping spectral thresholding",
+    "DMRG benchmark"
+   ],
+   "figure": "S3.F2",
+   "figure_url": "https://arxiv.org/html/2612.05534v1/results_main_figure.svg",
+   "figure_caption": "Figure 2: Performance of the KTR algorithm executed on ibm_basquecountry for the $N=35$ and $N=55$ chains. The reported data have been post-processed using the Bayesian denoising procedure described in Sec. IV.2 . (a) Ground state energy as a function of the Krylov dimension $m$ of the $\\mathbb{Z}_{2}$ -Higgs model for couplings $h=1$ , $g=0.05$ , around the critical point. The DMRG energy is $\\lambda_{0}^{\\mathrm{MPS}}(N=35)=-23.227$ and $\\lambda_{0}^{\\mathrm{MPS}}(N=55)=-36.330$ . The relative energy error of the Krylov energy $\\tilde{\\lambda}_{0}$ w.r.t. DMRG at its minimum value is $6.5\\cdot 10^{-3}$ for $N=35$ and $9.3\\cdot 10^{-2}$ for $N=55$ . In all cases, the energy estimate is consistent. (b) Resolved ratio $r(m)$ of the denoised $\\widetilde{B}^{\\mathrm{D}}$ matrix computed using the bootstrap-based approach described in Sec. IV.1 . The peaks of $r(m)$ , which coincide with dips in the energy, are indicated by black edges on the markers. An increase in the resolved ratio correctly indicates the addition of consistent directions in Krylov space. (c) Positive part of the spectrum of $\\widetilde{B}^{\\mathrm{D}}$ for $N=35$ . We project the Krylov pencil $\\widetilde{M}^{\\mathrm{D}}$ onto the subspace of eigenvalues above the noise threshold before solving the GEP. The eigenvalues corresponding to the vectors (not) surviving the projection are colored in blue (white). The green line indicates the bootstrap-based threshold estimate. The black dashed line indicates an MPS-based estimation of the true error norm $\\left\\|\\delta B\\right\\|$ . (d)-(g) Entries and absolute errors of the denoised pencil $\\widetilde{M}^{\\mathrm{D}}$ matrices for $N=35$ .",
+   "figure_gloss": "Estimated ground-state energy and relative error versus Krylov dimension $m$ on 35- and 55-qubit chains, benchmarked against DMRG after Bayesian denoising and thresholding.",
+   "code": ""
+  },
+  "seen": "2026-12-04",
+  "model": "gemini-3.7-flash",
+  "shape": 5,
+  "depth": "full"
+ },
+ "2612.04798": {
+  "fields": {
+   "kind": "review",
+   "result": "Quantum hardware demonstrations for training machine learning interatomic potentials (MLIPs) remain uncompetitive against classical electronic structure: an exact solution in the 14-qubit STO-6G basis yields 7 kcal/mol RMSE on distorted water geometries, worse than 1.2 kcal/mol for PBE and 0.13 kcal/mol for PBE0 in cc-pVQZ.",
+   "question": "When does quantum-computed data make a machine learned interatomic potential more accurate than classical reference methods?",
+   "prior": "Classical coupled cluster and quantum Monte Carlo achieve sub-kcal/mol accuracy on hundreds of atoms, whereas current quantum demonstrations cover $\\leq 77$ qubits and can be solved classically in milliseconds or standard active spaces.",
+   "limits": "Uncorrected NISQ hardware restricted to few-atom systems and small basis sets; meaningful quantum circuits require depths $\\ge 10^4$ gates and error correction to beat classical many-body baselines.",
+   "tools": [
+    "Machine learned interatomic potentials (MLIPs)",
+    "Variational Quantum Eigensolver (VQE)",
+    "Sample-based quantum diagonalization (SQD)",
+    "Transfer learning / $\\Delta$-learning"
+   ],
+   "figure": "S7.F2",
+   "figure_url": "https://arxiv.org/html/2612.04798v1/accuracy_size.svg",
+   "figure_caption": "Figure 2: (a) Approximate accuracy and system-size reach of electronic structure methods used to generate MLIP training data. Boxes are rough estimates. The diamond marks the quantum hardware water potential of Ref. [ 27 ] , placed at the error of the exact answer in its 14-qubit basis. (b) RMSE in relative energies for 20 distorted water geometries, relative to CCSD(T)/cc-pVQZ. FCI/STO-6G is the best result any quantum computation in that basis can give.",
+   "figure_gloss": "Energy accuracy versus number of atoms across electronic structure methods, alongside RMSE for 20 distorted water configurations comparing basis sets and methods against CCSD(T)/cc-pVQZ.",
+   "code": ""
+  },
+  "seen": "2026-12-04",
+  "model": "gemini-3.7-flash",
+  "shape": 5,
+  "depth": "full"
+ },
+ "2612.06198": {
+  "fields": {
+   "kind": "new result",
+   "result": "Public-key encryption with classical keys cannot exist in the quantum random-oracle model even with imperfect correctness and quantum ciphertexts; an unbounded adversary breaks security with $\\mathsf{poly}(1/\\varepsilon)$ queries when honest decryption recovers a bit with probability $1-\\gamma$.",
+   "question": "Can public-key encryption with classical keys and arbitrary correctness errors be constructed in the quantum random-oracle model?",
+   "prior": "Impossibility proved only for perfectly correct schemes (Li et al. 2026) or schemes restricted to classical key generation or classical encryption with classical ciphertexts (Kitagawa et al. 2026). Simulation of $q$-query algorithms required $\\mathsf{poly}(q, 1/\\varepsilon, 1/\\delta)$ queries (Turturean 2026).",
+   "limits": "Keys must be classical; holds for computationally unbounded adversaries with bounded quantum queries to the random oracle.",
+   "tools": [
+    "Aaronson-Ambainis simulation theorem",
+    "strong query-weight conjecture proof",
+    "exponential heavy-variable lemma",
+    "stable query pattern lemma"
+   ],
+   "figure": "",
+   "figure_url": "",
+   "figure_caption": "",
+   "figure_gloss": "",
+   "code": ""
+  },
+  "seen": "2026-12-04",
+  "model": "gemini-3.7-flash",
+  "shape": 5,
+  "depth": "full"
+ },
+ "2612.05679": {
+  "fields": {
+   "kind": "review",
+   "result": "Pedagogical review detailing how neural quantum states represent many-body wavefunctions, train via variational Monte Carlo, and incorporate fermionic determinants and geometric conditioning.",
+   "question": "How do network architectures, training dynamics, and physical symmetries govern the expressivity and practical optimization of neural quantum states for strongly correlated systems?",
+   "prior": "",
+   "limits": "Pure-state representations primarily on strongly correlated lattice models, with trainability constrained by sample noise and quantum geometric tensor conditioning.",
+   "tools": [
+    "variational Monte Carlo",
+    "stochastic reconfiguration",
+    "restricted Boltzmann machines",
+    "transformers",
+    "fermionic determinant ansätze"
+   ],
+   "figure": "S1.F2",
+   "figure_url": "https://arxave.com/figures/2612.05679-S1.F2.svg",
+   "figure_caption": "Figure 2: Hidden variables mediate correlations and impose constraints. (a) A restricted Boltzmann machine. (b) The GHZ construction uses one hidden unit for each neighboring equality constraint. (c) Two adjacent toric-code stars, with hidden units at vertices and visible spins on seven distinct links. The shared link belongs to both stars.",
+   "figure_gloss": "Construction of exact quantum many-body representations using restricted Boltzmann machines. Hidden variables enforce equality constraints for a GHZ state and vertex parity constraints for toric-code stars.",
+   "code": ""
+  },
+  "seen": "2026-12-04",
+  "model": "gemini-3.7-flash",
+  "shape": 5,
+  "depth": "full"
+ },
+ "2612.05713": {
+  "fields": {
+   "kind": "new result",
+   "result": "Simulated non-Hermitian mean-field critical dynamics via an $\\mathrm{SU}(1,1)$ encoding with unitary dilation on three qubits with circuit depth independent of evolution time, demonstrating a third-order exceptional point transition at $\\mu=-2$ and verifying Kibble-Zurek residual energy scaling $E_{R}(\\tau_{Q})\\propto \\tau_{Q}^{-\\gamma}$ across tunable non-linear ramp exponents $r$.",
+   "question": "Can mean-field critical dynamics, non-Hermitian exceptional points, and Kibble-Zurek scaling be digitally simulated on quantum hardware without Trotterization circuit-depth overhead?",
+   "prior": "",
+   "limits": "Restricted to effective low-energy regime $0 \\le g \\le 1$ in the thermodynamic limit. Readout and circuit errors set an observation floor $E_{R}(\\tau_{Q}) \\lesssim 1.3 \\times 10^{-1}$ ($e_{m}=0.56\\%$), restricting scaling observation for $\\tau_{Q} \\gtrsim 10$ at $r=1$. Auxiliary qubit post-selection probability decays at long times.",
+   "tools": [
+    "ibm_fez v1.3.37 quantum processor",
+    "SU(1,1) Lie-algebraic encoding",
+    "three-qubit unitary dilation",
+    "measurement-error mitigation"
+   ],
+   "figure": "S3.F5",
+   "figure_url": "https://arxiv.org/html/2612.05713v1/fig5.svg",
+   "figure_caption": "Figure 5: (a) Residual energy $E_{R}(\\tau_{Q})$ for a linear (red, $r=1$ ) and non-linear ramp (blue, $r=0.2$ ) as a function of the quench time $\\tau_{Q}$ ending close to the critical point $1-g_{f}=10^{-4}$ , in log-log scale. The results of the quantum computer simulation are shown with points, while solid lines correspond to the theoretical value. For fast quenches $\\tau_{Q}\\ll 1$ , the residual energy saturates, while it exhibits a KZ scaling for $\\tau_{Q}\\gtrsim 1$ . (b) Fitted exponent from the quantum computer simulation $E_{R}(\\tau_{Q})\\propto\\tau_{Q}^{-\\gamma}$ for different non-linear ramps $r$ in the interval $\\tau_{Q}\\in[2,8]$ . The results are compared with the predicted KZ exponent $\\gamma_{\\rm KZ}=z\\nu r/(z\\nu r+1)$ with $z\\nu=1/2$ . See main text for further details.",
+   "figure_gloss": "Residual energy $E_{R}(\\tau_Q)$ plotted against quench time $\\tau_Q$ on a log-log scale for linear ($r=1$) and non-linear ($r=0.2$) ramps, plus fitted exponents $\\gamma$ versus $r$ showing agreement with the Kibble-Zurek prediction $\\gamma_{\\mathrm{KZ}} = r/(r+2)$.",
+   "code": ""
+  },
+  "seen": "2026-12-04",
+  "model": "gemini-3.7-flash",
+  "shape": 5,
+  "depth": "full"
+ },
+ "2612.04514": {
+  "fields": {
+   "kind": "new method",
+   "result": "A neural ODE trained on 705 analog quantum simulator experiments reproduces non-equilibrium particle and entropy dynamics in a unitary Fermi gas and accurately predicts trajectories of unseen runs over evolution times $\\sim 1$ s.",
+   "question": "Can a classical machine learning model learn directly from experimental analog quantum simulation data to reliably predict non-equilibrium transport dynamics of a strongly correlated unitary Fermi gas beyond the training set?",
+   "prior": "",
+   "limits": "Channel widths limited to $0.36\\text{ }\\mu\\text{m} \\le \\mathrm{w} \\le 18\\text{ }\\mu\\text{m}$; dynamics assume a Markovian velocity field; accuracy not guaranteed when extrapolating outside experimental parameters.",
+   "tools": [
+    "analog quantum simulator ($^6\\text{Li}$ Fermi gas at unitarity)",
+    "neural ordinary differential equation (neural ODE)",
+    "principal component analysis / autoencoder latent compression",
+    "feature-wise linear modulation (FiLM)"
+   ],
+   "figure": "S0.F1",
+   "figure_url": "https://arxiv.org/html/2612.04514v1/overview_figure_1_withDiffEq.png",
+   "figure_caption": "Figure 1: From analog quantum simulation to a predictive digital twin. (a) The analog quantum simulator conducts transport experiments of strongly correlated fermions at unitarity via the 6 Li platform described in the main text, producing a time series of images. The experimental setup illustration is adapted from Wili et al. [ 103 ] ( CC BY 4.0 ). (b) The digital twin learns the time series and generates sequences of images for seen and unseen experiments. (c) The observable phase space trajectories $\\{\\mathbf{r}(t)\\}$ , depicting the normalized particle imbalance $\\Delta N/N$ and entropy imbalance $\\Delta S/Nk_{B}$ , for 32 randomly chosen experiments unseen during the training of the digital twin, alongside the corresponding predictions of the digital simulator $\\{\\mathbf{r}^{\\text{(NN)}}(t)\\}$ . The predicted trajectories closely track their experimental counterparts, with the final states forming a line of non-equilibrium steady states that cuts through the origin. For most experiments, $t_{\\text{final}}\\sim[0.7\\text{ s},1.5\\text{ s}]$ . The colormap denotes the channel width $\\mathrm{w}$ associated with each experiment.",
+   "figure_gloss": "Trajectories in observable phase space ($\\{(\\Delta N/N, \\Delta S/Nk_B)\\}$) for 32 unseen test experiments alongside digital twin predictions across varying channel widths. Lines track the evolution over $t_{\\text{final}} \\sim 0.7\\text{--}1.5$ s toward a line of non-equilibrium steady states.",
+   "code": ""
+  },
+  "seen": "2026-12-04",
+  "model": "gemini-3.7-flash",
+  "shape": 5,
+  "depth": "full"
+ },
+ "2612.06180": {
+  "fields": {
+   "kind": "new method",
+   "result": "Patchwork Propagation with conditional closure recovers experimental 51-qubit tilted-field Ising Floquet dynamics and late-time oscillations across all 30 cycles, extending to 74 qubits on a laptop in under 2 minutes.",
+   "question": "Can spatial Markovianity enable efficient classical simulation of quantum circuits where entanglement growth and lattice loops defeat tensor networks and Pauli propagation?",
+   "prior": "BP PEPS drifted away at bond dimension $\\chi=700$, and sparse Pauli propagation using $\\sim 10^{12}$ strings on $>10^4$ supercomputer nodes missed late-time oscillations (Ref. [45]).",
+   "limits": "Accuracy requires spatial Markovianity (decaying conditional mutual information between Pauli measurements); error compounds if conditioning regions do not explain correlations.",
+   "tools": [
+    "Patchwork Propagation",
+    "Markov covers",
+    "conditional closure",
+    "reduced density matrices"
+   ],
+   "figure": "S0.F1",
+   "figure_url": "https://arxiv.org/html/2612.06180v1/fig1.png",
+   "figure_caption": "Figure 1: Patchwork Propagation and the tilted-field Ising Floquet circuit on heavy-hex lattices. (a) Patchwork Propagation evolves the reduced density matrices of overlapping patches of qubits through the gates of the circuit. Here the patches are the 12-qubit loops of the lattice (blue, orange, purple) and connected sets of up to $\\ell$ qubits, a few of which are shown for $\\ell=7$ (green). Inset: a gate that reaches the magenta qubit requires the moment of a Pauli string on the outlined qubits, which no single patch contains. A conditional closure rule estimates this moment by sewing together the moments of two overlapping patches. (b) Simulating the experiment presented in Ref. [ 45 ] . On 51 qubits, the magnetization $M(t)$ from Patchwork Propagation with conditional closure (blue) follows the error-mitigated hardware data (circles) through all 30 cycles, including the pre-thermal plateau and its late-time oscillations. With truncation instead (green) the plateau is lost, and the BP PEPS simulation of that work at bond dimension $\\chi=700$ drifts away from it. Patch sizes are $\\ell=4,6,\\ldots,12$ , lighter for smaller $\\ell$ . (c) Dynamical regimes of the same circuit on two adjacent loops (21 qubits) as a function of the fields $h_{x}$ and $h_{z}$ . The top left map shows the exact magnetization $\\overline{M}$ averaged over cycles 20 to 30, with the regimes outlined. The other maps show the late-time error of Patchwork Propagation relative to that of BP PEPS, Pauli propagation (PP) and matrix product states (MPS) at equal real-coefficient count, with blue indicating where Patchwork Propagation is more accurate. The star marks the fields of the experiment.",
+   "figure_gloss": "Magnetization $M(t)$ versus cycle $t$ for 51 qubits. Blue curves from conditional closure closely match experimental hardware data through 30 cycles, while truncation (green) and BP PEPS ($\\chi=700$) fail to capture the plateau and oscillations.",
+   "code": ""
+  },
+  "seen": "2026-12-04",
+  "model": "gemini-3.7-flash",
+  "shape": 5,
+  "depth": "full"
+ },
+ "2612.05884": {
+  "fields": {
+   "kind": "new result",
+   "result": "Nuclear spin temperature reaches down to 15 μK in GaAs/AlGaAs quantum dots. Ratio of thermodynamic to kinetic local field differs from bulk GaAs.",
+   "question": "Can low-field optical pumping and adiabatic demagnetization cool the nuclear spin system of droplet-etched GaAs/AlGaAs quantum dots to microkelvin temperatures?",
+   "prior": "",
+   "limits": "Measured on GaAs/AlGaAs quantum dots grown by filling self-assembled nanoholes.",
+   "tools": [
+    "GaAs/AlGaAs quantum dots via nanohole filling",
+    "low-field optical pumping",
+    "adiabatic demagnetization",
+    "transverse field re-magnetization"
+   ],
+   "figure": "",
+   "figure_url": "",
+   "figure_caption": "",
+   "figure_gloss": "",
+   "code": ""
+  },
+  "seen": "2026-12-04",
+  "model": "gemini-3.7-flash",
+  "shape": 5,
+  "depth": "abstract"
+ },
+ "2612.04484": {
+  "fields": {
+   "kind": "new result",
+   "result": "Fishbone MEMS cavities enable in-situ strain tuning of four coherently coupled tin-vacancy centers, achieving a coherent cooperativity of 15(2) and a tuning range of 3.2(3) GHz at 50 V (projected >12 GHz at 100 V).",
+   "question": "How to achieve in-situ electromechanical strain tuning of diamond group-IV color centers coherently coupled to nanophotonic crystal cavities?",
+   "prior": "Conventional hole-based cavities suppress strain at the optical mode maximum. In nanophotonic waveguides, transversal SnV centers tuned by ~6 GHz at 75 V and 5 GHz at 100 V without cavity enhancement.",
+   "limits": "Demonstrated on four transversal tin-vacancy centers at 5 K. Voltage limited to 50 V for the best emitter due to an electrical short in an adjacent device; tuning affected by cryogenic ice accumulation.",
+   "tools": [
+    "Overcoupled diamond fishbone nanophotonic cavity",
+    "On-chip electrostatic MEMS capacitor",
+    "Quasi-isotropic diamond etching",
+    "Photoluminescence excitation (PLE) spectroscopy"
+   ],
+   "figure": "S5.F4",
+   "figure_url": "https://arxiv.org/html/2612.04484v1/Fig4.png",
+   "figure_caption": "Figure 4: Strain-tuning cavity-coupled SnV centers. (a) Measurement sequence for the conditional strained-PLE scans (see main text). (b) A conditional strained-PLE sequence of SnV 3. For each measurement iteration the left panels show the PSB trace of the PLE scan whereas the right panels display the corresponding strain voltage. The middle panels show one complete voltage ladder in detail. For this measurement $V_{\\mathrm{ladder}}=[0,0,27,27,47,47,61,61,68,68,75,75,81,81,88,88]$ V. (c) ZPL and PSB traces of SnV 3 at three different voltages from the same ladder. Labels in the bottom panel denote $\\gamma^{\\prime}/2\\pi$ , indicating a stable linewidth for the different voltages. (d) Combined strain-tuning curves of all characterized emitters, obtained from averaging multiple conditional strained-PLE sequences. Strain susceptibility values $\\alpha$ for all emitters are given in the legend. The dashed lines denote the strain-tuning extrapolation (from the fit) to a voltage of $100\\text{\\,}\\mathrm{V}$ , still safely below pull-in.",
+   "figure_gloss": "Emitter detuning as a function of MEMS bias voltage for four SnV centers. Transition frequencies shift quadratically with voltage, tuning up to 4.3(2) GHz experimentally and projecting over 12 GHz before pull-in.",
+   "code": ""
+  },
+  "seen": "2026-12-04",
+  "model": "gemini-3.7-flash",
+  "shape": 5,
+  "depth": "full"
+ },
+ "2612.06176": {
+  "fields": {
+   "kind": "theory",
+   "result": "Magnon amplification gain reaches $\\sim 4\\times 10^{3}$ at room temperature, improving signal-to-noise ratio when detector noise exceeds $\\sim 5000$ magnons. For detector noise of $10^{7}$ magnons, required input magnons for unity SNR drops from $N^{*} \\approx 10^{7}$ to $N^{*} \\approx 8\\times 10^{3}$.",
+   "question": "Can propagating magnons in a waveguide be amplified by coupling to antimagnons in an inverted nanomagnet to enhance detection above detector noise floors?",
+   "prior": "",
+   "limits": "Valid in the linear regime below the antimagnon instability threshold; neglects particle nonlinearities, higher-order spin-wave modes, and backaction on the spin accumulation.",
+   "tools": [
+    "Heisenberg-Langevin equations of motion",
+    "open quantum system formalism",
+    "spin-orbit torque inverted magnetization"
+   ],
+   "figure": "S6.F4",
+   "figure_url": "https://arxiv.org/html/2612.06176v1/snr_mus_sdet.svg",
+   "figure_caption": "Figure 4: Improvement of the SNR, Eq. ( 65 ), on resonance against the net linewidth $\\Gamma$ , for four detector noises $S_{\\rm det}$ . The gray band is the gain $|\\mathcal{G}(0)|^{2}$ , the limit of $\\mathcal{R}/\\mathcal{R}^{0}$ for $S_{\\rm det}\\to\\infty$ . The curves run from the linearization floor of Sec. VI.1 to $\\mu_{s}=10\\,\\Omega$ , given on the top axis. The gray line marks $\\mathcal{R}/\\mathcal{R}^{0}=1$ . The three baths are at $300$ K, and the other parameters are listed in Table 1 .",
+   "figure_gloss": "Improvement in SNR $\\mathcal{R}/\\mathcal{R}^{0}$ on resonance as a function of the net antimagnon linewidth $\\Gamma$ for various detector noise levels $S_{\\rm det}$. As the instability threshold $\\Gamma \\to 0$ is approached, SNR improvement saturates at the gain $|\u0000\\mathcal{G}(0)|^{2}$ for noisy detectors.",
+   "code": ""
+  },
+  "seen": "2026-12-04",
   "model": "gemini-3.7-flash",
   "shape": 5,
   "depth": "full"
