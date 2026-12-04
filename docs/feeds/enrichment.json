@@ -11290,14 +11290,15 @@
  "2612.04207": {
   "fields": {
    "kind": "theory",
-   "result": "Evaluates centralized helium cryogenic plants as an alternative to cryocoolers for precooling $^3\\text{He}/^4\\text{He}$ dilution refrigerators to liquid helium temperatures in large-scale superconducting qubit facilities.",
-   "question": "Can centralized helium cryogenic plants resolve efficiency and cost scaling limits of cryocooler-based precooling for large-scale quantum computers?",
+   "result": "Centralized helium cryogenic plants evaluated as replacement for standalone cryocoolers to precool large-scale superconducting qubit dilution refrigerators to liquid helium temperatures.",
+   "question": "Can centralized helium cryogenic plants overcome efficiency and cost scaling limits of conventional cryocooler precooling in scaled quantum computing facilities?",
    "prior": "",
-   "limits": "Theoretical efficiency and cost evaluation; focused on superconducting qubit facility scale.",
+   "limits": "Theoretical evaluation based on commercial plant specifications and scaling models.",
    "tools": [
-    "helium cryogenic plant modeling",
-    "dilution refrigerator thermal analysis",
-    "thermodynamic efficiency evaluation"
+    "efficiency analysis",
+    "cost assessment",
+    "centralized helium cryogenic plant",
+    "dilution refrigerator thermal modeling"
    ],
    "figure": "",
    "figure_url": "",
@@ -12380,15 +12381,15 @@
  "2612.04667": {
   "fields": {
    "kind": "theory",
-   "result": "Expectation values and correlation functions of states $\\rho_{\\mathcal{P}_{\\ell}}(H)$ can be evaluated efficiently classically when pilot states have classical approximate representations. Hamiltonians defined by an anticommutation graph condition admit pilot states as matrix product states with bond dimension $\\ell+1$, generalizing known HDQI classes.",
-   "question": "Under what conditions can classical algorithms match the performance of Hamiltonian decoded quantum interferometry (HDQI)?",
-   "prior": "HDQI previously prepared purifications of $\\rho_{\\mathcal{P}_{\\ell}}(H)$ on quantum hardware for two specific restricted Hamiltonian classes, with unknown boundaries of quantum advantage.",
-   "limits": "Restricted to Hamiltonians whose anticommutation graphs allow low-bond-dimension pilot state representations and to observables reducible to classical inner products.",
+   "result": "Expectation values and correlation functions of states $\\rho_{\\mathcal{P}_{\\ell}}(H)$ can be evaluated efficiently classically by mapping to inner products of classical pilot state representations. Identifies Hamiltonians with anticommutation graphs yielding pilot states as matrix product states with bond dimension $\\ell+1$, generalizing known HDQI-amenable Hamiltonians.",
+   "question": "Under what conditions do classical analogues of Hamiltonian decoded quantum interferometry (HDQI) efficiently simulate its output, narrowing the regime for quantum advantage?",
+   "prior": "HDQI was known to prepare purifications of $\\rho_{\\mathcal{P}_{\\ell}}(H)$ on quantum devices for two specific classes of Hamiltonians with pilot states.",
+   "limits": "Applies when pilot states admit efficient classical approximate representations (such as MPS with bond dimension $\\ell+1$) and when observable expectation values reduce to low-dimensional inner products.",
    "tools": [
-    "matrix product states",
-    "Hamiltonian decoded quantum interferometry (HDQI)",
     "anticommutation graph analysis",
-    "classical tensor contraction"
+    "matrix product states (MPS)",
+    "polynomial Hamiltonian filters",
+    "classical inner product evaluation"
    ],
    "figure": "",
    "figure_url": "",
@@ -12647,15 +12648,15 @@
  "2612.05884": {
   "fields": {
    "kind": "new result",
-   "result": "Nuclear spin temperature reaches down to 15 μK in GaAs/AlGaAs quantum dots. Ratio of thermodynamic to kinetic local field differs from bulk GaAs.",
-   "question": "Can low-field optical pumping and adiabatic demagnetization cool the nuclear spin system of droplet-etched GaAs/AlGaAs quantum dots to microkelvin temperatures?",
+   "result": "Nuclear spin temperature reaches 15 μK in GaAs/AlGaAs quantum dots. Ratio of thermodynamic to kinetic local fields differs from bulk GaAs value.",
+   "question": "Can the nuclear spin system in droplet GaAs/AlGaAs quantum dots be cooled to microkelvin temperatures via optical pumping and adiabatic demagnetization?",
    "prior": "",
-   "limits": "Measured on GaAs/AlGaAs quantum dots grown by filling self-assembled nanoholes.",
+   "limits": "Determined in droplet-etched GaAs/AlGaAs quantum dots with a three-stage protocol: longitudinal pumping, zero-field demagnetization, transverse re-magnetization.",
    "tools": [
-    "GaAs/AlGaAs quantum dots via nanohole filling",
+    "GaAs/AlGaAs quantum dots filled in self-assembled nanoholes",
     "low-field optical pumping",
     "adiabatic demagnetization",
-    "transverse field re-magnetization"
+    "time-resolved photoluminescence"
    ],
    "figure": "",
    "figure_url": "",
