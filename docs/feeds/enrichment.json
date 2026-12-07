@@ -12058,7 +12058,7 @@
    "figure_gloss": "Electron spreading width and electron-phonon correlations plotted against time and coupling $g$. Demonstrates the slowdown of electron wave-packet propagation with stronger phonon coupling, alongside its recovery under periodic mid-circuit measurements of the phonon number.",
    "code": ""
   },
-  "seen": "2026-12-04",
+  "seen": "2026-12-07",
   "model": "gemini-3.7-flash",
   "shape": 5,
   "depth": "full"
@@ -12153,7 +12153,7 @@
    "figure_gloss": "Normalized QFI ${\\mathcal{I}}_{\\omega}/T^2$ versus photon density $\\bar{n}$ (a) showing exponential scaling in the thermodynamic limit ($N=1000$) versus quadratic scaling at small $N=4$ (inset), and ${\\mathcal{I}}_{\\Delta}$ versus adiabatic preparation time $T$ (b) showing scaling change from $T^4$ to $T^3$.",
    "code": ""
   },
-  "seen": "2026-12-04",
+  "seen": "2026-12-07",
   "model": "gemini-3.7-flash",
   "shape": 5,
   "depth": "full"
@@ -12202,7 +12202,7 @@
    "figure_gloss": "Error rate per delivered magic state $\\varepsilon_T$ versus space-time volume per magic state $V_T$ (in qubit$\\cdot$rounds) at uniform depolarizing rate $p=10^{-3}$, comparing this protocol across megaquop and gigaquop regimes to topological cultivation and other high-rate architectures.",
    "code": ""
   },
-  "seen": "2026-12-04",
+  "seen": "2026-12-07",
   "model": "gemini-3.7-flash",
   "shape": 5,
   "depth": "full"
@@ -12226,7 +12226,7 @@
    "figure_gloss": "",
    "code": ""
   },
-  "seen": "2026-12-04",
+  "seen": "2026-12-07",
   "model": "gemini-3.7-flash",
   "shape": 5,
   "depth": "full"
@@ -12251,7 +12251,7 @@
    "figure_gloss": "Execution speedup of the vectorized architecture (Xqv) over the scalar baseline (Xqs) across multiple surface-code primitives at code distances $d=11$ and $d=15$.",
    "code": "https://github.com/aknapen/qcast/tree/main"
   },
-  "seen": "2026-12-04",
+  "seen": "2026-12-07",
   "model": "gemini-3.7-flash",
   "shape": 5,
   "depth": "full"
@@ -12324,7 +12324,7 @@
    "figure_gloss": "Measured threshold voltage $V_{\\mathrm{th}}$ versus cooling bias $V_{\\mathrm{bc}}$ (panel a) and extracted interface-trap density $D_{\\mathrm{it}}(E)$ across the bandgap (panels b, c) for an accumulation-mode Si/SiGe FET before and after forming-gas annealing.",
    "code": ""
   },
-  "seen": "2026-12-04",
+  "seen": "2026-12-07",
   "model": "gemini-3.7-flash",
   "shape": 5,
   "depth": "full"
@@ -12348,7 +12348,7 @@
    "figure_gloss": "Single-step success probability $P(x=-1)$ versus number of position qubits $n$ on a 1D chain. Unitary performance drops sharply above $n = 6$, while hybrid and dynamic circuits maintain higher success rates up to $n = 25$.",
    "code": ""
   },
-  "seen": "2026-12-04",
+  "seen": "2026-12-07",
   "model": "gemini-3.7-flash",
   "shape": 5,
   "depth": "full"
@@ -12373,7 +12373,7 @@
    "figure_gloss": "Five-seed paired effects across strata on robust accuracy, margin, conditioned attack success, and final loss. Shows that increasing the budget $B$ consistently strengthens attacks, while reallocating between $K$ and $S$ yields near-zero, inconsistent shifts.",
    "code": ""
   },
-  "seen": "2026-12-04",
+  "seen": "2026-12-07",
   "model": "gemini-3.7-flash",
   "shape": 5,
   "depth": "full"
@@ -12519,7 +12519,7 @@
    "figure_gloss": "Energy accuracy versus number of atoms across electronic structure methods, alongside RMSE for 20 distorted water configurations comparing basis sets and methods against CCSD(T)/cc-pVQZ.",
    "code": ""
   },
-  "seen": "2026-12-04",
+  "seen": "2026-12-07",
   "model": "gemini-3.7-flash",
   "shape": 5,
   "depth": "full"
@@ -12712,6 +12712,737 @@
    "code": ""
   },
   "seen": "2026-12-04",
+  "model": "gemini-3.7-flash",
+  "shape": 5,
+  "depth": "full"
+ },
+ "2612.07146": {
+  "fields": {
+   "kind": "new method",
+   "result": "Hybrid qubit-qumode QPE resolves the polaritonic Rabi splitting of $\\mathrm{H}_2$ in an optical cavity to within $0.05\\text{ mHa}$ ($5\\times 10^{-5}\\text{ Ha}$) of QED-FCI using a single squeezed ancilla qumode and first-order Trotterization.",
+   "question": "Can quantum phase estimation extract polaritonic eigenenergies and Rabi splittings within cavity quantum electrodynamics using an explicit hybrid qubit-qumode architecture?",
+   "prior": "Liu et al. assumed the qumode-controlled time evolution was available as an exact unitary without gate-level circuit decomposition.",
+   "limits": "Numerical emulation with statevector simulation; first-order Trotter approximation without rigorous error bounds for unbounded bosonic operators; tested on $\\mathrm{H}_2$ in STO-3G basis.",
+   "tools": [
+    "qubit-qumode quantum phase estimation",
+    "Pauli-Fierz Hamiltonian",
+    "ancillary qumode squeezing",
+    "first-order Trotter decomposition",
+    "two-Gaussian model fitting"
+   ],
+   "figure": "S3.F6",
+   "figure_url": "https://arxiv.org/html/2612.07146v1/Figures/new_bandeau.png",
+   "figure_caption": "Figure 6: Energy probability density $P(E)$ obtained with the hybrid qubit–qumode QPE algorithm for H 2 , starting from the initial state $\\lvert\\Psi_{\\mathrm{ini}}\\rangle=\\lvert\\mathrm{HF}\\rangle\\otimes\\lvert 1\\rangle_{\\mathrm{cav}}$ of Eq. ( 41 ), i.e. the electronic Hartree–Fock ground state with one photon in the cavity. The cavity mode has a frequency $\\omega_{\\mathrm{cav}}=1.0$ Ha and a coupling strength $\\lambda=0.08$ . All results use the same pseudo-time $\\theta=6\\,\\mathrm{Ha}^{-1}$ and Trotter step $\\Delta\\theta=0.01\\,\\mathrm{Ha}^{-1}$ ( i.e. the same circuit depth, with $N=600$ Trotter steps), and differ only in the squeezing parameter of the ancillary qumode, $r=0.5$ or $r=1.28$ . (a) $P(E)$ as a function of the H–H distance $R$ for $r=0.5$ (left) and $r=1.28$ (right). White dashed lines correspond to QED-FCI reference energies in the singlet subspace. For visualization purposes, the probability density is rescaled by its maximum value over the entire set of geometries. (b) Cuts of $P(E)$ at $R^{*}=0.74$ Å for $r=0.5$ (top) and $r=1.28$ (bottom). Black dashed lines indicate the two first QED-FCI excited energies, separated by the Rabi splitting $\\Omega_{R}=0.133$ Ha. For $r=0.5$ , the two polaritonic peaks merge into a single broad feature ( $\\sigma=0.071$ Ha $>\\Omega_{R}/2$ ), whereas for $r=1.28$ the lower and upper polaritons are clearly resolved ( $\\sigma=0.033$ Ha $<\\Omega_{R}/2$ ) at identical circuit depth.",
+   "figure_gloss": "Energy distribution $P(E)$ of the hybrid register versus H-H distance $R$ and energy $E$. Shows transition from unresolved polaritons at ancilla squeezing $r=0.5$ to resolved polariton branches and Rabi splitting at $r=1.28$ for fixed circuit depth.",
+   "code": ""
+  },
+  "seen": "2026-12-07",
+  "model": "gemini-3.7-flash",
+  "shape": 5,
+  "depth": "full"
+ },
+ "2612.07167": {
+  "fields": {
+   "kind": "new method",
+   "result": "Rydberg-mediated hybrid gates between NaCs molecules and Cs atoms achieve infidelities $1-F \\le 4\\times 10^{-3}$ within $\\approx 1\\,\\mu\\mathrm{s}$ durations, reducing motional errors by up to two orders of magnitude via optimal control pulses.",
+   "question": "Can hybrid atom-molecule entangling gates be made fast, robust against thermal motion, and accurate enough for fault tolerance outside the perfect-blockade regime?",
+   "prior": "Direct molecular two-qubit gates had gate times on millisecond scales with best reported Bell-state fidelity $F = 0.976$ (Bao 2023) and iSWAP fidelity $F = 0.92$ (Holland 2023); experimental hybrid molecule-atom gates had $F = 0.77$ for CNOT (Lin 2025).",
+   "limits": "Numerical simulation assuming $T\\approx 1\\,\\mu\\mathrm{s}$ gate times; limited primarily by Rydberg radiative decay; single-pulse three-qubit CZZ fails motion robustness, requiring decomposition into two two-qubit CZ gates.",
+   "tools": [
+    "GRAPE-based derivative quantum optimal control",
+    "resonant dipole-dipole exchange",
+    "Monte Carlo error simulation"
+   ],
+   "figure": "S6.F4",
+   "figure_url": "https://arxiv.org/html/2612.07167v1/3CZ_pulses.png",
+   "figure_caption": "Figure 4: Molecule-Atom-Molecule CZ pulses with $R=1\\,\\mathrm{\\mu m}$ and $\\Omega_{\\rm max}=2\\pi\\times 1\\,\\mathrm{MHz}$ . (a) Level schemes of the three subspaces in which the full Hamiltonian decouples. (b) Infidelity $1-F$ as a function of the pulse duration $T$ . (c) Optimal pulse duration $T$ as a function of the interaction strength $V$ . (d) The time-optimal (TO) and robust (ROB) pulses. (e) Infidelity $1-F$ as a function of relative variations $\\delta V$ of the dipole interaction strength for the time-optimal and robust pulses. (f) Distribution of the infidelity in a Monte Carlo simulation with 20000 shots. (g) State population evolution in the three subspaces, and under the time-optimal and $K=1$ robust pulses.",
+   "figure_gloss": "Gate infidelity $1-F$ and optimal gate duration $T$ as functions of interaction strength $V/\\Omega_{\\mathrm{max}}$ for atom-mediated molecule-molecule CZ gates at $R=1\\,\\mu\\mathrm{m}$.",
+   "code": ""
+  },
+  "seen": "2026-12-07",
+  "model": "gemini-3.7-flash",
+  "shape": 5,
+  "depth": "full"
+ },
+ "2612.07575": {
+  "fields": {
+   "kind": "new result",
+   "result": "Demonstrated one-way quantum secure direct communication over passive channels with losses up to 27.14 dB (transmissivity $\\eta=0.001934$) and zero information leakage to an eavesdropper, achieving Bob-Alice binary capacity of $(4.25\\pm 0.12)\\times 10^{-4}$ bits per channel use.",
+   "question": "Can quantum secure direct communication be implemented without two-way communication, eavesdropping detection, or secrecy-capacity-based post-processing?",
+   "prior": "",
+   "limits": "Passive channel assumption where eavesdropper only collects lost light via beamsplitter; does not protect against general active attacks without basis switching.",
+   "tools": [
+    "PPKTP-based optical parametric squeezer",
+    "Gaussian modulation via electro-optic modulator",
+    "homodyne detection",
+    "sign-binning and forward error correction",
+    "block-bootstrap error estimation"
+   ],
+   "figure": "Sx2.F3",
+   "figure_url": "https://arxiv.org/html/2612.07575v1/pubfig_keyrates_raptor.svg",
+   "figure_caption": "Figure 3: Communication rates and information leakage of the direct communication protocol. We compute the expected theoretical Gaussian mutual information $I(B:A)$ and binary-channel capacity $C_{\\mathcal{B}}(B:A)$ between Bob and Alice for 6 dB single-mode squeezing. For each experimental data set, we infer the channel transmissivity $\\eta$ and empirically compute the Gaussian mutual information and binary-channel capacity directly from the measured Gaussian records $X^{A}$ and $X^{B}$ and corresponding binary data $S^{A}$ and $S^{B}$ respectively. The effective communication rate $R_{\\rm eff}$ is obtained using repetition-code implementation, with the code size chosen such that $e_{C}^{(L)} 4 . The Alice–Eve binary-channel capacity $C_{\\mathcal{B}}(A:E)$ is computed directly from $S^{A}$ and $S^{E}$ and remains below $\\sim 10^{-8}$ bits per channel use across the investigated loss range. Statistical uncertainties are smaller than the data markers over most of the measured range, while the green shaded region marks values up to the mean plus one standard deviation of all measured $C_{\\mathcal{B}}(A:E)$ (Supplementary Section D). The red dashed line indicates the repeaterless bound [ 29 ] .",
+   "figure_gloss": "Communication rate and accessible information versus channel loss. Bob-Alice capacity remains finite up to 27.1 dB loss, while Alice-Eve capacity remains consistent with zero within statistical sampling fluctuations.",
+   "code": ""
+  },
+  "seen": "2026-12-07",
+  "model": "gemini-3.7-flash",
+  "shape": 5,
+  "depth": "full"
+ },
+ "2612.07350": {
+  "fields": {
+   "kind": "new result",
+   "result": "Frequency-modulated concatenated continuous driving (FM-CCD) on a silicon MOS spin qubit extends $T_2^*$ from 650.6 ns to 90.7 $\\mu$s and $T_2^{\\mathrm{Rabi}}$ from 18.9 $\\mu$s to 101.1 $\\mu$s. Idle gate fidelity reaches 99.67%, while $X_{\\pi/2}$ and $Y_{\\pi/2}$ gate fidelities reach 99.96% and 99.95%, respectively.",
+   "question": "Can concatenated continuous driving protect silicon spin qubits against dominant low-frequency charge noise and simultaneously boost driven and idle gate fidelities past fault-tolerant thresholds?",
+   "prior": "Bare SiMOS qubit in the same device achieved maximum idle gate fidelity of 98.3% and average randomized benchmarking fidelity of 99.69(2)%; prior CCD in natural silicon reached average gate fidelity up to 99.1% (Kuno 2026b).",
+   "limits": "Single-qubit demonstrations; idle gate duration in FM-CCD is four times longer than the $X_{\\pi/2}$ gate; compatibility with two-qubit operations is verified theoretically and via Hamiltonian phase-compensation framing rather than in full two-qubit randomized benchmarking.",
+   "tools": [
+    "Isotopically purified SiMOS quantum dot",
+    "Electric dipole spin resonance (EDSR) with micromagnet",
+    "Frequency-modulated concatenated continuous drive (FM-CCD)",
+    "Gate set tomography (GST)"
+   ],
+   "figure": "Sx10.F4",
+   "figure_url": "https://arxiv.org/html/2612.07350v1/Figure_4.svg",
+   "figure_caption": "Figure 4: Fidelities of bare qubit and FM-CCD qubit. a , b . Gate fidelities of the idle, $X_{\\pi/2}$ and $Y_{\\pi/2}$ gates for the bare qubit ( a ) and the FM CCD qubit ( b ) under different Rabi frequency. The black dotted line denotes the $99.9\\%$ fidelity threshold. Error bars represent the $95\\%$ confidence level. c . the quality factor $Q$ of different Rabi frequency. $Q=2f_{\\text{Rabi}}T_{2\\text{Rabi}}$ . Error bars represent the $95\\%$ confidence level.",
+   "figure_gloss": "Gate fidelities of idle, $X_{\\pi/2}$, and $Y_{\\pi/2}$ gates versus bare Rabi frequency for bare qubit (left) and FM-CCD qubit (right). FM-CCD suppresses charge-noise degradation, keeping driven gates above the 99.9% threshold across multiple Rabi frequencies.",
+   "code": ""
+  },
+  "seen": "2026-12-07",
+  "model": "gemini-3.7-flash",
+  "shape": 5,
+  "depth": "full"
+ },
+ "2612.07620": {
+  "fields": {
+   "kind": "theory",
+   "result": "Aligning cavity and bias magnetic fields unlocks nonlinear magnon-photon coupling and dynamical instability, producing $-8.45\\,\\mathrm{dB}$ magnon squeezing at $q=6$ below $\\sim 100$ mK and up to $-15$ dB without parameter optimization.",
+   "question": "Can non-classical squeezed magnon states be generated in cavity magnonics without auxiliary nonlinear systems such as superconducting qubits?",
+   "prior": "Cavity magnonics required auxiliary qubits for non-classical state preparation because standard transverse coupling is linear and particle-conserving.",
+   "limits": "Theoretical toy model (spherical/ellipsoidal geometries); assumes single Kittel mode dominance, rotating wave approximation validity before linearization breakdown, and neglected higher-order Suhl instabilities.",
+   "tools": [
+    "longitudinal cavity magnonics",
+    "linearized master equation",
+    "Holstein-Primakoff transformation",
+    "parametric dynamical instability"
+   ],
+   "figure": "S4.F4",
+   "figure_url": "https://arxiv.org/html/2612.07620v1/figure_4.png",
+   "figure_caption": "Figure 4: (a) Magnon squeezing in the long-time limit, Eq. ( 37 ), as a function of temperature for different values of the instability parameter $q$ , and for the parameters of Table 1 . The region shaded in grey marks the dynamically stable regime $q\\leq 1$ . (b) Instability parameter $q$ as a function of drive-induced coherent cavity amplitude and demagnetization-factor ratio of the prolate ellipsoid. The thick white line marks the instability threshold.",
+   "figure_gloss": "(a) Long-time magnon squeezing in decibels versus temperature across unstable drive parameters $q$; (b) instability parameter $q$ versus cavity coherent amplitude and ellipsoid demagnetization ratio.",
+   "code": ""
+  },
+  "seen": "2026-12-07",
+  "model": "gemini-3.7-flash",
+  "shape": 5,
+  "depth": "full"
+ },
+ "2612.07454": {
+  "fields": {
+   "kind": "new method",
+   "result": "Compiling an ECC-256 quantum attack ($1200$ logical qubits, $9\\times 10^7$ Toffoli gates) to a $[[510,16,24]]$ generalized-bicycle code on neutral atoms requires 180 days and 101,900 physical qubits, dominated by atom movement with syndrome extraction rounds taking 11.7 ms.",
+   "question": "How can a qLDPC-based fault-tolerant quantum architecture be implemented and scheduled through explicit physical operations on a reconfigurable neutral-atom array?",
+   "prior": "",
+   "limits": "Worst-case branch duration scheduling, cubic-spline trajectory approximation rather than individual optical-tweezer schedules, and unverified magic-state factory instantaneous-demand queuing.",
+   "tools": [
+    "edge-colored extended Tanner graphs",
+    "Pauli-product measurement compilation",
+    "generalized-bicycle code",
+    "reconfigurable neutral-atom array",
+    "spline-based transport estimation"
+   ],
+   "figure": "S4.F6",
+   "figure_url": "https://arxiv.org/html/2612.07454v1/figures/literature_comparison.png",
+   "figure_caption": "Figure 6: Space-time comparison with the literature, for a $1$ ms code cycle unless stated otherwise. Filled markers are values computed with our pipeline or published in the cited works. Hollow markers are estimates derived by rescaling, and have not been simulated. (1) Baseline of this work for ECC-256 for the mean syndrome-extraction round of our pipeline. (2) Same circuit and qubit count, rescaled to a $1$ ms cycle by dividing the runtime by $11.7$ (runtime assumed proportional to the cycle time). (3) Same as (2), but the $75$ GB memory blocks of $765$ qubits ( $57{,}375$ qubits) are replaced by a single $[[4350,1224,\\leq 20]]$ block of [ 10 ] , counted with the same $1.5n$ physical qubits per block. The processor, magic engine and gadgets are unchanged. Memory is the main space bottleneck of our baseline, and although our pipeline was not designed around such a code, a more compact memory appears entirely feasible. The runtime is kept equal to that of (2), but some timings would likely differ, since the syndrome extractors of the memory code would change. We have not studied this in detail, and we did not simulate this memory. This point is a consistency check of our results against the literature, and a direction for future work. (4–7) ECC-256 estimates of [ 10 ] : space-efficient, balanced, and time-efficient with $P=20$ and $P=130$ Toffolis executed in parallel. (8) RSA-2048 estimate of [ 17 ] and (9) assumed ECC-256 point at the same qubit count, taken an approximate factor of $10$ below the RSA-2048 runtime, based on logical requirements",
+   "figure_gloss": "Physical qubit count versus total algorithm execution time. Compares the authors' baseline and scaled generalized-bicycle implementations against surface-code and qLDPC architectures across the literature.",
+   "code": ""
+  },
+  "seen": "2026-12-07",
+  "model": "gemini-3.7-flash",
+  "shape": 5,
+  "depth": "full"
+ },
+ "2612.07481": {
+  "fields": {
+   "kind": "new result",
+   "result": "Trotterized non-adiabatic pulse sequences execute Majorana braiding with minimum gate fidelity exceeding $99.9\\%$ (reaching $100\\%$ at optimal points) using few Trotter steps, verified experimentally via error-mitigated simulation on ibm_fez.",
+   "question": "Can Majorana braiding be performed non-adiabatically using gate-based Trotterized evolution rather than adiabatic or measurement-only protocols?",
+   "prior": "",
+   "limits": "Digital simulation on 4 qubits lacking topological protection; requires zero-noise error mitigation; physical implementation relies on untested transmon-coupled topological nanowire proposal.",
+   "tools": [
+    "ibm_fez quantum processor",
+    "Trotterization",
+    "Jordan-Wigner transformation",
+    "information-complete zero-noise extrapolation (icZNE)",
+    "top-transmon architecture"
+   ],
+   "figure": "S2.F2",
+   "figure_url": "https://arxiv.org/html/2612.07481v1/matrices3.png",
+   "figure_caption": "Figure 2 : Numerical results of the minimum gate fidelity. All results are obtained from Eq. ( 12 ) by exact matrix multiplication in qiskit . The color bar is linearly distributed over two sections, from $0\\%$ (dark blue) to $99.9\\%$ (white) and from $99.9\\%$ to $100\\%$ (dark red). Black crosses mark the points at $\\tau^{*}=N\\times\\pi/2$ with $100\\%$ gate fidelity.",
+   "figure_gloss": "Minimum gate fidelity plotted against duration $\\tau$ and Trotter step count $N$. Shows the broad adiabatic high-fidelity regime alongside discrete non-adiabatic sweet spots exceeding $99.9\\%$ fidelity at small $\\tau$ and small $N$.",
+   "code": ""
+  },
+  "seen": "2026-12-07",
+  "model": "gemini-3.7-flash",
+  "shape": 5,
+  "depth": "full"
+ },
+ "2612.07095": {
+  "fields": {
+   "kind": "theory",
+   "result": "Arithmetic Galois symmetries rule out an exact $T$ gate even with postselection, and modulo 3 congruences rule out exact CCZ from uncoupled qutrits with clean ancillas. Coupling two qutrits allows nine $D(S_3)$ $\\Lambda(C)$ gates to implement an exact CCZ using the strange state $|S\\rangle$ as a returned catalyst.",
+   "question": "Which non-Clifford gates can be synthesized exactly via the non-Abelian topological phase $D(S_3)$, and what qubit savings do they offer over standard distillation factories?",
+   "prior": "A 2048-bit RSA factoring architecture uses 2,565 neutral atoms out of 11,033 for a CCZ magic-state factory (Cain et al. 2024). Replacing it with a native $D_4$ CCZ reduces total machine qubits by 8% to 11% at error suppression factors $\\kappa=20\\text{--}30$.",
+   "limits": "Circuit compilation overhead ignores just-in-time decoding latency and surface-code interfacing; logical error suppression factor $\\kappa$ during the non-Abelian stage is assumed rather than calculated microscopically; requires neutral-atom qutrit gates with error rates comparable to qubits.",
+   "tools": [
+    "quantum double $D(S_3)$ topological phase",
+    "exact gate synthesis and arithmetic obstructions",
+    "mixed-integer quadratic programming",
+    "neutral-atom fault-tolerant resource estimation"
+   ],
+   "figure": "S9.F7",
+   "figure_url": "https://arxave.com/figures/2612.07095-S9.F7.svg",
+   "figure_caption": "Figure 7: Qubits that replace the factory of Ref. [ 11 ] , $N_{\\rm mag}=N_{\\rm buf}+n_{g}\\,N_{\\rm gad}$ , as a function of the unknown suppression factor $\\kappa$ (Model 28 ). The total of a design is $N_{\\rm Cain}-2{,}565+N_{\\rm mag}$ (Table 5 ), for example $8{,}468+N_{\\rm mag}$ for RSA-2048 in the $11{,}033$ -qubit design. The $D_{4}$ curves, with the $367$ -qubit output buffer (solid) and without it (dotted), hold for every design and workload. The $D(S_{3})$ curves are for the space-efficient designs, where the best case is the same for ECC-256 and RSA-2048. The conservative case is drawn for ECC-256 ( $\\tau_{\\rm Toff}\\approx 960$ ) and leaves the plot below $\\kappa\\approx 25$ ( $5{,}236$ at $\\kappa=20$ ). For RSA-2048 ( $\\tau_{\\rm Toff}\\approx 573$ ) it coincides with this curve above $\\kappa\\approx 61$ and needs two gadgets below ( $6{,}433$ at $\\kappa=50$ , a total of $14{,}901$ ). The shaded band, $\\kappa\\approx 20$ – $30$ , corresponds to a surface code with heralded erasures. The steps are the odd code distances, and the dots are the entries of Table 6 . Generated by code/fig_ccz_resources.py from code/resource_estimate.py .",
+   "figure_gloss": "Qubit overhead $N_{\\rm mag}$ required to supply magic states versus the logical error suppression factor $\\kappa$. Curves compare the baseline distillation factory against native $D_4$ and catalytic $D(S_3)$ non-Abelian CCZ gadgets across space-efficient and balanced architectures.",
+   "code": ""
+  },
+  "seen": "2026-12-07",
+  "model": "gemini-3.7-flash",
+  "shape": 5,
+  "depth": "full"
+ },
+ "2612.06457": {
+  "fields": {
+   "kind": "new method",
+   "result": "Stochastic one-bit message passing with flat tracking forecast memory drops logical error rate by up to four orders of magnitude compared to belief propagation on quantum LDPC codes, matching or surpassing Relay-BP.",
+   "question": "Can stochastic decoding with one-bit messages overcome belief propagation convergence failures on degenerate quantum LDPC codes?",
+   "prior": "Relay-BP, BP-OSD, and GARI; conventional stochastic LDPC decoders treated stochastic message passing strictly as a lower-accuracy, low-complexity approximation of belief propagation.",
+   "limits": "Circuit-level simulations on IBM noise models for rotated Surface, Gross, and Two-Gross codes; average iteration limits required to meet real-time syndrome extraction windows.",
+   "tools": [
+    "flat tracking forecast memory (FTFM)",
+    "factorized forecast memory (fFTFM)",
+    "one-bit stochastic message passing",
+    "circuit-level noise simulation"
+   ],
+   "figure": "S3.F4",
+   "figure_url": "https://arxave.com/figures/2612.06457-S3.F4.svg",
+   "figure_caption": "Fig. 4: Circuit-level logical error rate per round for the distance-11 rotated surface-code memory (top), distance-12 Gross-code memory (middle), and distance-18 Two-Gross-code memory (bottom). The benchmarks use IBM circuit models from Müller et al. [ 9 ] .",
+   "figure_gloss": "Logical error rate plotted against physical error rate $p$ across distance-11 rotated surface, distance-12 Gross, and distance-18 Two-Gross codes, comparing factorized flat tracking forecast memory (fFTFM) against Relay-BP, BP, and GARI.",
+   "code": ""
+  },
+  "seen": "2026-12-07",
+  "model": "gemini-3.7-flash",
+  "shape": 5,
+  "depth": "full"
+ },
+ "2612.06400": {
+  "fields": {
+   "kind": "new method",
+   "result": "Cluster-swap decoding achieves a surface-code threshold of $p_{\\text{th}} = 0.962(3)\\%$ with scaling exponent $\\nu = 1.0(1)$, and closes between $82\\%$ and $99.6\\%$ of the performance gap between the most-likely-error decoder and maximum-likelihood decoding.",
+   "question": "How can the statistical-mechanics entropy gap between most-likely-error decoding and exact maximum-likelihood decoding be systematically closed for circuit-level noise on stabilizer codes?",
+   "prior": "Minimum-weight perfect matching had $p_{\\text{th}} = 0.795(1)\\%$ and correlated matching had $p_{\\text{th}} = 0.899(1)\\%$ on the same rotated surface-code model.",
+   "limits": "Circuit-level depolarizing noise on the rotated surface code. Decoding times range from tens of microseconds to over a second per round; libraries require substantial precomputation and up to hundreds of gigabytes.",
+   "tools": [
+    "hard-core polymer gas cluster expansion",
+    "integer programming via HiGHS",
+    "Stim simulations",
+    "swap gas partition-function evaluation"
+   ],
+   "figure": "S3.F7",
+   "figure_url": "https://arxave.com/figures/2612.06400-S3.F7.svg",
+   "figure_caption": "Figure 6: The threshold of the cluster-swap decoder. Top: the failure probability $P_{L}$ of the $d$ -round memory experiment against the physical error rate, for $d=13$ through $21$ , with the fit of the leading form of ( 24 ). Bottom: the same data against the scaling variable, with the fitted scaling function. Error bars are one binomial standard deviation.",
+   "figure_gloss": "Logical failure probability $P_L$ versus physical error rate $p$ (top) and scaled error rate (bottom) for surface-code memory experiments at distances $d = 13$ through $21$, showing the threshold crossing at $p_{\\text{th}} = 0.962(3)\\%$.",
+   "code": ""
+  },
+  "seen": "2026-12-07",
+  "model": "gemini-3.7-flash",
+  "shape": 5,
+  "depth": "full"
+ },
+ "2612.06857": {
+  "fields": {
+   "kind": "new method",
+   "result": "Agent determined exact distances for 26 out of 30 qLDPC codes (up to 32,768 qubits) and improved published upper bounds on eight, solving benchmark codes in 3.7 to 22.0 min.",
+   "question": "Can algorithm design and pruning rules be automated on the fly by an AI agent to certify exact distances of large quantum codes?",
+   "prior": "QEDist required 3.4 to 5.1 times longer on two benchmark codes and timed out after 4 h on three, leaving wide unresolved distance intervals.",
+   "limits": "One attempt per code; single language model; four codes remained open intervals ($d\\ge 31$ to $54$) due to compute limits; level 2 verification on four bounds.",
+   "tools": [
+    "gpt-6.2-astra language model agent",
+    "sandboxed C++ synthesis with persistent memory",
+    "Lean 4 interactive theorem prover"
+   ],
+   "figure": "S0.F2",
+   "figure_url": "https://arxiv.org/html/2612.06857v1/fig_benchmark.svg",
+   "figure_caption": "Figure 2: Agent versus exhaustive search, 48 CPU cores on both sides. (a) Cost of one exclusion step on code1 , an $[[16384,4142]]$ Okada–Kasai lift (squares; the weight-28 step was stopped by the 4-h cap), and the agent’s program (diamonds; $X$ and $Z$ sectors added). At $w=26$ the agent’s program is about $275$ times faster. (b) Time to the final answer on the five benchmark codes. Agent times include thinking; QEDist times are wall-clock after its one-off compile. Hatched bars stopped at the 4-h cap (dotted line) with the interval shown.",
+   "figure_gloss": "Exclusion step cost versus weight cutoff (left) and total run time across five benchmark codes (right) comparing the agent's synthesized code against QEDist on 48 CPU cores.",
+   "code": ""
+  },
+  "seen": "2026-12-07",
+  "model": "gemini-3.7-flash",
+  "shape": 5,
+  "depth": "full"
+ },
+ "2612.06657": {
+  "fields": {
+   "kind": "new method",
+   "result": "SNAP global rotation synthesis reduces total $T$-gate count for an $N=80$ spin-chain dynamic structure factor simulation to $54{,}267$ gates, achieving spectral error $\\epsilon_{\\mathrm{DSF}} = 6.87\\%$.",
+   "question": "Can global optimization over remaining rotation angles reduce $T$-gate synthesis costs below standard local synthesis methods for state preparation and Trotterized dynamics?",
+   "prior": "457,662 gates via Ross–Selinger (RS) and 117,597 gates via Kliuchnikov et al. (KN) fallback synthesis for the same $N=80$ benchmark at $h_x/J=0$.",
+   "limits": "Fixed circuit architecture before synthesis; applies to subcircuits that admit classical simulation (small time steps, matrix product states); classical Hessian estimation scales quadratically with angle count.",
+   "tools": [
+    "global error-budget compensation",
+    "Hessian-based quadratic recovery model",
+    "single-ancilla rotation fallback gadgets",
+    "tensor network circuit simulation"
+   ],
+   "figure": "S5.F8",
+   "figure_url": "https://arxiv.org/html/2612.06657v1/DSF.png",
+   "figure_caption": "Figure 8: Applying the SNAP protocol for an end-to-end DSF experiment. We compute the longitudinal DSF for the open $N=80$ XXZ chain. (a) Maximum expected $T$ -count per circuit, $\\bar{n}_{T}^{\\mathrm{max}}$ , against spectral error $\\epsilon_{\\mathrm{DSF}}$ . (b) Representative SNAP spectra with errors $6.87\\%$ and $8.56\\%$ , respectively. For the displayed spectra, the maximum expected $T$ -count per circuit decreases from approximately $457{,}662$ (RS) to $117{,}597$ (KN) to $54{,}267$ (SNAP) at $h_{x}/J=0$ , and from $242{,}630$ (RS) to $99{,}414$ (KN) to $56{,}604$ (SNAP) at $h_{x}/J=1.6$ .",
+   "figure_gloss": "Maximum expected $T$-count $\\bar{n}_T^{\\mathrm{max}}$ per circuit plotted against normalized $L^2$ spectral error $\\epsilon_{\\mathrm{DSF}}$ for computing dynamic structure factors on an $N=80$ open XXZ chain across synthesis methods.",
+   "code": ""
+  },
+  "seen": "2026-12-07",
+  "model": "gemini-3.7-flash",
+  "shape": 5,
+  "depth": "full"
+ },
+ "2612.07634": {
+  "fields": {
+   "kind": "new method",
+   "result": "Reframes quantum error correction as Pauli transfer matrix spectral reconstruction using a parameterized quantum autoencoder, matching or outperforming standard syndrome-based QEC on IBM Heron r3 at longer storage times without mid-circuit measurements.",
+   "question": "Can quantum error recovery be trained and executed coherently without syndrome measurements or classical feed-forward using a spectral representation of logical quantum states?",
+   "prior": "Conventional syndrome-measurement QEC and dissipative quantum neural network autoencoders trained on global state fidelity.",
+   "limits": "Offline training requires characterization or parametric model of the physical noise channel; evaluated on codes with up to 7 physical qubits and small ancilla counts.",
+   "tools": [
+    "Spectral Recovery Learning (SRL)",
+    "Pauli transfer matrix (PTM)",
+    "Parameterized quantum circuit autoencoder",
+    "IBM Heron r3 superconducting processor"
+   ],
+   "figure": "S10.F11",
+   "figure_url": "https://arxiv.org/html/2612.07634v1/hw_agg_r3_avg_noise.svg",
+   "figure_caption": "(a)",
+   "figure_gloss": "State fidelity versus storage time comparing the trained SRL quantum autoencoder recovery against syndrome-based standard QEC, uncorrected logical qubit, and bare physical qubit on hardware.",
+   "code": ""
+  },
+  "seen": "2026-12-07",
+  "model": "gemini-3.7-flash",
+  "shape": 5,
+  "depth": "full"
+ },
+ "2612.07449": {
+  "fields": {
+   "kind": "new result",
+   "result": "Intrinsic spin-orbit coupling at the $\\mathrm{Si/SiO_2}$ interface enables all-electrical spin driving of four MOS quantum dots using confinement gates alone, reaching gate fidelities up to 99.53%. Changing dot occupancy from one to five electrons increases the gate-driven Rabi frequency from 0.14 to 1.03 MHz.",
+   "question": "Can the gates defining quantum dots in an industrially fabricated planar silicon MOS array drive every spin qubit via intrinsic spin-orbit coupling without micromagnets or dedicated microwave antennas?",
+   "prior": "",
+   "limits": "Demonstrated on a single 4-qubit array at dilution refrigerator base temperature $T\\sim 9$ mK ($T_{\\mathrm{e}}=130$ mK) under $B_0=620$ mT along [110]; higher occupancy shortens $T_1$ and $T_2^{\\mathrm{Hahn}}$.",
+   "tools": [
+    "Planar silicon MOS $2\\times 4$ quantum dot array on 300-mm wafer",
+    "Electric-dipole spin resonance via intrinsic spin-orbit coupling",
+    "Gate set tomography and randomized benchmarking",
+    "Single-electron transistor charge readout"
+   ],
+   "figure": "Sx3.F4",
+   "figure_url": "https://arxiv.org/html/2612.07449v1/Fig4.svg",
+   "figure_caption": "Figure 4: Single-qubit randomized benchmarking and gate-set tomography. a Electrically driven randomized benchmarking in site P1 for the 1-, 3-, and 5-electron occupancies. The spin-up probability is shown as a function of the number of Clifford gates. Traces are offset vertically for clarity; the displayed spin-up probability for each dataset is $P_{\\uparrow}^{\\mathrm{plot}}=s\\,P_{\\uparrow}^{\\mathrm{meas}}+c$ , with $(s,\\,c)=(4.33,\\,-0.60)$ , $(1.62,\\,+0.15)$ , and $(2.79,\\,-0.46)$ for the 1-, 3-, and 5-electron datasets respectively. All reported fidelities are extracted from fits to the unscaled, unshifted data (Methods). Lines are fits to the standard RB decay model. b GST average gate fidelities across sites P1 – P4 for both antenna (ESR) and gate drives (EDSR). Data are reported for the best-performing occupancy of a site, as defined in Table 1 and Supplementary Table S2. Error bars denote 95% confidence intervals from pyGSTi’s Hessian-based confidence regions on the gauge-invariant estimate. c,d Process matrices of the $X_{\\pi/2}$ and $Y_{\\pi/2}$ gates, respectively, from GST in the 5-electron regime, with corresponding gate fidelities $F_{X}$ and $F_{Y}$ . The area of each square is proportional to the magnitude of the matrix element and its color gives the sign (blue, positive; red, negative).",
+   "figure_gloss": "Spin-up probability versus Clifford gate sequence length in randomized benchmarking at site P1. Decay traces compare gate error rates across 1-, 3-, and 5-electron occupancies.",
+   "code": ""
+  },
+  "seen": "2026-12-07",
+  "model": "gemini-3.7-flash",
+  "shape": 5,
+  "depth": "full"
+ },
+ "2612.06832": {
+  "fields": {
+   "kind": "new method",
+   "result": "Pontryagin maximum principle optimization reduces the six-state mean spin-transfer infidelity to $6.53\\times 10^{-5}$ for bucket-brigade and $1.17\\times 10^{-4}$ for conveyor-mode shuttling in simulated silicon devices under temporal noise and quasistatic offsets.",
+   "question": "Can high-fidelity spin-qubit shuttling in silicon be achieved by combining local adiabatic control with terminal spin-fidelity optimization under noise and dissipation?",
+   "prior": "Numerical local adiabatic control gave infidelities of $1.67\\times 10^{-4}$ (bucket-brigade) and $5.94\\times 10^{-4}$ (conveyor-mode); constant-rate transfer gave $9.66\\times 10^{-3}$ and $1.58\\times 10^{-2}$.",
+   "limits": "Numerical simulation only. Evaluated over 26 independent temporal noise realizations with a 128-bin discrete spectrum, nominal static Gaussian offsets, and fixed gate paths.",
+   "tools": [
+    "Pontryagin maximum principle (PMP)",
+    "Schrieffer–Wolff transformation",
+    "Lindblad master equation",
+    "QuTiP and SciPy"
+   ],
+   "figure": "Sx1.F6",
+   "figure_url": "https://arxiv.org/html/2612.06832v1/06_noise_performance.svg",
+   "figure_caption": "Figure 6: Six-state mean transfer infidelity for (a) bucket-brigade and (b) conveyor-mode shuttling. Gray, blue, and red bars denote constant-rate, electronic LA, and PMP controls, respectively. For each noise condition, optimization starts from a previous PMP solution at fixed gate path and duration. Closed denotes coherent evolution in the static disordered device. All noise includes all displayed mechanisms. The vertical axis is logarithmic, with closer decade spacing below $10^{-5}$ . The horizontal line marks $10^{-4}$ .",
+   "figure_gloss": "Six-state mean spin-transfer infidelity across different noise conditions for bucket-brigade and conveyor-mode shuttling, comparing constant-rate, electronic local adiabatic, and PMP-optimized waveforms.",
+   "code": ""
+  },
+  "seen": "2026-12-07",
+  "model": "gemini-3.7-flash",
+  "shape": 5,
+  "depth": "full"
+ },
+ "2612.06422": {
+  "fields": {
+   "kind": "new result",
+   "result": "Reciprocal non-Hermitian commuting-spin Rashba models route internal spin sectors to distinct sample corners via skin effect without nonreciprocal couplings.",
+   "question": "Can non-Hermitian transport selectively filter and demultiplex distinct internal degrees of freedom in a reciprocal system?",
+   "prior": "",
+   "limits": "Requires non-Hermitian damping to selectively isolate an anomalous momentum patch around the Brillouin zone corner; pattern recognition circuit evaluated in numerical simulation with finite driving conductance $G_{\\rm d}=30Y_{\\ast}$.",
+   "tools": [
+    "topolectrical circuits",
+    "impedance spectroscopy",
+    "commuting-spin Rashba lattice model",
+    "imaginary mass damping"
+   ],
+   "figure": "S3.F4",
+   "figure_url": "https://arxiv.org/html/2612.06422v1/diffusion_expt_results_edited_version5.png",
+   "figure_caption": "Figure 4: Experimental observation of spin-selective non-Hermitian transport. (a,b) Measured amplitude and relative phase response to local injection of the $(+,+)$ and $(-,-)$ spin eigenmodes on two different unit cells. In each row, the leftmost panel shows the expected propagation direction schematically, with the green box indicating the excited unit cell. The middle and right panels show the measured voltage magnitude and phase, respectively. Independent of the injection position, the $(+,+)$ mode is funneled toward the top-left corner, while the $(-,-)$ mode is directed toward the bottom-right corner. The phase profiles retain the characteristic $\\pm\\pi/2$ phase structure of the injected eigenmodes, confirming that the spin character is preserved during the propagation. (c) Response to excitation of a single node within a unit cell, corresponding to a spin state $(1,0)$ that is a coherent superposition of the two spin eigenmodes. In this case, the measured signal separates into two branches: the $(+,+)$ component propagates toward the top-left corner, while the $(-,-)$ component is funneled toward the bottom-right corner. The figure, therefore, directly demonstrates reciprocal spin demultiplexing in real space, with non-Hermiticity converting internal spin content into corner-resolved output channels.",
+   "figure_gloss": "Real-space voltage amplitude and relative phase across circuit cells. Injecting $(+,+)$ and $(-,-)$ spin eigenmodes into individual cells funnels signals toward opposite corners via spin-position locking.",
+   "code": ""
+  },
+  "seen": "2026-12-07",
+  "model": "gemini-3.7-flash",
+  "shape": 5,
+  "depth": "full"
+ },
+ "2612.06541": {
+  "fields": {
+   "kind": "new method",
+   "result": "QuantufAi's QoreIQ optimizer beats Qiskit Level 3 by an average of 38.8 percentage points in hardware success across 25 comparisons on IBM Heron QPUs, removing 48% to 98% of two-qubit gates.",
+   "question": "How do gains from AI-driven circuit compilation carry through physical qubit placement and device noise to measured execution success on quantum hardware?",
+   "prior": "Qiskit Level 3 compilation.",
+   "limits": "Circuits limited to 4 to 10 qubits; uses classical placement selected by Qiskit; optimizer runtime exceeds Qiskit compile times without equal-time controls; proprietary compiler internals not disclosed.",
+   "tools": [
+    "VQuEST benchmarking protocol",
+    "QuantufAi QoreIQ optimizer",
+    "IBM Heron processors (156-qubit)",
+    "Rigetti Cepheus-1-108Q",
+    "IQM Emerald"
+   ],
+   "figure": "S3.F4",
+   "figure_url": "https://arxiv.org/html/2612.06541v1/fig3_gains.svg",
+   "figure_caption": "Figure 4: Step 4: size, consistency and source of the gain, five runs. (a) Mean gain of the pipeline’s pre-selected program over Qiskit Level 3 on the original circuit, split into the AI rewrite (green; program 3 minus program 2) and the compile steps (blue; the pick minus program 3, on the same qubits when candidate 5 or 7 is picked); the number is their sum. (b), (c) The two parts for each run. (d), (e) The pick minus Qiskit Level 3 on the original circuit (d) and on the AI rewrite (e): each run’s mean over its 12 repeats, colored by processor (open diamond, ibm_kingston ’s second run), and the mean over runs with its 95% $t$ interval (black; runs as the unit). Panels (c) and (e) plot the same differences. Computed from raw shots, the two parts add to each run’s gap; programs 2 and 3 are placed separately, so the rewrite’s part may include placement. Per-run verdicts: Table S13; values: Table S14; within-run intervals: Figs. S1 and S3.",
+   "figure_gloss": "Bars show the hardware success rate gain over Qiskit Level 3 across five benchmark circuits, separated into gains from the AI unitary rewrite and subsequent compile-stage gate reductions.",
+   "code": ""
+  },
+  "seen": "2026-12-07",
+  "model": "gemini-3.7-flash",
+  "shape": 5,
+  "depth": "full"
+ },
+ "2612.07547": {
+  "fields": {
+   "kind": "new method",
+   "result": "Hybrid quantum model hardware error follows classical postprocessor gain $G$ as a power law, $\\mathrm{err} \\approx 19\\,G^{0.45}$ with $R^{2} = 0.86$, across 61 evaluations on four backends.",
+   "question": "Can the hardware performance of a hybrid quantum machine learning model be predicted before deployment using properties of its classical postprocessing network?",
+   "prior": "",
+   "limits": "Retrospective fit over 61 evaluations, circuits up to 6 qubits, 16 evaluation points, 3 seeds, and specific to the manufactured Helmholtz equation setup with 512 shots.",
+   "tools": [
+    "QPINNs",
+    "Postprocessor gain calculation",
+    "IonQ Forte quantum processor",
+    "IBM Marrakesh quantum processor",
+    "L-BFGS optimization"
+   ],
+   "figure": "S5.F3",
+   "figure_url": "https://arxiv.org/html/2612.07547v1/gain_vs_hardware_scatter.svg",
+   "figure_caption": "Figure 3: The main result. Each dot is one trained model run on one backend. The gain, measured beforehand, is on the horizontal axis, and the error the model produced on that backend is on the vertical axis. Both axes are logarithmic. The dashed line is the fit of Eq. ( 10 ).",
+   "figure_gloss": "Postprocessor gain versus observed hardware error across 61 evaluations on log-log axes, displaying power-law scaling across simulators and real processors.",
+   "code": ""
+  },
+  "seen": "2026-12-07",
+  "model": "gemini-3.7-flash",
+  "shape": 5,
+  "depth": "full"
+ },
+ "2612.06471": {
+  "fields": {
+   "kind": "new method",
+   "result": "Adaptive stopping rules based on confidence sequences cut measurements by an order of magnitude for molecular ground-state energies at chemical accuracy, reduce shots by 2 to 5 times for dynamical observables, and achieve stopping sample size scaling inversely with infidelity for direct fidelity estimation.",
+   "question": "How can samples collected during a quantum experiment be used adaptively to guarantee a target statistical accuracy and failure probability with minimal shots?",
+   "prior": "Preallocation of shots based on Hoeffding concentration bounds or equidistant union-bound Bernstein inequalities.",
+   "limits": "Certifies finite-sampling statistical error only, not bias from imperfect state preparation; requires classical co-compute between shots; observable variance reductions degrade near critical points.",
+   "tools": [
+    "martingale confidence sequences",
+    "empirical-Bernstein predictable plugins",
+    "betting-based confidence sequences",
+    "direct fidelity estimation (DFE)",
+    "probabilistic angle interpolation (PAI)"
+   ],
+   "figure": "S3.F3",
+   "figure_url": "https://arxiv.org/html/2612.06471v1/energy_multi_panel_update_units.png",
+   "figure_caption": "Figure 3: Performance of stopping rules derived from confidence sequences applied to energy estimation via Pauli averaging. (a) Binding curve for H 4 in the linear geometry. (b) Performance of different grouping strategies as a function of bond length. The equilibrium bond length, used in panels (c), (d), and (e), is illustrated by the gray shaded region. (c) Performance of Log Accuracy (Theorem 5 ), EB Default (Theorem 4 ), EBG Union , and Hoeffding stopping rules on different molecules, using their equilibrium bond lengths. The rule Log Accuracy uses the accuracy-targeted plugin ( 20 ) while EB Default uses Eq. ( 11 ). $n$ denotes the number of qubits. (d) Comparison of different stopping rules. The stopping rules are applied to H 4 at $90\\text{\\,}\\mathrm{pm}$ . The inset shows the empirical distribution of stopping times. (e) Dependence of the stopping time on the target accuracy. The gray lines illustrate the expected scaling motivated by Eq. ( 18 ), and the dashed gray line is equal to the Hoeffding result ( 31 ). Using the accuracy-targeted plugin ( 20 ) removes the logarithmic-in- $\\epsilon$ factors. All Hamiltonians were generated using PySCF [ 50 ] with basis STO-3G using a Jordan-Wigner fermion-to-qubit mapping. Apart from panels (a) and (e) the additive error $\\epsilon$ is set to be equal to chemical accuracy.",
+   "figure_gloss": "Binding curve and stopping sample counts for linear $H_4$ energy estimation. Adaptive stopping via confidence sequences reaches chemical accuracy with up to ten-fold fewer measurements than static preallocation schemes across different Pauli-grouping methods.",
+   "code": ""
+  },
+  "seen": "2026-12-07",
+  "model": "gemini-3.7-flash",
+  "shape": 5,
+  "depth": "full"
+ },
+ "2612.07349": {
+  "fields": {
+   "kind": "new result",
+   "result": "Variational quantum algorithms calculate hyperfine ground- and excited-state spectra across Zeeman and Paschen–Back regimes for $^{1}\\text{H}$, $^{6}\\text{Li}$, $^{7}\\text{Li}$, $^{23}\\text{Na}$, $^{39}\\text{K}$, and $^{87}\\text{Rb}$ using 2 or 3 qubits, matching exact Breit–Rabi solutions.",
+   "question": "Can near-term variational quantum algorithms accurately calculate magnetic-field-dependent hyperfine and Zeeman energy levels for hydrogen and alkali-metal isotopes?",
+   "prior": "",
+   "limits": "Classical statevector and density-matrix simulations only; no physical quantum hardware execution or error mitigation performed. No quantum advantage over analytical Breit–Rabi solutions.",
+   "tools": [
+    "Variational Quantum Eigensolver (VQE)",
+    "Variational Quantum Deflation (VQD)",
+    "RealAmplitudes ansatz",
+    "Kraus decoherence models ($T_1, T_2$)"
+   ],
+   "figure": "S3.F1",
+   "figure_url": "https://arxiv.org/html/2612.07349v1/Figure_1.png",
+   "figure_caption": "Figure 1 : Comparison between the exact Breit–Rabi ground-state energy and the VQE-derived energy for hydrogen, demonstrating accurate ground-state tracking across magnetic fields.",
+   "figure_gloss": "Calculated ground-state energy versus applied magnetic field $B$. The VQE curve matches the exact analytical Breit–Rabi ground-state energy across the entire field range.",
+   "code": ""
+  },
+  "seen": "2026-12-07",
+  "model": "gemini-3.7-flash",
+  "shape": 5,
+  "depth": "full"
+ },
+ "2612.07034": {
+  "fields": {
+   "kind": "new method",
+   "result": "Training decoders on SynQBench lowers Willow hardware logical error rates by 30.6% to 52.5% compared to SI1000 and Uniform baselines, while narrowing the mean absolute sim-to-real gap to 0.23 pp (a >16x reduction over SI1000).",
+   "question": "Can circuit-level noise models calibrated against hardware profiles generate synthetic datasets that bridge the sim-to-real gap for training and evaluating neural quantum error correction decoders?",
+   "prior": "Conventional synthetic training relied on SI1000 or uniform noise models, which underestimated Willow logical error rates by 38 to 50x and produced a mean sim-to-real gap of 3.72 pp across 24 decoders.",
+   "limits": "Evaluated on distance-5 surface code memory experiments with 10 rounds in the Z basis; validated against a single device (Google Willow) using 10,000 held-out experimental shots.",
+   "tools": [
+    "Hardware-aware circuit-level Pauli noise channel",
+    "Stim quantum circuit simulator",
+    "Google Willow processor calibration data",
+    "Neural decoders (Transformer, GNN, CNN, MLP)",
+    "Minimum-weight perfect matching (PyMatching)"
+   ],
+   "figure": "S5.F6",
+   "figure_url": "https://arxiv.org/html/2612.07034v1/fig6_transfer_gap_4x4.png",
+   "figure_caption": "Figure 6: Absolute sim-to-real LER gaps (pp) between each synthetic test benchmark (rows) and the held-out Willow shots, for decoders trained on each distribution. Outlined cells evaluate decoders on their training distribution; lighter cells indicate closer agreement on a shared power-law color scale. MWPM uses a fixed Willow RL-optimized prior DEM.",
+   "figure_gloss": "Heatmap of the absolute sim-to-real logical error rate gap (in percentage points) across 16 decoder configurations, comparing synthetic benchmarks against held-out Willow processor shots; lighter color represents lower gap, showing SynQBench consistently matches hardware closest.",
+   "code": ""
+  },
+  "seen": "2026-12-07",
+  "model": "gemini-3.7-flash",
+  "shape": 5,
+  "depth": "full"
+ },
+ "2612.07437": {
+  "fields": {
+   "kind": "new method",
+   "result": "End-to-end ML optimization using ZX-diagrams achieved mean reductions of 6.90 two-qubit and 8.76 total gates on Clifford circuits, improving two-qubit gate reduction by 59.99 gates and total gates by 30.57 gates on Clifford+$T$ circuits while yielding 4.68 fewer $T$ reductions relative to PyZX.",
+   "question": "Can quantum circuit optimization and circuit extraction on ZX-diagrams be performed end-to-end via learned machine learning models without heuristic extraction constraints?",
+   "prior": "PyZX baseline achieved mean reductions of 5.31 two-qubit gates and 6.81 total gates on the same Clifford circuits, but increased two-qubit and total gate counts on Clifford+$T$ circuits.",
+   "limits": "Evaluated on synthetic random circuit banks of 500 instances; spider phases restricted to integer multiples of $\\pi/4$; Euler decomposition rule omitted from diagram actions.",
+   "tools": [
+    "ZX-calculus",
+    "Reinforcement learning",
+    "Supervised learning with PyZX trajectories",
+    "Hierarchical action masking",
+    "Circuit-likeness reward quantification"
+   ],
+   "figure": "S3.F8",
+   "figure_url": "https://arxiv.org/html/2612.07437v1/NonCli_500_objectives.svg",
+   "figure_caption": "Figure 8: Optimization on 500 non-Clifford circuts. For the objectives in Table 4 , (a) shows the mean gate-reduction difference (model minus PyZX) on paired inputs; (b) shows each method’s mean scores $S$ . Error bars denote standard errors over circuits.",
+   "figure_gloss": "Mean gate-reduction difference relative to PyZX and overall scores across three weighting objectives on 500 Clifford+$T$ circuits.",
+   "code": "https://github.com/CrayonXue/ZXRL"
+  },
+  "seen": "2026-12-07",
+  "model": "gemini-3.7-flash",
+  "shape": 5,
+  "depth": "full"
+ },
+ "2612.06470": {
+  "fields": {
+   "kind": "new method",
+   "result": "Spatial Number and Brightness (sN&B) estimates mean solid-state emitter count $\\lambda = \\langle I \\rangle^2 / \\mathrm{Var}(I)$ from photoluminescence variance across nominally identical ensembles without an external single-emitter calibration, yielding detected areal densities of $\\rho = (12.2 \\pm 0.5)\\text{ NV}/\\mu\\text{m}^2$ in diamond nanopillars and $\\rho = (4.15^{+0.16}_{-0.56}) \\times 10^{10}\\text{ cm}^{-2}$ in 4H-SiC nanopillars.",
+   "question": "How can solid-state quantum emitter numbers in dense ensembles be quantified without requiring an absolute single-emitter brightness reference?",
+   "prior": "Second-order correlation ($g^{(2)}$) fails beyond a few emitters due to $1/N$ decay; calibrated photoluminescence requires independently measured single-emitter references; $T_2$ dephasing requires quantitative spin-spin coupling knowledge and does not apply to spinless emitters.",
+   "limits": "Requires Poisson-distributed emitter numbers across nominally identical sites; requires background-free emitter signal; uncorrected emitter brightness heterogeneity biases counts downward; laser power fluctuations and spatial response uncertainties limit precision.",
+   "tools": [
+    "spatial Number and Brightness analysis",
+    "confocal laser microscopy",
+    "optically detected magnetic resonance",
+    "diamond and 4H-SiC nanopillars",
+    "diamond anvil cells"
+   ],
+   "figure": "S1.F2",
+   "figure_url": "https://arxiv.org/html/2612.06470v1/fig2_data.svg",
+   "figure_caption": "Figure 2: Mean NV number per pillar versus pillar cross-sectional area. (a) Diamond nanopillar arrays (110–510 nm diameter). Three estimators are shown for each array: the CV b -corrected sN&B estimate, the Poisson estimate from the fraction of empty pillars, and the direct ODMR count. The sN&B and ODMR mean-count intervals are bootstrap 16/84 percentiles; empty-fraction intervals are transformed binomial standard errors. The dashed line is a through-origin fit to the CV b -corrected sN&B points, corresponding to a detected areal density of $\\rho=(12.2\\pm 0.5)$ NV/ $\\mu$ m 2 (reduced chi-squared $\\chi^{2}_{\\nu}=0.69$ , defined in the text). The three estimators agree at low occupancy. At 410 nm diameter the empty-fraction estimate falls below the other two, where dim emitters below the ODMR gate inflate the apparent empty fraction, and at 510 nm diameter the direct count collapses outright, consistent with the confocal spot interrogating only a single in-focus NV per pillar; both departures are discussed in the text. (b) 4H-SiC nanopillar arrays (300–700 nm diameter): one apparent count per diameter after detector and realignment-noise correction, without brightness-heterogeneity correction. Nominal 68% basic-bootstrap intervals retain shared calibration uncertainty (Appendix G ). The dashed line is a provisional common-density fit, $\\rho=(4.15^{+0.16}_{-0.56})\\times 10^{10}$ cm -2 for the $hk$ configuration ( $\\chi^{2}_{\\nu}=0.17$ , four degrees of freedom).",
+   "figure_gloss": "Mean NV emitter count plotted against nanopillar cross-sectional area for diamond (left) and 4H-SiC (right) arrays. The linear dependence validates Poisson spatial scaling, showing agreement between sN&B and direct ODMR counts in low-occupancy diamond.",
+   "code": ""
+  },
+  "seen": "2026-12-07",
+  "model": "gemini-3.7-flash",
+  "shape": 5,
+  "depth": "full"
+ },
+ "2612.07832": {
+  "fields": {
+   "kind": "new result",
+   "result": "Demonstrated three-wave-mixing kinetic-inductance traveling-wave parametric amplifier with on-chip diplexers and bias tees, achieving mean true gain of 13.4 dB over 1.63 GHz bandwidth and added noise of $1.3\\pm 0.1$ photons near 5.5 GHz.",
+   "question": "Can three-wave-mixing kinetic-inductance traveling-wave parametric amplifiers be realized with fully integrated on-chip diplexers and bias tees instead of off-chip passive networks?",
+   "prior": "",
+   "limits": "Operating temperature 10 mK, input pump power $-47.5$ dBm, dc bias current 220 $\\mu$A; performance strongly limited by two-level-system dielectric loss in the SiNx layer (unpumped insertion loss 16.8 dB at 5.5 GHz).",
+   "tools": [
+    "NbTiN/SiNx/Nb inverted microstrip artificial transmission line",
+    "on-chip lumped-element diplexers and bias tees",
+    "calibrated 4 K cryogenic probe station S-parameter measurements",
+    "qubit-based power and noise calibration at 10 mK"
+   ],
+   "figure": "S3.F5",
+   "figure_url": "https://arxiv.org/html/2612.07832v1/fig5_gain.png",
+   "figure_caption": "Figure 5: Gain and noise performance of the TWPA at millikelvin temperature. (a) Measured and (b) simulated on-off gain against signal frequency $\\omega_{\\mathrm{s}}$ and pump frequency $\\omega_{\\mathrm{p}}$ , at a bias current of 220 $\\mu$ A and $P_{\\mathrm{p}}$ of $-52$ dBm at the TWPA input. (c) On-off and true gain against $\\omega_{\\mathrm{s}}$ at $\\omega_{\\mathrm{p}}/2\\pi=11$ GHz and the optimal $P_{\\mathrm{p}}$ of $-47.5$ dBm. Light traces are raw data, dark traces are smoothed over 200 MHz, and the black dashed line is the simulated true gain, smoothed in the same way. (d) Signal-to-noise ratio (SNR) improvement $\\Delta\\mathrm{SNR}$ of the TWPA branch over the through line at the optimal pump power, raw (light) and smoothed (dark). (e) True gain $G$ (circles) and $\\Delta\\mathrm{SNR}$ (squares) at $\\omega_{\\mathrm{s}}=\\omega_{\\mathrm{q}}$ ( $\\omega_{\\mathrm{q}}/2\\pi=5.489$ GHz) against $P_{\\mathrm{p}}$ . (f) Histograms of the in-phase component $I$ of the samples with the tone off (light) and on (dark), for the through line (top) and the TWPA (bottom), in units of the through-line tone amplitude. Lines are Gaussian fits to the data; arrows mark $\\pm 1$ standard deviation.",
+   "figure_gloss": "Measured gain and noise at 10 mK: on-off gain versus signal and pump frequency (a-b), true gain and signal-to-noise ratio improvement across signal frequency (c), and added noise in photon units extracted via qubit calibration around 5.5 GHz (d).",
+   "code": ""
+  },
+  "seen": "2026-12-07",
+  "model": "gemini-3.7-flash",
+  "shape": 5,
+  "depth": "full"
+ },
+ "2612.06602": {
+  "fields": {
+   "kind": "new method",
+   "result": "GTO closes the optimality gap to 1 on all TEKO instances, drops total $T$-count across 26 arithmetic circuits from 14,034 to 6,767, and cuts non-Clifford rotations by 10%–35% in Hamiltonian Trotter circuits.",
+   "question": "How can circuit optimizers recognize and exploit general block commutation across Clifford frames to minimize global non-Clifford gate count?",
+   "prior": "Geometric mean optimality gaps on TEKO were 30.1 for FastTODD and 35.4 for MCRC; best total $T$-count across 26 arithmetic circuits was 7,436 (MCRC).",
+   "limits": "Heuristic hypergraph search does not guarantee finding optimal sequences of block swaps. Minimized $T$-count does not strictly track surface-code lattice-surgery volume, which depends on CNOT routing.",
+   "tools": [
+    "Pauli commutation don't-cares (PCDCs)",
+    "Clifford-framed phase polynomials (CFPPs)",
+    "hypergraph-guided block reordering",
+    "TODD-style phase-polynomial resynthesis"
+   ],
+   "figure": "S5.F6",
+   "figure_url": "https://arxiv.org/html/2612.06602v1/fig-teko-plot.svg",
+   "figure_caption": "Fig. 6: Geometric mean optimality gaps by TEKO class, with methods sorted by decreasing gap. GTO-1 uses one iteration and GTO runs to convergence.",
+   "figure_gloss": "Geometric mean optimality gap $\\gamma = T_{\\mathrm{out}} / T_{\\mathrm{ref}}$ across three identity-hiding schemes $\\mathbb{I}^{(0)}$, $\\mathbb{I}^{(1)}$, and $\\mathbb{I}^{(+)}$ for existing optimizers versus GTO variants. GTO reaches certified optimal $T$-count ($\\\\gamma = 1$) on all three classes.",
+   "code": ""
+  },
+  "seen": "2026-12-07",
+  "model": "gemini-3.7-flash",
+  "shape": 5,
+  "depth": "full"
+ },
+ "2612.06634": {
+  "fields": {
+   "kind": "new method",
+   "result": "Classical surrogate achieves average prediction error $\\epsilon$ using $\\widetilde{\\mathcal{O}}((LR\\mathrm{T})^{d}/\\epsilon)$ training examples for $d$ Hamiltonian parameters controlling at most $L$ Pauli terms over evolution time $\\mathrm{T}$, independent of qubit count $N$ and Trotter step count $r$.",
+   "question": "Can we learn the dynamical landscapes of quantum many-body systems with provable efficiency?",
+   "prior": "Random Fourier, truncated trigonometric, and $\\ell_{2}$-norm truncated Fourier surrogates yielded validation $R^2$ scores of 0.593, 0.470, and 0.438 on 800 training examples for a 64-qubit 2D Ising model, compared to 0.889 for the dynamical surrogate.",
+   "limits": "Sample complexity scales exponentially with the number of tunable Hamiltonian parameters $d$; requires constant $d=\\mathcal{O}(1)$. Observables must have bounded operator norm.",
+   "tools": [
+    "orthonormalized trigonometric features",
+    "Lasso regression",
+    "first-order Trotterization",
+    "digital quantum simulation"
+   ],
+   "figure": "A6.F3",
+   "figure_url": "https://arxiv.org/html/2612.06634v1/appendix_ising_experiment.png",
+   "figure_caption": "Supplementary Fig. 3: Dynamical landscapes of the 2D Ising model predicted by different surrogates. Each row corresponds to a parameter slice investigated in the main text, with exact or independent numerical results shown in the first column. All four surrogates are trained on the same $800$ training examples and selected based on their predictive accuracy on $400$ validation examples. The $R^{2}$ score above each prediction quantifies its agreement with the corresponding reference landscape.",
+   "figure_gloss": "Predicted observable correlation landscapes across four 2D Ising parameter slices for exact dynamics versus four classical surrogates trained on 800 samples. The dynamical surrogate accurately captures the periodic peaks and amplitudes ($R^2 = 0.889$) where baseline Fourier and trigonometric surrogates fail ($R^2 \\leq 0.593$).",
+   "code": ""
+  },
+  "seen": "2026-12-07",
+  "model": "gemini-3.7-flash",
+  "shape": 5,
+  "depth": "full"
+ },
+ "2612.06436": {
+  "fields": {
+   "kind": "new result",
+   "result": "Term-by-term measurement of electronic structure Hamiltonians under circuit-dependent noise produces non-variational energy estimates bounded by $E\\geq E_{\\mathrm{gs}}-\\Delta$, where $\\Delta=\\min_{\\hat{\\sigma}}\\sum_{k}\\frac{w_{k}}{2}\\|\\hat{\\sigma}_{k}-\\hat{\\sigma}\\|_{1}$ quantitatively measures noise inhomogeneity across measurement circuits.",
+   "question": "Do non-variational biases arise from noise inhomogeneity across measurement circuits in expectation-value-based quantum algorithms on quantum processors?",
+   "prior": "",
+   "limits": "Demonstrated on molecules up to 72 qubits and 972 two-qubit gates. Does not detect or mitigate errors that preserve particle symmetry.",
+   "tools": [
+    "double-factorization decomposition",
+    "superconducting quantum processor (ibm_boston)",
+    "configuration recovery",
+    "particle-number post-selection"
+   ],
+   "figure": "S0.F1",
+   "figure_url": "https://arxiv.org/html/2612.06436v1/fig1.png",
+   "figure_caption": "Figure 1 : (a) Molecular geometries of water, stilbene, and [4Fe-4S] (top to bottom). (b) Quantum circuits to prepare the states $\\hat{U}_{k}|\\Psi_{\\mathrm{RHF}}\\rangle\\langle\\Psi_{\\mathrm{RHF}}|\\hat{U}^{\\dagger}_{k}$ and measure bitstrings, illustrated for $M=7$ orbitals with two-qubit Givens rotations. Circuit optimization removes the Givens rotations indicated with dashed lines. (c-e, left) Estimate of the expectation value for the ES Hamiltonian for water, stilbene, and [4Fe-4S] (top to bottom), over the RHF state from samples measured on the ibm_boston QPU with no error mitigation (yellow, r), post-selection over particle number (green, p), and configuration recovery (pink, c). Energies are shown using $E_{\\mathrm{ref}}=\\langle\\Psi_{\\mathrm{RHF}}|\\hat{H}|\\Psi_{\\mathrm{RHF}}\\rangle$ as reference. The exact ground-state energy $E_{\\mathrm{gs}}$ is represented as a blue dashed line. $E_{\\mathrm{gs}}$ was calculated using full configuration interaction and the complete active space method for water and stilbene, respectively, and the density matrix renormalization group estimate for $E_{\\mathrm{gs}}$ was taken from Ref. [ 16 ] for [4Fe-4S]. (c-e, right) Contributions to the deviation between the estimated and reference energy from the one-body and two-body parts of the Hamiltonian.",
+   "figure_gloss": "Energy estimates and reference deviations for water, stilbene, and [4Fe-4S] measured on ibm_boston with no mitigation, post-selection, and configuration recovery. Panels show how unequal noise across one-body and two-body terms drives estimated energies below the ground-state reference.",
+   "code": ""
+  },
+  "seen": "2026-12-07",
+  "model": "gemini-3.7-flash",
+  "shape": 5,
+  "depth": "full"
+ },
+ "2612.07905": {
+  "fields": {
+   "kind": "new result",
+   "result": "Low-lying excitation energies computed via imaginary-time subspace neural quantum states match exact results and Euclidean path integrals within bounded systematic errors. Variational quantum dynamics a posteriori error bounds hold during real-time evolution but overestimate actual errors by approximately an order of magnitude.",
+   "question": "Can neural quantum state energies be validated with fully quantified uncertainties against Euclidean path integrals, and can real-time evolution errors be estimated reliably?",
+   "prior": "",
+   "limits": "Restricted to $1+1$-dimensional scalar lattice field theory on a single volume with $L=8$ sites. Laplacian evaluation scales quadratically with volume and linear system solving scales cubically in network parameters.",
+   "tools": [
+    "Neural quantum states",
+    "Imaginary-time subspace evolution",
+    "McLachlan's variational principle",
+    "Kato-Temple error bounds",
+    "Generalized eigenvalue problem"
+   ],
+   "figure": "S7.F4",
+   "figure_url": "https://arxiv.org/html/2612.07905v1/fig_paper_rt_G.svg",
+   "figure_caption": "Figure 4: Real-time evolution of the first run of the free theory (left) and of the strong theory (right). Top: real part of the autocorrelation function $\\mathcal{L}$ (points, estimated during the evolution) compared to the exact (free) or reference (strong) evolution (line), with the band given by the bound of Eq. 47 around it. Middle: the bound $\\mathcal{B}$ (solid), the product $\\langle\\cos^{2}\\alpha\\rangle_{r}^{1/2}\\mathcal{B}$ of Eq. 49 evaluated from the stored states (dashed), and the distance from the exact or reference evolution at the stored states (squares). The error bars are the uncertainty of the reference: the norm of the component of the initial state outside the two exact eigenstates in the free theory, and the bound $\\delta_{\\rm ref}$ of Eq. 51 in the strong theory. Bottom: out-of-sample residual $r$ of this run (dark) and of the runs from the other three initial states and the second seed (gray), each up to the time at which $r$ first exceeds 1.",
+   "figure_gloss": "Real-time evolution metrics versus time. Top shows the real part of the autocorrelation function with its error band, middle compares the a posteriori error bound to actual state distances, and bottom tracks the out-of-sample residual.",
+   "code": ""
+  },
+  "seen": "2026-12-07",
+  "model": "gemini-3.7-flash",
+  "shape": 5,
+  "depth": "full"
+ },
+ "2612.06485": {
+  "fields": {
+   "kind": "theory",
+   "result": "The most general unitary $S$-matrix for 1D non-relativistic scattering with $N$ continuous leads can be exactly recovered as the long-wavelength continuum limit of discrete tight-binding chains coupled to an array of harmonic oscillators.",
+   "question": "Can every unitary S-matrix for a non-relativistic particle coupled to semi-infinite leads be obtained as a limit of discrete quantum network models?",
+   "prior": "Discrete tight-binding junctions were known to approach universal total reflection $S \\to -\\mathbb{1}$ at low energies unless tuned, reproducing only energy-independent vertex conditions (Aharony and Entin-Wohlman 2009; Cheon et al. 2010; Wang et al. 2022).",
+   "limits": "Applies to non-relativistic, single-particle, particle-conserving scattering systems. Unitary scattering requires that the spectral measure of the auxiliary central system has no absolutely continuous spectrum at positive energies.",
+   "tools": [
+    "matrix-valued Herglotz-Nevanlinna functions",
+    "self-adjoint boundary triples",
+    "tight-binding lattices",
+    "Fano-Anderson / Friedrichs oscillator models",
+    "Darboux / unitary intertwiner transformations"
+   ],
+   "figure": "",
+   "figure_url": "",
+   "figure_caption": "",
+   "figure_gloss": "",
+   "code": ""
+  },
+  "seen": "2026-12-07",
+  "model": "gemini-3.7-flash",
+  "shape": 5,
+  "depth": "full"
+ },
+ "2612.06643": {
+  "fields": {
+   "kind": "new method",
+   "result": "Diagrammatic ladder resummations for two-body loss and gain yield equations of motion with propagation time scaling linearly as $\\mathcal{O}(t)$. The dynamically screened ladder (DSL) scheme is exact for fermions on a single site and quantitatively reproduces the continuous quantum Zeno crossover on a $2\\times 2$ plaquette.",
+   "question": "How can diagrammatic nonequilibrium Green's function methods be extended to resum two-body dissipative loss and gain processes at linear-in-time computational scaling?",
+   "prior": "Diagrammatic approaches for two-body loss stopped at lowest self-consistent order or kinetic equations, while standard Kadanoff–Baym formulations scaled as $\\mathcal{O}(t^3)$.",
+   "limits": "Truncation relies on neglecting connected three-particle cumulants ($C_3=0$, $\\Phi_5^c=0$); requires Markovian Lindblad jump operators; benchmarks tested on $\\le 4$ sites and small pseudomode baths.",
+   "tools": [
+    "Keldysh contour Lindblad perturbation theory",
+    "G1–G2 scheme",
+    "real-time Dyson expansion (RTDE)",
+    "particle-particle T-matrix plus exchange (TPPX)",
+    "modified GW approximation (mGW)"
+   ],
+   "figure": "S7.F7",
+   "figure_url": "https://arxiv.org/html/2612.06643v1/figZ_zeno.svg",
+   "figure_caption": "Figure 7: Quantum Zeno crossover on the lossy plaquette, from the maximally mixed state (left column) and the Néel state (right column). (a,b) Loss coefficient $\\kappa$ (defined in the text) versus $\\gamma/J$ . For $\\gamma/J\\lesssim 1$ the Néel start loses particles in bursts set by the hopping period, which makes $\\kappa$ irregular. The DSL diverges from the Néel state for $\\gamma/J\\geq 10$ . (c,d) Averages over the time window in which $\\kappa$ is measured of the quantity that carries the suppression of the loss for each start. (c) correlation-hole factor $D/O$ from the mixed state, where $O=N^{2}/16$ by symmetry; (d) $O$ from the Néel state. The dotted lines are $\\propto(J/\\gamma)^{2}$ .",
+   "figure_gloss": "Effective loss coefficient $\\kappa$ plotted against dissipation strength $\\gamma/J$ for a $2\\times 2$ plaquette initialized in a maximally mixed state and a Néel state. It shows the non-monotonic quantum Zeno crossover peak where DSL closely tracks exact Lindblad dynamics while lower-order approximations fail.",
+   "code": ""
+  },
+  "seen": "2026-12-07",
   "model": "gemini-3.7-flash",
   "shape": 5,
   "depth": "full"

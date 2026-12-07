@@ -1,19 +1,19 @@
 {
-  "built": "2026-12-04",
+  "built": "2026-12-07",
   "months": [
     {
       "month": "2026-12",
       "days": [
         {
-          "date": "2026-12-04",
+          "date": "2026-12-07",
           "feeds": {
             "atoms-ions-photons": {
-              "items": 8,
-              "paydirt": 0
+              "items": 7,
+              "paydirt": 1
             },
             "fault-tolerant-architecture": {
-              "items": 5,
-              "paydirt": 1
+              "items": 8,
+              "paydirt": 7
             },
             "qs-a": {
               "items": 8,
@@ -21,23 +21,23 @@
             },
             "qs-b": {
               "items": 8,
-              "paydirt": 0
+              "paydirt": 2
             },
             "qs-c": {
-              "items": 8,
-              "paydirt": 3
+              "items": 7,
+              "paydirt": 2
             },
             "qs-d": {
               "items": 8,
-              "paydirt": 3
+              "paydirt": 4
             },
             "qs-e": {
               "items": 8,
-              "paydirt": 8
+              "paydirt": 5
             },
             "qs-f": {
               "items": 8,
-              "paydirt": 4
+              "paydirt": 8
             },
             "qs-g": {
               "items": 8,
@@ -49,19 +49,60 @@
             },
             "qs-i": {
               "items": 8,
-              "paydirt": 5
+              "paydirt": 8
             },
             "quantum-algorithms": {
-              "items": 4,
-              "paydirt": 1
+              "items": 8,
+              "paydirt": 2
             },
             "quantum-simulation": {
               "items": 8,
-              "paydirt": 6
+              "paydirt": 3
             },
             "solid-state-qubits": {
-              "items": 8,
-              "paydirt": 2
+              "items": 3,
+              "paydirt": 1
+            }
+          }
+        },
+        {
+          "date": "2026-12-04",
+          "feeds": {
+            "qs-a": {
+              "items": 1,
+              "paydirt": 0
+            },
+            "qs-b": {
+              "items": 0,
+              "paydirt": 0
+            },
+            "qs-c": {
+              "items": 0,
+              "paydirt": 0
+            },
+            "qs-d": {
+              "items": 0,
+              "paydirt": 0
+            },
+            "qs-e": {
+              "items": 1,
+              "paydirt": 0
+            },
+            "qs-f": {
+              "items": 1,
+              "paydirt": 0
+            },
+            "qs-g": {
+              "items": 3,
+              "paydirt": 0
+            },
+            "qs-h": {
+              "items": 0,
+              "paydirt": 0
+            },
+            "qs-i": {
+              "items": 0,
+              "paydirt": 0
             }
           }
         },
