@@ -12129,7 +12129,7 @@
    "figure_gloss": "Plots displacement sensitivity and Fisher information versus thermal photon occupation $n_{\\mathrm{th}}$, showing the ancilla protocol maintains high sensitivity up to $n_{\\mathrm{th}}\\approx 1000$ whereas ideal homodyne detection degrades rapidly.",
    "code": ""
   },
-  "seen": "2026-12-04",
+  "seen": "2026-12-07",
   "model": "gemini-3.7-flash",
   "shape": 5,
   "depth": "full"
@@ -12495,7 +12495,7 @@
    "figure_gloss": "Estimated ground-state energy and relative error versus Krylov dimension $m$ on 35- and 55-qubit chains, benchmarked against DMRG after Bayesian denoising and thresholding.",
    "code": ""
   },
-  "seen": "2026-12-04",
+  "seen": "2026-12-07",
   "model": "gemini-3.7-flash",
   "shape": 5,
   "depth": "full"
@@ -13440,6 +13440,30 @@
    "figure_url": "https://arxiv.org/html/2612.06643v1/figZ_zeno.svg",
    "figure_caption": "Figure 7: Quantum Zeno crossover on the lossy plaquette, from the maximally mixed state (left column) and the Néel state (right column). (a,b) Loss coefficient $\\kappa$ (defined in the text) versus $\\gamma/J$ . For $\\gamma/J\\lesssim 1$ the Néel start loses particles in bursts set by the hopping period, which makes $\\kappa$ irregular. The DSL diverges from the Néel state for $\\gamma/J\\geq 10$ . (c,d) Averages over the time window in which $\\kappa$ is measured of the quantity that carries the suppression of the loss for each start. (c) correlation-hole factor $D/O$ from the mixed state, where $O=N^{2}/16$ by symmetry; (d) $O$ from the Néel state. The dotted lines are $\\propto(J/\\gamma)^{2}$ .",
    "figure_gloss": "Effective loss coefficient $\\kappa$ plotted against dissipation strength $\\gamma/J$ for a $2\\times 2$ plaquette initialized in a maximally mixed state and a Néel state. It shows the non-monotonic quantum Zeno crossover peak where DSL closely tracks exact Lindblad dynamics while lower-order approximations fail.",
+   "code": ""
+  },
+  "seen": "2026-12-07",
+  "model": "gemini-3.7-flash",
+  "shape": 5,
+  "depth": "full"
+ },
+ "2612.07470": {
+  "fields": {
+   "kind": "theory",
+   "result": "Restarting each round locally from classical checkpoints yields tight bounds on total inference error and restart cost, requiring an expansion factor of exactly $1/\\max(q,\\tilde{q})$ when conditioning on success instead of standard factor $2/p$. For welded-tree chains of height $n$, quantum search takes $O(Tn^{10})$ expected queries versus exponential queries classically.",
+   "question": "How do single-attempt measurement errors affect the total cost and distribution of accepted conclusions in multi-step quantum reasoning with classical mid-circuit checkpoints?",
+   "prior": "Standard conditioning on events with probability $p$ carried distance expansion factor $2/p$ (Fact A.18 in prior work; Lemma G.1).",
+   "limits": "Requires classical conclusions to be sufficient to prepare the next input state; oracle-relative classical hardness separation; assumes cost and error of measurement and qubit resets are negligible; all presented numerical validations are classical simulations.",
+   "tools": [
+    "classical checkpoint and local restart model",
+    "total variation distance conditioning bounds",
+    "chain of welded trees",
+    "quantum walk query separation"
+   ],
+   "figure": "S3.F2",
+   "figure_url": "https://arxave.com/figures/2612.07470-S3.F2.svg",
+   "figure_caption": "Figure 2: Optimal attempt errors and guaranteed cost. Nineteen rounds have $q_{t}=1/2$ , and the horizontal axis varies the success probability $q$ of the remaining round. The target error is 0.1, and an attempt of round $t$ costs the same coefficient times $1/\\eta_{t}$ in every round. (a) Attempt errors. At $q=0.01$ the optimal values are $7.34\\times 10^{-4}$ in the rare round and $7.65\\times 10^{-4}$ in each of the other rounds. (b) Guaranteed cost of a run, Eq. ( 11 ). At $q=0.01$ the guaranteed cost of equal shares of the logarithmic error budget is 9.8 times that of the optimum. The explicit proportional allocation closely follows the optimum.",
+   "figure_gloss": "Plots optimal round attempt errors and guaranteed cost against the success probability $q$ of a single rare-success round among 19 other rounds with $q_t=1/2$. Demonstrates that despite wide variance in success rates, the optimal attempt error varies marginally while equal-error budgeting inflates guaranteed cost by 9.8 times.",
    "code": ""
   },
   "seen": "2026-12-07",
