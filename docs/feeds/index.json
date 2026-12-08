@@ -28,19 +28,19 @@
     "qs-c": {
       "name": "Application benchmarks",
       "items": 8,
-      "paydirt": 6,
+      "paydirt": 8,
       "updated": "2026-12-08"
     },
     "qs-d": {
       "name": "Calibration, tuning and drift",
       "items": 8,
-      "paydirt": 4,
+      "paydirt": 5,
       "updated": "2026-12-08"
     },
     "qs-e": {
       "name": "Control electronics and cryogenics",
       "items": 8,
-      "paydirt": 7,
+      "paydirt": 8,
       "updated": "2026-12-08"
     },
     "qs-f": {
@@ -58,7 +58,7 @@
     "qs-h": {
       "name": "Error correction route",
       "items": 8,
-      "paydirt": 7,
+      "paydirt": 8,
       "updated": "2026-12-08"
     },
     "qs-i": {

@@ -17,15 +17,15 @@
             },
             "qs-c": {
               "items": 8,
-              "paydirt": 6
+              "paydirt": 8
             },
             "qs-d": {
               "items": 8,
-              "paydirt": 4
+              "paydirt": 5
             },
             "qs-e": {
               "items": 8,
-              "paydirt": 7
+              "paydirt": 8
             },
             "qs-f": {
               "items": 8,
@@ -37,7 +37,7 @@
             },
             "qs-h": {
               "items": 8,
-              "paydirt": 7
+              "paydirt": 8
             },
             "qs-i": {
               "items": 8,
