@@ -12736,7 +12736,7 @@
    "figure_gloss": "Energy distribution $P(E)$ of the hybrid register versus H-H distance $R$ and energy $E$. Shows transition from unresolved polaritons at ancilla squeezing $r=0.5$ to resolved polariton branches and Rabi splitting at $r=1.28$ for fixed circuit depth.",
    "code": ""
   },
-  "seen": "2026-12-07",
+  "seen": "2026-12-08",
   "model": "gemini-3.7-flash",
   "shape": 5,
   "depth": "full"
@@ -12808,7 +12808,7 @@
    "figure_gloss": "Gate fidelities of idle, $X_{\\pi/2}$, and $Y_{\\pi/2}$ gates versus bare Rabi frequency for bare qubit (left) and FM-CCD qubit (right). FM-CCD suppresses charge-noise degradation, keeping driven gates above the 99.9% threshold across multiple Rabi frequencies.",
    "code": ""
   },
-  "seen": "2026-12-07",
+  "seen": "2026-12-08",
   "model": "gemini-3.7-flash",
   "shape": 5,
   "depth": "full"
@@ -12857,7 +12857,7 @@
    "figure_gloss": "Physical qubit count versus total algorithm execution time. Compares the authors' baseline and scaled generalized-bicycle implementations against surface-code and qLDPC architectures across the literature.",
    "code": ""
   },
-  "seen": "2026-12-07",
+  "seen": "2026-12-08",
   "model": "gemini-3.7-flash",
   "shape": 5,
   "depth": "full"
@@ -12882,7 +12882,7 @@
    "figure_gloss": "Minimum gate fidelity plotted against duration $\\tau$ and Trotter step count $N$. Shows the broad adiabatic high-fidelity regime alongside discrete non-adiabatic sweet spots exceeding $99.9\\%$ fidelity at small $\\tau$ and small $N$.",
    "code": ""
   },
-  "seen": "2026-12-07",
+  "seen": "2026-12-08",
   "model": "gemini-3.7-flash",
   "shape": 5,
   "depth": "full"
@@ -13025,7 +13025,7 @@
    "figure_gloss": "State fidelity versus storage time comparing the trained SRL quantum autoencoder recovery against syndrome-based standard QEC, uncorrected logical qubit, and bare physical qubit on hardware.",
    "code": ""
   },
-  "seen": "2026-12-07",
+  "seen": "2026-12-08",
   "model": "gemini-3.7-flash",
   "shape": 5,
   "depth": "full"
@@ -13049,7 +13049,7 @@
    "figure_gloss": "Spin-up probability versus Clifford gate sequence length in randomized benchmarking at site P1. Decay traces compare gate error rates across 1-, 3-, and 5-electron occupancies.",
    "code": ""
   },
-  "seen": "2026-12-07",
+  "seen": "2026-12-08",
   "model": "gemini-3.7-flash",
   "shape": 5,
   "depth": "full"
@@ -13073,7 +13073,7 @@
    "figure_gloss": "Six-state mean spin-transfer infidelity across different noise conditions for bucket-brigade and conveyor-mode shuttling, comparing constant-rate, electronic local adiabatic, and PMP-optimized waveforms.",
    "code": ""
   },
-  "seen": "2026-12-07",
+  "seen": "2026-12-08",
   "model": "gemini-3.7-flash",
   "shape": 5,
   "depth": "full"
@@ -13147,7 +13147,7 @@
    "figure_gloss": "Postprocessor gain versus observed hardware error across 61 evaluations on log-log axes, displaying power-law scaling across simulators and real processors.",
    "code": ""
   },
-  "seen": "2026-12-07",
+  "seen": "2026-12-08",
   "model": "gemini-3.7-flash",
   "shape": 5,
   "depth": "full"
@@ -13196,7 +13196,7 @@
    "figure_gloss": "Calculated ground-state energy versus applied magnetic field $B$. The VQE curve matches the exact analytical Breit–Rabi ground-state energy across the entire field range.",
    "code": ""
   },
-  "seen": "2026-12-07",
+  "seen": "2026-12-08",
   "model": "gemini-3.7-flash",
   "shape": 5,
   "depth": "full"
@@ -13221,7 +13221,7 @@
    "figure_gloss": "Heatmap of the absolute sim-to-real logical error rate gap (in percentage points) across 16 decoder configurations, comparing synthetic benchmarks against held-out Willow processor shots; lighter color represents lower gap, showing SynQBench consistently matches hardware closest.",
    "code": ""
   },
-  "seen": "2026-12-07",
+  "seen": "2026-12-08",
   "model": "gemini-3.7-flash",
   "shape": 5,
   "depth": "full"
@@ -13246,7 +13246,7 @@
    "figure_gloss": "Mean gate-reduction difference relative to PyZX and overall scores across three weighting objectives on 500 Clifford+$T$ circuits.",
    "code": "https://github.com/CrayonXue/ZXRL"
   },
-  "seen": "2026-12-07",
+  "seen": "2026-12-08",
   "model": "gemini-3.7-flash",
   "shape": 5,
   "depth": "full"
@@ -13467,6 +13467,372 @@
    "code": ""
   },
   "seen": "2026-12-07",
+  "model": "gemini-3.7-flash",
+  "shape": 5,
+  "depth": "full"
+ },
+ "2612.09867": {
+  "fields": {
+   "kind": "new method",
+   "result": "Emulation of single-electron transistor discrete charging and transport within a classical drift-diffusion solver via adaptive hole DOS mass and mobility scaling, yielding a calculated Rabi frequency of 60 MHz (measured 30 to 40 MHz).",
+   "question": "How can discrete charging and Coulomb blockade current peaks in silicon hole spin qubits be simulated efficiently within a commercial drift-diffusion TCAD solver at 1 K without full quantum mechanical transport calculations?",
+   "prior": "Classical drift-diffusion framework at 1 K (Sant et al. 2024, Ref. [14]) yielded continuous charging and missed transport current peaks.",
+   "limits": "Semi-empirical mobility scaling, explicit temperature dependence above 1 K omitted, simulation of a 5-gate FinFET device rather than full quantum solver.",
+   "tools": [
+    "Sentaurus Device (S-Device)",
+    "C++ physical model interface (PMI)",
+    "density-gradient quantum correction",
+    "electric dipole spin resonance (EDSR) post-processing"
+   ],
+   "figure": "S4.F1",
+   "figure_url": "https://arxiv.org/html/2612.09867v1/Charging_Current_WithPMI.png",
+   "figure_caption": "Fig. 1: Transfer characteristics (dashed blue line, right y-axis) and integrated hole density (solid red line, left y-axis) of the double QD FinFET device from before vs. gate voltage, using the PMI models developed in this paper. The current peaks appearing at the onset of the charging step are clearly visible.",
+   "figure_gloss": "Integrated hole population (left axis) and drain current (right axis) versus gate voltage at $V_{DS}=1\\text{ mV}$, displaying step-like discrete charging and current spikes at charging onsets.",
+   "code": ""
+  },
+  "seen": "2026-12-08",
+  "model": "gemini-3.7-flash",
+  "shape": 5,
+  "depth": "full"
+ },
+ "2612.08202": {
+  "fields": {
+   "kind": "new result",
+   "result": "LoPi silicon spin-shuttling architecture enables surface code logical error suppression with $\\Lambda \\sim 10$, supporting two-qubit gate error rates up to $0.3\\%$ under phase-biased shuttling and gate noise.",
+   "question": "Can high-speed, high-fidelity spin-qubit shuttling in silicon support full utility-scale quantum error correction?",
+   "prior": "",
+   "limits": "Numerical simulation assuming Loss-DiVincenzo single-electron spin qubits in gate-defined silicon quantum dots with dominant charge noise and $1\\%$ component dropout.",
+   "tools": [
+    "Looped Pipeline (LoPi) architecture",
+    "Loss-DiVincenzo spin qubits in silicon",
+    "conveyor-belt shuttling",
+    "surface code and XZZX code simulations",
+    "silicon-specific noise modelling"
+   ],
+   "figure": "S3.F3",
+   "figure_url": "https://arxiv.org/html/2612.08202v1/ler_vs_d_switching.svg",
+   "figure_caption": "Figure 3: Logical error rates per memory experiment of $d$ rounds ( $Z$ memory) versus code distance for our two models using the noise set of Table 2 . The solid red and blue lines overlap almost exactly. Solid blue is the CSS code implemented with gate set 1, cz + H. Solid red is the XZZX code implemented with gate set 2, cz + cnot . Note that the two-qubit gate infidelity for the latter is twice the former, yet the performance is near-identical. Both approaches use the shuttling-loop cycle of Fig. 2 . The same two memories decoded by the Tier-1 decoder operating alone would have the higher logical error rates shown by the dashed lines and triangles. To achieve the lower logical error rates, a small fraction of decodes are handed to the Tier-2 decoder; the necessary fraction is shown by the dotted lines and squares, corresponding to the right axis. See also the further remarks in Sec. B.2 .",
+   "figure_gloss": "Logical error rate per $d$ rounds of memory experiment plotted against code distance $d$ across gate sets and codes, showing logical error suppression down to $\\sim 10^{-7}$.",
+   "code": ""
+  },
+  "seen": "2026-12-08",
+  "model": "gemini-3.7-flash",
+  "shape": 5,
+  "depth": "full"
+ },
+ "2612.10217": {
+  "fields": {
+   "kind": "new result",
+   "result": "Single-qubit gate error rate reached $(1.24\\pm 0.29)\\times 10^{-5}$ in low-frequency transmons (1.33 GHz) operating at $E_{\\mathrm{J}}/E_{\\mathrm{C}}=31$, with maximum $T_1 = 4.58\\pm 0.22$ ms and $T_{2E} = 4.60\\pm 0.44$ ms.",
+   "question": "Can mitigating surface dielectric loss suppress low-frequency noise enough to design long-lived transmons at lower frequencies and lower $E_{\\mathrm{J}}/E_{\\mathrm{C}}$ without dephasing penalties?",
+   "prior": "Prior tantalum-on-silicon transmons had average quality factors about 1.7 times lower.",
+   "limits": "Applies to planar single-qubit gates; requires ambient exposure kept under 2 hours before fridge cool-down and under 10 hours post-processing to avoid oxide regrowth.",
+   "tools": [
+    "planar tantalum-on-silicon transmons",
+    "dilute HF etch with KOH undercut",
+    "ultrahigh vacuum annealing at 250 °C",
+    "randomized benchmarking",
+    "first-order DRAG pulses"
+   ],
+   "figure": "S0.F4",
+   "figure_url": "https://arxiv.org/html/2612.10217v1/Fig4_Single_Qubit_Gate.png",
+   "figure_caption": "Figure 4: Single-Qubit Gate Fidelity. (a) RB return probability as a function of the number of Clifford gates for an $X_{\\pi/2}$ pulse length of 48 ns, measured on Q5. From the return-probability decay parameter, we calculate an error per gate of $(1.24\\pm 0.29)\\times 10^{-5}$ . The reported uncertainty in the error per gate is the s.d. of the fit. (b) Average gate infidelity as a function of $X_{\\pi/2}$ pulse length, measured on Q 5 . The solid purple line is a theoretical prediction of the gate infidelity, composed by summing the errors from leakage outside of the computational subspace (red dotted line) and decoherence (blue dashed line). Shaded regions represent time-varying infidelity limits, given by the 25th and 75th percentile of the qubit coherence time statistics. The plotted infidelities are averaged over $3-6$ RB experiments, with error bars representing the standard deviation of the individual RB infidelities. The minimum infidelity is observed at 48 ns. At short pulse lengths, leakage errors begin to dominate and the experimental data deviates from theory. Inset: Error budget at 20 ns and 48 ns using purity RB (PRB) and leakage RB (LRB) experiments: incoherent error (blue), leakage error (red), and coherent error (purple). At 20 ns the averaged infidelity is $(1.62\\pm 0.93)\\times 10^{-4}$ , with 61% of the error attributed to leakage and 39% attributed to coherent errors. At 48 ns the averaged infidelity is $(1.54\\pm 0.17)\\times 10^{-5}$ , with 44.3% of the error attributed to leakage and 16.3% attributed to coherent errors. (c) Average gate error as a function of $X_{\\pi/2}$ pulse length, measured on Q 12 . The theory lines are the same as in (b), except the leakage line is simulated without DRAG leakage suppression (Supplementary Information). The minimum infidelity is observed at 32 ns. Inset: Error budget at 16 ns and 32 ns using PRB and LRB experiments. At 16 ns the averaged infidelity is $(3.93\\pm 0.38)\\times 10^{-5}$ , with 50.3% of the error attributed to leakage and 23.4% attributed to coherent errors. At 32 ns the averaged infidelity is $(2.56\\pm 0.11)\\times 10^{-5}$ , with 30% of the error attributed to leakage and the remaining fraction to decoherence.",
+   "figure_gloss": "Randomized benchmarking return probability plotted against number of Clifford gates for a 48 ns $X_{\\pi/2}$ pulse on transmon Q5, showing a gate error of $(1.24\\pm 0.29)\\times 10^{-5}$.",
+   "code": ""
+  },
+  "seen": "2026-12-08",
+  "model": "gemini-3.7-flash",
+  "shape": 5,
+  "depth": "full"
+ },
+ "2612.10230": {
+  "fields": {
+   "kind": "new result",
+   "result": "Replacing $\\mathrm{Al_{2}O_{3}}$ junction dielectrics with evaporated $\\mathrm{SiO_{2}}$ yields transmons with maximum lifetime 3.4 ms ($Q = 2.8\\times 10^{7}$), mean $Q = 1.5\\times 10^{7}$, and mean TLS density reduced from 246 to 151 TLS/GHz.",
+   "question": "Can replacing the $\\mathrm{Al_{2}O_{3}}$ tunnel barrier and electrode surface dielectric in Josephson junctions with $\\mathrm{SiO_{2}}$ reduce strongly coupled two-level system defects and improve transmon stability?",
+   "prior": "Conventional $\\mathrm{Al_{2}O_{3}}$-based transmons reach average quality factors up to $2.3\\times 10^{7}$ but suffer higher temporal fluctuations and TLS densities (246 TLS/GHz vs 151 TLS/GHz reported here).",
+   "limits": "Demonstrated on twelve fixed-frequency transmons and five flux-tunable transmons measured at dilution refrigerator temperatures (~10 mK); junction leads contribute <20% of relaxation in the Ta-on-Si platform.",
+   "tools": [
+    "electron beam shadow evaporation",
+    "transmission electron microscopy (TEM)",
+    "X-ray photoelectron spectroscopy (XPS)",
+    "TLS swap spectroscopy (flux tuning and AC Stark shift)"
+   ],
+   "figure": "S0.F2",
+   "figure_url": "https://arxiv.org/html/2612.10230v1/Fig2_Qubit_Statistics.png",
+   "figure_caption": "Figure 2: Lifetimes and Coherence Times in SiO 2 Josephson Junction Transmons : (a) Box-and-whisker plots of repeated measurements of transmon quality factors ( $Q$ ) across twelve qubits with SiO 2 junctions. Black line indicates the median, the bottom and top of the box indicate the first and third quartiles, the whiskers indicate the extrema within $1.5\\times\\text{interquartile range}$ , and dots are outliers. The qubits are indexed as in Extended Data Table 1 . (b) Distributions of $T_{2\\mathrm{R}}$ (red) and $T_{2\\mathrm{E}}$ (orange) for 12 qubits with SiO 2 junctions, indexed by $E_{\\mathrm{J}}/E_{\\mathrm{C}}$ . The split violin plot shows the distribution of $T_{2\\mathrm{R}}$ and $T_{2\\mathrm{E}}$ with mean values indicated on the distributions by solid black lines. Across all devices, the mean values of $T_{2\\mathrm{R}}$ and $T_{2\\mathrm{E}}$ are 0.23 ms and 0.53 ms, respectively. Both $T_{2\\mathrm{R}}$ and $T_{2\\mathrm{E}}$ are independent of $E_{\\mathrm{J}}/E_{\\mathrm{C}}$ . (c) Qubit population as a function of time delay for a population relaxation measurement corresponding to $T_{1}$ of $(3.4\\pm 0.1)$ ms (purple) and for a coherence measurement corresponding to $T_{2\\mathrm{E}}$ of $(1.6\\pm 0.1)$ ms (orange) for a Ta-on-Si transmon with a SiO 2 junction, with corresponding quality factor $(2.8\\pm 0.1)\\times 10^{7}$ . Traces are measured on Q 1 (Extended Data Table 1 ). The uncertainties in $T_{1}$ and $T_{2\\mathrm{E}}$ represent the standard deviation of the fit. (d) Qubit population as a function of time delay for a Ramsey coherence sequence showing a maximum $T_{2\\mathrm{R}}$ of $(0.66\\pm 0.02)$ ms for a Ta-on-Si transmon with a SiO 2 junction. Trace is measured on Q 3 (Extended Data Table 1 ) with $E_{\\mathrm{J}}/E_{\\mathrm{C}}=49$ . The uncertainty in $T_{2\\mathrm{R}}$ represents the standard deviation of the fit.",
+   "figure_gloss": "Distribution of measured quality factors across twelve transmons with $\\mathrm{SiO_{2}}$ junctions, showing median values near $1.5\\times 10^{7}$ and a maximum lifetime of 3.4 ms.",
+   "code": ""
+  },
+  "seen": "2026-12-08",
+  "model": "gemini-3.7-flash",
+  "shape": 5,
+  "depth": "full"
+ },
+ "2612.10090": {
+  "fields": {
+   "kind": "new method",
+   "result": "Real-time controller-decoder loop achieves closed-loop feed-forward latencies below 3.2 us (90% of shots) and 2.84 us (75% of shots) using external CPU MWPM at 0.3% error. Real-time decoder selection routes zero-syndrome rounds to an embedded PPU decoder, giving a deterministic 236 ns decoding latency and lowering average latency to 349 ns at 0.1% error and 558 ns at 0.3% error.",
+   "question": "Can an integrated quantum controller and external decoder orchestrate real-time non-Clifford logical workflows combining heralded abort-and-retry state preparation with decoding-dependent feed-forward?",
+   "prior": "",
+   "limits": "Qubitless execution driven by pre-generated measurement records under a uniform circuit-level noise model without physical qubits. Readout integration, discrimination, and idle qubit decoherence errors are excluded.",
+   "tools": [
+    "Quantum Machines OPX1000 controller",
+    "NVIDIA CPU/GPU accelerator",
+    "Pulse Processing Unit (PPU)",
+    "CPU-based minimum-weight perfect matching (MWPM)",
+    "QUA programming language"
+   ],
+   "figure": "S4.F4",
+   "figure_url": "https://arxiv.org/html/2612.10090v1/lut_decoding_summary.svg",
+   "figure_caption": "Fig. 4 : Latency reduction enabled by real-time decoder selection. (a) Relative usage of an internal (light blue) and server decoder (light orange). (b) Feed-forward latency with and without an internal decoder. Error bars: semi-deviations below and above the mean, $\\sigma_{\\pm}=\\sqrt{\\langle(t-\\bar{t})^{2}\\rangle_{t\\gtrless\\bar{t}}}$ . When including an internal LUT, the bottom error bar corresponds to the internal decoding latency of 236 ns, while the top error bar corresponds to the latency of the external path.",
+   "figure_gloss": "Decoder usage ratio and feed-forward latency versus physical error rate $p_{\\text{phys}}$. Branching to an embedded decoder on all-zero syndromes reduces mean feed-forward latency compared to an external CPU decoder alone.",
+   "code": ""
+  },
+  "seen": "2026-12-08",
+  "model": "gemini-3.7-flash",
+  "shape": 5,
+  "depth": "full"
+ },
+ "2612.10263": {
+  "fields": {
+   "kind": "theory",
+   "result": "Preparing the Steane logical $\\lvert T_L\\rangle$ state with third-order error suppression ($I_{\\mathcal{C}} = O(p^3)$) requires exactly 15 $T$ gates or noisy magic-state inputs; fourth-order suppression is impossible in the fixed-order CNOT circuit class $\\mathfrak{C}$.",
+   "question": "What is the minimum number of $T$ gates required to achieve each order of error suppression in logical magic $T$-state preparation on the Steane code, and what is the minimum leading infidelity coefficient at a given budget?",
+   "prior": "For cubic suppression, the $T$-count was only bounded between 10 and 15 (Balada Gaggioli and Mareček 2024), and the minimum infidelity coefficient was unknown.",
+   "limits": "Independent circuit depolarizing noise with rate $p$; fixed idle noise ratio $\\eta = q/p \\ge 0$ as $p \\to 0$; ideal code projector at output.",
+   "tools": [
+    "finite projective geometry $\\mathrm{PG}(3,2)$",
+    "dual Reed-Muller code bounds",
+    "computer-assisted stabilizer protocol classification",
+    "phase-polynomial and sum-over-paths representations"
+   ],
+   "figure": "S0.F2",
+   "figure_url": "https://arxiv.org/html/2612.10263v1/budget.svg",
+   "figure_caption": "Figure 2: Cubic infidelity versus phase-gate budget. (a) Filled circles ( $q=0$ ) and triangles ( $q=p$ ) give the minima in $\\mathfrak{C}$ (Theorem 2 ). At 15 gates both values remain optimal for the two noisy Clifford gate sets of Theorem 4 , under its assumptions. The optimum over all protocols at 16–18 gates is not known. At 19–22, open diamonds (deterministic Hadamard circuits) and squares (postselected circuits with other native Cliffords) are attained upper bounds in the larger classes, offset for visibility. The top axis counts the harmful label triples $m$ in the circuits that attain the $q=0$ minima. (b) Minima in $\\mathfrak{C}$ versus the number $m$ of harmful triples in the circuits that attain them. Dashed, $3375B\\geq\\max(343m+3577,4060)$ at $q=p$ [Eq. ( 5 )]. Dotted, $3375B=300m$ ; every $q=0$ minimum with $m>0$ lies in $299m<3375B<324m$ .",
+   "figure_gloss": "Plots the cubic leading infidelity coefficient versus the phase-gate budget under noiseless idles ($q=0$) and noisy idles ($q=p$), showing the exact 15-gate minimum and attained upper bounds up to 22 gates.",
+   "code": ""
+  },
+  "seen": "2026-12-08",
+  "model": "gemini-3.7-flash",
+  "shape": 5,
+  "depth": "full"
+ },
+ "2612.08831": {
+  "fields": {
+   "kind": "new result",
+   "result": "Two-stage phase-estimation QPUF on IonQ Forte-1 yields acceptance rates of 0.81, 0.66, and 0.60 at tolerance $\\Delta=2$ for $d=4, 7, 10$ precision qubits, above the theoretical lower bound 0.27 and uniform-guess rates. On Rigetti Cepheus-1-108Q, acceptance drops to the uniform-guessing level.",
+   "question": "Does hardware noise on cloud quantum processors permit authentication using quantum physically unclonable functions without loss of the signal?",
+   "prior": "",
+   "limits": "Single target qubit ($n_{\\mathrm{t}}=1$); unitary powers compiled classically from known Haar-random unitaries; mid-circuit measurements deferred to end; no quantum memory storage between stages.",
+   "tools": [
+    "IonQ Forte-1 trapped-ion processor",
+    "Rigetti Cepheus-1-108Q superconducting processor",
+    "two-stage quantum phase estimation",
+    "AWS Braket"
+   ],
+   "figure": "S5.F5",
+   "figure_url": "https://arxiv.org/html/2612.08831v1/figs/fig36_forte1_ideal.png",
+   "figure_caption": "Figure 5: IonQ Forte-1 (April 2026, correct circuit), two-stage QPUF with $n_{\\mathrm{t}}=1$ and $d=2$ to $10$ (200 to 500 shots; the labels give the shots). Left: $P(\\Delta\\leq 2)$ for hardware, the closed-form noiseless ideal and the uniform guess against $d$ (Haar seed 100). Right: acceptance curves at $d=7$ for three Haar seeds (hardware, solid; noiseless ideal, dashed).",
+   "figure_gloss": "Acceptance rate $P(\\Delta \\le 2)$ plotted against number of precision qubits $d$. Demonstrates IonQ Forte-1 tracking the noiseless ideal above the theoretical bound and well above uniform guessing.",
+   "code": ""
+  },
+  "seen": "2026-12-08",
+  "model": "gemini-3.7-flash",
+  "shape": 5,
+  "depth": "full"
+ },
+ "2612.10163": {
+  "fields": {
+   "kind": "new result",
+   "result": "Enforcing $U(1)$ charge conservation keeps late-time out-of-time-ordered correlators (OTOCs) at order unity instead of decaying below $10^{-2}$. Measured fourth-order OTOCs on 64 qubits at depth $t=14$ require $2^{225}$ to $2^{239}$ sliced FLOPs to simulate classically, demanding over $10^{42}$ exascale-years.",
+   "question": "Can out-of-time-ordered correlators in many-body circuits yield a verifiable quantum advantage without losing their signal to late-time decay?",
+   "prior": "Without conservation laws, the fourth-order OTOC interference signal fell below $10^{-2}$ on 65 superconducting qubits at maximum simulable depth (Ref. 2), requiring thousands of times more shots.",
+   "limits": "Demonstrated for a single circuit instance across varying initial charges $q$; exact contraction costs assume single-node memory bounds ($\\{2^{35}\\}$ complex-double elements); physical shot acquisition restricted by a 1.7 s per-shot repetition rate.",
+   "tools": [
+    "Helios 98-qubit trapped-ion processor",
+    "charge-conserving Haar-random circuit blocks",
+    "tensor-network slicing with cotengra",
+    "one-parameter error mitigation"
+   ],
+   "figure": "S4.F3",
+   "figure_url": "https://arxiv.org/html/2612.10163v1/fig3_combined_v2.png",
+   "figure_caption": "Figure 3 : Fourth-order OTOC of a 64-qubit circuit and the reach of classical simulation. (a) $\\mathcal{C}^{(4)}$ of the $N=64$ , $t=14$ circuit measured on Helios-1 versus the initial charge $q$ : raw and mitigated values, exact values at small and large $q$ , and Pauli-path estimates. Grey diamonds: seven other gate seeds at $q=50$ , whose spread shows that the value is specific to the circuit. (b–d) The classical methods of Table 1 versus $N$ at $t=14$ , $q/N\\approx 0.78$ : (b) memory and runtime per OTOC value, (c) error per value, (d) schematic map of classical reach for $N\\approx 60$ – $100$ . Every classical method either grows exponentially in cost or fails in accuracy inside the advantage region, while the quantum computer resolves each value in about an hour, at a cost and error that grow only slowly with $N$ .",
+   "figure_gloss": "Fourth-order OTOC $\\mathcal{C}^{(4)}$ plotted against initial charge $q$ for $N=64$ qubits at depth $t=14$. Shows agreement between hardware measurements, exact small/large $q$ calibrations, and the breakdown of classical Pauli-path simulation methods in the intermediate charge regime.",
+   "code": ""
+  },
+  "seen": "2026-12-08",
+  "model": "gemini-3.7-flash",
+  "shape": 5,
+  "depth": "full"
+ },
+ "2612.08764": {
+  "fields": {
+   "kind": "theory",
+   "result": "Minimal complete axiomatization for unitary quantum circuits requires exactly 10 axioms, with an impossibility proof showing any complete axiomatization must involve arbitrarily many qubits. In controlled PROPs treating control as a constructor, the axiomatization reduces to 5 axioms.",
+   "question": "Can quantum circuit equivalence be completely axiomatized with a minimal set of necessary equational rules?",
+   "prior": "",
+   "limits": "Axiomatization without auxiliary qubits requires axioms spanning unbounded numbers of qubits; rewriting systems are developed only for a restricted class of circuit equivalences.",
+   "tools": [
+    "PROPs",
+    "controlled PROPs",
+    "diagrammatic reasoning",
+    "Euler decomposition map",
+    "term rewriting systems"
+   ],
+   "figure": "F2",
+   "figure_url": "https://arxiv.org/html/2612.08764v1/figures.png",
+   "figure_caption": "Figure 2 : Axiomatization $\\textup{A}_{\\smash{\\textup{u}}}$ for QC .",
+   "figure_gloss": "The minimal complete set of 10 equational axioms for unitary quantum circuits in the category QC.",
+   "code": ""
+  },
+  "seen": "2026-12-08",
+  "model": "gemini-3.7-flash",
+  "shape": 5,
+  "depth": "full"
+ },
+ "2612.10135": {
+  "fields": {
+   "kind": "theory",
+   "result": "One-node thermal model of boron-doped diamond predicts reference-relative average gate infidelity remains below $10^{-3}$% without waiting; an infidelity target of $10^{-4}$% requires up to $\\approx 0.1$ $\\mu$s waiting for longer pulses.",
+   "question": "How do microwave self-heating, drive power, and sequence timing translate into coherent spin-control errors in diamond quantum devices?",
+   "prior": "",
+   "limits": "One-node single-temperature-coordinate assumption. Model calibrated on 2 to 10 $\\mu$s Ramsey data and extrapolated down to sub-microsecond pulses without direct experimental error validation. One-port reflection model.",
+   "tools": [
+    "boron-doped diamond (BDD) $\\Omega$-loop antenna",
+    "one-node reduced-order thermal model",
+    "Ramsey interferometry and Rabi oscillation thermometry",
+    "time-ordered spin propagator unitary simulation"
+   ],
+   "figure": "S3.F5",
+   "figure_url": "https://arxiv.org/html/2612.10135v1/main_05.svg",
+   "figure_caption": "Figure 5: Ramsey-constrained, model-predicted control-error maps for the BDD circuit. (a) Inter-pulse phase difference $|\\Delta\\Phi|$ and (b) detuning-induced rotation error $\\Delta\\theta$ , both plotted on the same logarithmic scale in mrad. (c) Time-ordered, reference-relative average gate infidelity calculated within the reduced-order model, expressed as a percentage. The calculations use piecewise log–log interpolation of the four measured incident powers at the BDD, with endpoint extrapolation beyond 50–300 ns, and evaluate the separable $G_{\\mathrm{eff}}(P,\\tau_{\\mathrm{heat}})$ at each pulse duration. The evaluated conditions extend beyond the published Ramsey calibration domain in heating duration and, for some conditions, microwave power. The contour marks a predicted reference-relative average gate infidelity of $10^{-4}\\%$ .",
+   "figure_gloss": "Predicted phase difference, detuning-induced rotation error, and exact reference-relative average gate infidelity as functions of nominal $\\pi$-pulse duration and post-heating waiting time in the boron-doped diamond circuit.",
+   "code": ""
+  },
+  "seen": "2026-12-08",
+  "model": "gemini-3.7-flash",
+  "shape": 5,
+  "depth": "full"
+ },
+ "2612.09515": {
+  "fields": {
+   "kind": "theory",
+   "result": "Binary bang-bang on-off modulation of the system Hamiltonian synchronized with dynamical decoupling pulses achieves the maximum quantum Fisher information under periodic driving, restoring Heisenberg scaling $O(t^{-2})$ in parameter estimation.",
+   "question": "How to prevent dynamical decoupling pulses from averaging out parameter-dependent Hamiltonians while suppressing non-Markovian noise in quantum metrology?",
+   "prior": "",
+   "limits": "Single-parameter estimation; assumes non-Markovian noise dominated over Markovian decoherence, with ideal infinitesimal bang-bang decoupling pulses.",
+   "tools": [
+    "periodic Hamiltonian driving",
+    "bang-bang dynamical decoupling",
+    "counter-Hamiltonian control",
+    "quantum Fisher information"
+   ],
+   "figure": "S4.F3",
+   "figure_url": "https://arxiv.org/html/2612.09515v1/example2_a.png",
+   "figure_caption": "(a)",
+   "figure_gloss": "Pulse and switch-operation sequences across consecutive decoupling cycles, showing arrangements that eliminate either all switching operations or reduce requirements to one pulse and one switch per cycle.",
+   "code": ""
+  },
+  "seen": "2026-12-08",
+  "model": "gemini-3.7-flash",
+  "shape": 5,
+  "depth": "full"
+ },
+ "2612.09114": {
+  "fields": {
+   "kind": "new method",
+   "result": "Dynamic concolic error budgeting across sampling, Trotterization, synthesis, and magic-state factories lowers total execution cost by over $70\\times$ on nine 12-qubit Hamiltonians ($142\\times$ geometric mean).",
+   "question": "How can quantum compilation workflows dynamically allocate error budgets across layers from target observables down to magic-state factories to minimize fault-tolerant execution cost?",
+   "prior": "Per-circuit static budget allocations reported 15.6% to 35% space-time reductions over uniform static splits (Forster et al. 2025, Ronggon and Farheen 2026).",
+   "limits": "Trotter error above 14 qubits is an extrapolation estimate rather than a proven bound; observable extrapolation requires small-system simulations to scale to larger lattices.",
+   "tools": [
+    "concolic error bounding",
+    "dynamic end-to-end budget allocation",
+    "BQSKit synthesis framework",
+    "Qualtran resource estimator",
+    "Lieb-Robinson bounds"
+   ],
+   "figure": "S5.F12",
+   "figure_url": "https://arxiv.org/html/2612.09114v1/end_to_end.svg",
+   "figure_caption": "Figure 12. Total execution cost of the five workflows for each Hamiltonian at $N=12$ . The number above S is its cost over searched-CG, which costs $72\\times$ (TFIM) to $568\\times$ ( $k$ -local) less than S.",
+   "figure_gloss": "Total fault-tolerant execution cost (space-time volume times shots) across five compilation workflows for nine 12-qubit Hamiltonians, showing $72\\times$ to $568\\times$ reductions for searched-CG over static baseline S.",
+   "code": ""
+  },
+  "seen": "2026-12-08",
+  "model": "gemini-3.7-flash",
+  "shape": 5,
+  "depth": "full"
+ },
+ "2612.08566": {
+  "fields": {
+   "kind": "new method",
+   "result": "ChatQEC increases LLM question-answering accuracy across 98 quantum error correction queries from 49–63% to 85–89%, achieving 98–100% exact argument and routing fidelity across external benchmarks.",
+   "question": "Can an assistant ground quantum error correction answers solely in citeable literature or executed tool simulations while refusing when lacking evidence?",
+   "prior": "Bare models without retrieval or tools passed 49–63% of 98 QEC questions (at most 3.7 of 25 computation items).",
+   "limits": "Full knowledge corpus requires local assembly due to copyright; hardware execution requires active user API credentials; CUDA-Q decoders require NVIDIA GPUs; live app hosted internally at ORNL.",
+   "tools": [
+    "chatqec-tools execution engine",
+    "hybrid authority-aware retrieval (BM25, gemini-embedding-001, mxbai-rerank-base-v1)",
+    "Stim and PyMatching simulation",
+    "IBM Quantum and IQM hardware execution wrappers"
+   ],
+   "figure": "S5.F3",
+   "figure_url": "https://arxiv.org/html/2612.08566v1/compare_dumbbell.svg",
+   "figure_caption": "Figure 3: Items passed per category by each model without retrieval or tools (“Bare”, hollow marker) and with ChatQEC (filled marker); the line between them is the gain, and a line running left is a loss. A lone filled marker means equal scores. Item counts are in parentheses; Claude (Sonnet 4.6, temperature 0) and Gemini (3.1 Pro Preview, temperature 1, Google’s default for Gemini 3) ran every item three times, and the local Muse and Gemma one to three times. Markers are means; thin bars span the lowest to the highest run.",
+   "figure_gloss": "Items passed across 5 query categories by 4 models with and without ChatQEC. Filled markers show performance with ChatQEC; hollow markers show bare models without tools or retrieval.",
+   "code": "https://github.com/QSCSoftwareEcosystem/ChatQEC"
+  },
+  "seen": "2026-12-08",
+  "model": "gemini-3.7-flash",
+  "shape": 5,
+  "depth": "full"
+ },
+ "2612.09607": {
+  "fields": {
+   "kind": "new method",
+   "result": "Staggering syndrome-extraction schedules via time vortices increases code distance by 1 for three hypergraph product codes and by up to 3 under phenomenological noise for bivariate bicycle codes, reducing logical error rates up to $8\\times$ at physical error rate $p=1\\times 10^{-3}$ with zero extra qubits.",
+   "question": "Can modifying only the timing of syndrome-extraction schedules raise the distance of quantum LDPC codes without adding physical qubits or checks?",
+   "prior": "",
+   "limits": "Circuit-level distance increase failed on BB codes due to mid-circuit hook and diagonal shortcut faults. Verified only for memory experiments under phenomenological and circuit-level noise simulations.",
+   "tools": [
+    "time vortices",
+    "bivariate bicycle (BB) codes",
+    "hypergraph-product (HGP) codes",
+    "delay-informed CNOT ordering",
+    "telescoping decoder"
+   ],
+   "figure": "S4.F7",
+   "figure_url": "https://arxiv.org/html/2612.09607v1/support_graph_row49_paper.svg",
+   "figure_caption": "Figure 7: A time vortex creates a nonzero cycle holonomy for a minimum-weight $X$ logical of the $[[54,8,6]]$ BB code, shown on a sheared $9\\times 3$ torus. Filled (open) circles are $L$ ( $R$ ) data qubits. (a) One $Z$ check and one $X$ check. Each acts on the two qubits of its own cell and on one qubit along each of the four lattice directions $\\pm j_{i}$ of the $4$ D lattice. (b) Support graph of a weight- $6$ $X$ logical: its support qubits (black), with an edge for each $Z$ check shared by the two qubits. The four colored paths form a basis of its cycles, with windings $z_{i}\\in\\mathbb{Z}^{4}$ . Parallel edges correspond to distinct checks; cycles $z_{2}$ and $z_{3}$ have no net winding in the $2$ D drawing despite their nonzero $4$ D windings. (c) Unwrapped time delay accumulated around each basis cycle. Its value at the end of the cycle is the holonomy $w\\cdot z_{i}$ . We show two example vortices, one that increases the distance and one that does not. (c1) Under $w=(-2,-1,-2,-2)$ , cycle $z_{4}$ picks up a holonomy of $+1$ , illustrating a one-round mismatch for this representative. The code’s distance $7$ under phenomenological noise is established separately by the exact distance calculation. (c2) Under $w=(-1,-1,-1,-1)$ , every holonomy is $0$ and the code’s distance under the same noise model stays at $6$ .",
+   "figure_gloss": "The support multigraph of a weight-6 logical operator for the $[[54,8,6]]$ bivariate bicycle code on a 4D torus, demonstrating how the time vortex $w=(-2,-1,-2,-2)$ creates a nonzero cycle holonomy (+1) that forces an extra measurement fault.",
+   "code": ""
+  },
+  "seen": "2026-12-08",
+  "model": "gemini-3.7-flash",
+  "shape": 5,
+  "depth": "full"
+ },
+ "2612.08381": {
+  "fields": {
+   "kind": "new method",
+   "result": "Amplitude-space variational time evolution using an analytical round metric yields half-fidelity times exceeding baselines by factors of $\\sim 10^{4}$ for $255$ bosons and $\\sim 10^{2}$ for $8$ fermions, reaching half-fidelity times on the order of $10^{5}$ to $10^{6}$ dimensionless time units in ideal expectation benchmarks.",
+   "question": "How long can a variational quantum simulation remain accurate when using an expressive state-preparation ansatz with an analytical metric?",
+   "prior": "Conventional variational quantum simulation requires measuring an $\\mathcal{O}(M^2)$ metric tensor on hardware, which incurs high measurement cost and ill-conditioning; baselines drop to half-fidelity four orders of magnitude earlier for bosons and two orders earlier for fermions.",
+   "limits": "Numerical simulation assuming ideal expectation values or finite-shot sampling without gate noise or readout errors; restricted to a sector of fixed particle number; requires chart switching near coordinate singularities where amplitudes vanish.",
+   "tools": [
+    "McLachlan variational principle",
+    "energy-projected Runge-Kutta 4 (EP-RK4)",
+    "hyperspherical state-preparation circuits",
+    "auxiliary-state energy driving vector estimation"
+   ],
+   "figure": "S2.F2",
+   "figure_url": "https://arxiv.org/html/2612.08381v1/bh_N255_truncated.png",
+   "figure_caption": "Figure 2: Self-trapped dynamics of $N=255$ bosons up to the observed half-fidelity times. Two-mode Bose–Hubbard model, Eq. ( 6 ), with $J=1$ , $\\Lambda=2.5$ , and all bosons initially in the left mode, represented on $n=8$ qubits with $M=511$ parameters. Every method uses $\\delta t=0.05/16$ , with ideal expectation values. (a) Infidelity against exact evolution on logarithmic axes, where the exact curve ( $I=0$ ) is not drawn. Each curve ends at the method’s observed half-fidelity time, Eq. ( 5 ), marked at the threshold $I=1/2$ (brown dotted), and the inset enlarges the late-time approach of $\\operatorname{VarQRTE}$ + $\\operatorname{EP\\mbox{-}RK4}_{\\mathbf{x}}$ and $\\operatorname{VarQRTE}$ + $\\operatorname{RK4}_{\\mathbf{x}}$ to $I=1/2$ on linear axes. (b) Population imbalance $z$ , (c) normalized number fluctuation $\\Var_{\\psi(t)}(\\hat{z})$ , and (e) coherence $C$ for $0\\leq t\\leq 150$ , each with its absolute error below, shown as the centred running maximum over one time unit. Exact evolution (black dotted) is drawn in (b), (c), and (e) and is overlaid by the $\\operatorname{EP\\mbox{-}RK4}_{\\mathbf{x}}$ curve within the plot resolution. (d) Relative energy error $|\\mathcal{E}_{\\psi}(t)-\\mathcal{E}_{0}|/|\\mathcal{E}_{0}|$ with $\\mathcal{E}_{0}=635$ . In (b)–(e) the curves of methods that reach $I=1/2$ within $t\\leq 150$ end there. Display conventions as in Sec. IV.7 .",
+   "figure_gloss": "Dynamics and state fidelity of $N=255$ bosons in a two-mode Bose-Hubbard model over time. The analytical-metric amplitude-space integrator accurately tracks exact collapse and revival oscillations and maintains high fidelity far beyond conventional variational parameter integrators.",
+   "code": ""
+  },
+  "seen": "2026-12-08",
   "model": "gemini-3.7-flash",
   "shape": 5,
   "depth": "full"
