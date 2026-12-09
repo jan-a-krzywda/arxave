@@ -17,7 +17,7 @@
             },
             "qs-a": {
               "items": 8,
-              "paydirt": 1
+              "paydirt": 3
             },
             "qs-b": {
               "items": 8,
@@ -49,19 +49,19 @@
             },
             "qs-i": {
               "items": 8,
-              "paydirt": 1
+              "paydirt": 2
             },
             "quantum-algorithms": {
               "items": 3,
               "paydirt": 0
             },
             "quantum-simulation": {
-              "items": 7,
+              "items": 8,
               "paydirt": 1
             },
             "solid-state-qubits": {
               "items": 8,
-              "paydirt": 3
+              "paydirt": 1
             }
           }
         },

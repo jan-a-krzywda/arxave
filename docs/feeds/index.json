@@ -16,7 +16,7 @@
     "qs-a": {
       "name": "Spin qubit devices and figures of merit",
       "items": 8,
-      "paydirt": 1,
+      "paydirt": 3,
       "updated": "2026-12-09"
     },
     "qs-b": {
@@ -64,7 +64,7 @@
     "qs-i": {
       "name": "NISQ algorithms",
       "items": 8,
-      "paydirt": 1,
+      "paydirt": 2,
       "updated": "2026-12-09"
     },
     "quantum-algorithms": {
@@ -75,14 +75,14 @@
     },
     "quantum-simulation": {
       "name": "Quantum simulation and many-body",
-      "items": 7,
+      "items": 8,
       "paydirt": 1,
       "updated": "2026-12-09"
     },
     "solid-state-qubits": {
       "name": "Solid-state qubits",
       "items": 8,
-      "paydirt": 3,
+      "paydirt": 1,
       "updated": "2026-12-09"
     }
   }
