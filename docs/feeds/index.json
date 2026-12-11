@@ -28,19 +28,19 @@
     "qs-c": {
       "name": "Application benchmarks",
       "items": 7,
-      "paydirt": 2,
+      "paydirt": 1,
       "updated": "2026-12-11"
     },
     "qs-d": {
       "name": "Calibration, tuning and drift",
       "items": 8,
-      "paydirt": 2,
+      "paydirt": 1,
       "updated": "2026-12-11"
     },
     "qs-e": {
       "name": "Control electronics and cryogenics",
-      "items": 8,
-      "paydirt": 1,
+      "items": 5,
+      "paydirt": 0,
       "updated": "2026-12-11"
     },
     "qs-f": {
@@ -58,30 +58,30 @@
     "qs-h": {
       "name": "Error correction route",
       "items": 8,
-      "paydirt": 8,
+      "paydirt": 5,
       "updated": "2026-12-11"
     },
     "qs-i": {
       "name": "NISQ algorithms",
       "items": 8,
-      "paydirt": 4,
+      "paydirt": 2,
       "updated": "2026-12-11"
     },
     "quantum-algorithms": {
       "name": "Quantum algorithms",
       "items": 8,
-      "paydirt": 2,
+      "paydirt": 3,
       "updated": "2026-12-11"
     },
     "quantum-simulation": {
       "name": "Quantum simulation and many-body",
       "items": 8,
-      "paydirt": 5,
+      "paydirt": 6,
       "updated": "2026-12-11"
     },
     "solid-state-qubits": {
       "name": "Solid-state qubits",
-      "items": 5,
+      "items": 4,
       "paydirt": 0,
       "updated": "2026-12-11"
     }
