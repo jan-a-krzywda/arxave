@@ -11577,7 +11577,7 @@
    "figure_gloss": "Construction of exact quantum many-body representations using restricted Boltzmann machines. Hidden variables enforce equality constraints for a GHZ state and vertex parity constraints for toric-code stars.",
    "code": ""
   },
-  "seen": "2026-12-04",
+  "seen": "2026-12-11",
   "model": "gemini-3.7-flash",
   "shape": 5,
   "depth": "full"
