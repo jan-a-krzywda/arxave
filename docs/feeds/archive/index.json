@@ -33,11 +33,11 @@
             },
             "qs-e": {
               "items": 8,
-              "paydirt": 8
+              "paydirt": 5
             },
             "qs-f": {
               "items": 8,
-              "paydirt": 4
+              "paydirt": 7
             },
             "qs-g": {
               "items": 8,
@@ -49,7 +49,7 @@
             },
             "qs-i": {
               "items": 8,
-              "paydirt": 3
+              "paydirt": 6
             },
             "quantum-algorithms": {
               "items": 3,
@@ -61,7 +61,7 @@
             },
             "solid-state-qubits": {
               "items": 8,
-              "paydirt": 5
+              "paydirt": 4
             }
           }
         },

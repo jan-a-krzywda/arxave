@@ -40,13 +40,13 @@
     "qs-e": {
       "name": "Control electronics and cryogenics",
       "items": 8,
-      "paydirt": 8,
+      "paydirt": 5,
       "updated": "2026-12-14"
     },
     "qs-f": {
       "name": "Software stack: compilers and pulse level",
       "items": 8,
-      "paydirt": 4,
+      "paydirt": 7,
       "updated": "2026-12-14"
     },
     "qs-g": {
@@ -64,7 +64,7 @@
     "qs-i": {
       "name": "NISQ algorithms",
       "items": 8,
-      "paydirt": 3,
+      "paydirt": 6,
       "updated": "2026-12-14"
     },
     "quantum-algorithms": {
@@ -82,7 +82,7 @@
     "solid-state-qubits": {
       "name": "Solid-state qubits",
       "items": 8,
-      "paydirt": 5,
+      "paydirt": 4,
       "updated": "2026-12-14"
     }
   }
