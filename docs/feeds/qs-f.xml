@@ -5,10 +5,36 @@
     <title>The Dig — Software stack: compilers and pulse level</title>
     <link>https://arxave.com/?preset=qs-f</link>
     <atom:link href="https://arxave.com/feeds/qs-f.xml" rel="self" type="application/rss+xml"/>
-    <description>Papers relevant to operating, benchmarking, integrating and using a semiconductor spin-qubit quantum computer of at least 16 qubits that is co-located with and integrated into an HPC system. Today&apos;s arXiv announcement, ranked against the Software stack: compilers and pulse level preset. Today&apos;s ranked reading list leads with 2612.36532 on measurement-free repetition-code QEC plus calibration-aware QPU-HPC execution, and 2612.37412 on readout error and readout-induced leakage for semiconductor spin qubits with a micromagnet; the remaining skims cover depth-aware distributed quantum execution (2612.37233), Ge hole-spin dot design and tunnel-sign control (2612.36731), fast entanglement spectroscopy (2612.36851), and the logical cost of correlated QEC failures (2612.36297).</description>
-    <arxave:summary>Today&apos;s ranked reading list leads with 2612.36532 on measurement-free repetition-code QEC plus calibration-aware QPU-HPC execution, and 2612.37412 on readout error and readout-induced leakage for semiconductor spin qubits with a micromagnet; the remaining skims cover depth-aware distributed quantum execution (2612.37233), Ge hole-spin dot design and tunnel-sign control (2612.36731), fast entanglement spectroscopy (2612.36851), and the logical cost of correlated QEC failures (2612.36297).</arxave:summary>
+    <description>Papers relevant to operating, benchmarking, integrating and using a semiconductor spin-qubit quantum computer of at least 16 qubits that is co-located with and integrated into an HPC system. Today&apos;s arXiv announcement, ranked against the Software stack: compilers and pulse level preset. Today’s ranked reading list puts 2612.36532 and 2612.37412 at the top for their direct bearing on measurement-free syndrome extraction, calibration-aware QPU-HPC execution, and spin-qubit readout fidelity and leakage; the skim tier then covers 2612.37127 on post-selection-free GHZ certification and scheduling, 2612.37233 on depth-aware distributed quantum execution, 2612.36731 on germanium quantum-dot spin control and tunnel-sign engineering, 2612.36851 on fast entanglement spectroscopy and connectivity-aware compilation, and 2612.36297 on the logical cost of correlated QEC noise. No pay dirt today — 1 to skim.</description>
+    <arxave:summary>Today’s ranked reading list puts 2612.36532 and 2612.37412 at the top for their direct bearing on measurement-free syndrome extraction, calibration-aware QPU-HPC execution, and spin-qubit readout fidelity and leakage; the skim tier then covers 2612.37127 on post-selection-free GHZ certification and scheduling, 2612.37233 on depth-aware distributed quantum execution, 2612.36731 on germanium quantum-dot spin control and tunnel-sign engineering, 2612.36851 on fast entanglement spectroscopy and connectivity-aware compilation, and 2612.36297 on the logical cost of correlated QEC noise.</arxave:summary>
+    <arxave:tally>No pay dirt today — 1 to skim.</arxave:tally>
     <language>en-us</language>
-    <lastBuildDate>Thu, 24 Dec 2026 06:12:40 GMT</lastBuildDate>
-    <pubDate>Thu, 24 Dec 2026 06:12:40 GMT</pubDate>
+    <lastBuildDate>Thu, 24 Dec 2026 06:30:24 GMT</lastBuildDate>
+    <pubDate>Tue, 22 Dec 2026 04:59:00 GMT</pubDate>
+    <item>
+      <title>Superconducting GHZ states beyond 100 qubits without post-selection</title>
+      <link>https://arxiv.org/abs/2612.37127</link>
+      <guid isPermaLink="false">arxave:qs-f:2026-12-24:2612.37127</guid>
+      <pubDate>Tue, 22 Dec 2026 04:59:00 GMT</pubDate>
+      <description>&lt;p class=&quot;verdict&quot;&gt;&lt;strong class=&quot;band band-skim&quot;&gt;Skim&lt;/strong&gt;&lt;/p&gt;&lt;p class=&quot;grade&quot;&gt;&lt;strong&gt;Grade 0.433&lt;/strong&gt; · 2.1σ above the day&apos;s baseline · matched “Qiskit pulse: programming quantum computers through the cloud with pulses”&lt;/p&gt;&lt;details class=&quot;fold&quot;&gt;&lt;summary&gt;Abstract&lt;/summary&gt;&lt;p&gt;Greenberger-Horne-Zeilinger states of more than 60 superconducting qubits have been certified only on post-selected shots. We prepare and certify them on the 120-qubit processor ibm_phoenix with every shot kept. With readout mitigation, a 100-qubit state has fidelity 0.643(10), and states of up to 114 qubits exceed the 1/2 entanglement threshold. Without readout mitigation, a 76-qubit state reaches 0.5358(17), compared to the previous superconducting result of 45 qubits. The states are prepared by trees of CNOT gates, which expose each qubit to decoherence from the moment it is entangled until readout. We therefore choose the trees and the gate timing together so that each qubit joins as late as possible. Probes of the processor identify the noisiest qubits and couplers, which the trees avoid.&lt;/p&gt;&lt;/details&gt;&lt;p&gt;&lt;a href=&quot;https://arxave.com/?preset=qs-f&quot;&gt;Tune this in the Dig&lt;/a&gt;&lt;/p&gt;</description>
+      <arxave:announced>2026-12-22</arxave:announced>
+      <arxave:band>skim</arxave:band>
+      <arxave:bandname>Skim</arxave:bandname>
+      <arxave:grade>0.433</arxave:grade>
+      <arxave:z>2.1</arxave:z>
+      <arxave:matched>Qiskit pulse: programming quantum computers through the cloud with pulses</arxave:matched>
+      <arxave:relevance>3</arxave:relevance>
+      <arxave:novelty>5</arxave:novelty>
+      <arxave:redundancy>0.00</arxave:redundancy>
+      <arxave:zref>2.1</arxave:zref>
+      <arxave:nearestseed>Qiskit pulse: programming quantum computers through the cloud with pulses</arxave:nearestseed>
+      <arxave:axis>B</arxave:axis>
+      <arxave:ref>Annex8_2</arxave:ref>
+      <arxave:ref>Req_55</arxave:ref>
+      <arxave:action type="code" title="Implement qubit-time ALAP scheduler">Add a transpiler pass that minimizes total qubit idle exposure (qubit-time) using as-late-as-possible gate timing and noise-aware tree selection, then compare it with breadth-first/min-depth schedules on spin-qubit entangling circuits.</arxave:action>
+      <arxave:action type="follow-up" title="Run GHZ fidelity benchmark on spin QPU">Prepare late-joining-tree GHZ states on the spin machine, report raw and readout-mitigated fidelity, and check the Annex8_2 threshold of GHZ fidelity &gt;0.5.</arxave:action>
+      <arxave:action type="problem" title="Readout error dominates unmitigated certification">The paper shows gate and idle errors leave F=0.643 at 100 qubits but raw readout halves it; for the spin QPU, prioritize readout fidelity &gt;=97% and accurate readout-mitigation calibration before claiming large unmitigated GHZ certification.</arxave:action>
+      <arxave:abstract>Greenberger-Horne-Zeilinger states of more than 60 superconducting qubits have been certified only on post-selected shots. We prepare and certify them on the 120-qubit processor ibm_phoenix with every shot kept. With readout mitigation, a 100-qubit state has fidelity 0.643(10), and states of up to 114 qubits exceed the 1/2 entanglement threshold. Without readout mitigation, a 76-qubit state reaches 0.5358(17), compared to the previous superconducting result of 45 qubits. The states are prepared by trees of CNOT gates, which expose each qubit to decoherence from the moment it is entangled until readout. We therefore choose the trees and the gate timing together so that each qubit joins as late as possible. Probes of the processor identify the noisiest qubits and couplers, which the trees avoid.</arxave:abstract>
+    </item>
   </channel>
 </rss>
