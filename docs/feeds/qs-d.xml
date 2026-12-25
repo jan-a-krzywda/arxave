@@ -5,10 +5,10 @@
     <title>The Dig — Calibration, tuning and drift</title>
     <link>https://arxave.com/?preset=qs-d</link>
     <atom:link href="https://arxave.com/feeds/qs-d.xml" rel="self" type="application/rss+xml"/>
-    <description>Papers relevant to operating, benchmarking, integrating and using a semiconductor spin-qubit quantum computer of at least 16 qubits that is co-located with and integrated into an HPC system. Today&apos;s arXiv announcement, ranked against the Calibration, tuning and drift preset. Today&apos;s ranked reading list centers on quantum compilation and error handling, led by 2612.41425 on learned coherent-error compensation, followed by 2612.40740 on real-time dynamic decoding, 2612.40270 on communication-aware neutral-atom circuit co-design, and 2612.40529 on a systems roadmap for fault-tolerant quantum computing.</description>
-    <arxave:summary>Today&apos;s ranked reading list centers on quantum compilation and error handling, led by 2612.41425 on learned coherent-error compensation, followed by 2612.40740 on real-time dynamic decoding, 2612.40270 on communication-aware neutral-atom circuit co-design, and 2612.40529 on a systems roadmap for fault-tolerant quantum computing.</arxave:summary>
+    <description>Papers relevant to operating, benchmarking, integrating and using a semiconductor spin-qubit quantum computer of at least 16 qubits that is co-located with and integrated into an HPC system. Today&apos;s arXiv announcement, ranked against the Calibration, tuning and drift preset. Today&apos;s ranked reading list leads with 2612.41425 on automating coherent-error compensation via a learned quantum compiler, followed by 2612.40740 on real-time dynamic decoding for fast transversal architectures and 2612.40529 on a systems roadmap for fault-tolerant quantum computers, ordered by relevance to calibration, noise-aware compilation, and practical benchmarking.</description>
+    <arxave:summary>Today&apos;s ranked reading list leads with 2612.41425 on automating coherent-error compensation via a learned quantum compiler, followed by 2612.40740 on real-time dynamic decoding for fast transversal architectures and 2612.40529 on a systems roadmap for fault-tolerant quantum computers, ordered by relevance to calibration, noise-aware compilation, and practical benchmarking.</arxave:summary>
     <language>en-us</language>
-    <lastBuildDate>Fri, 25 Dec 2026 05:39:45 GMT</lastBuildDate>
-    <pubDate>Fri, 25 Dec 2026 05:39:45 GMT</pubDate>
+    <lastBuildDate>Fri, 25 Dec 2026 06:32:22 GMT</lastBuildDate>
+    <pubDate>Fri, 25 Dec 2026 06:32:22 GMT</pubDate>
   </channel>
 </rss>
