@@ -107,7 +107,7 @@ jobs:
       # feed recommend papers the page would not. Both report success.
       - name: Check the parse and the blend still match the browser's
         working-directory: scripts
-        run: node --test warm-dig.test.mjs preset-feed.test.mjs enrich.test.mjs fulltext.test.mjs demath.test.mjs mathml.test.mjs pack.test.mjs score.test.mjs llm.test.mjs embed-local.test.mjs background.test.mjs rank.test.mjs
+        run: node --test theory-list.test.mjs warm-dig.test.mjs preset-feed.test.mjs enrich.test.mjs fulltext.test.mjs demath.test.mjs mathml.test.mjs pack.test.mjs score.test.mjs llm.test.mjs embed-local.test.mjs background.test.mjs rank.test.mjs
 
       - name: Warm
         working-directory: scripts
@@ -129,6 +129,7 @@ jobs:
             --wait-feed 90 \
             --presets ../docs/presets \
             --author-signal ../docs/feeds/author-signal \
+            --theory-list ../docs/feeds/theory \
             --embed-local \
             ${{ inputs.dry_run && '--dry-run' || '' }}
 
