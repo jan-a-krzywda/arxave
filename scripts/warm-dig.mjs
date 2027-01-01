@@ -39,6 +39,7 @@
  *   --embed        embed URL (default: the project's deployed function)
  *   --embed-local  embed with SPECTER2 on this machine, not the hosted pick
  *   --author-signal  directory for the last-author signal files (off unless given)
+ *   --theory-list    directory for nightly quant-ph theory lists (off unless given)
  *   --dry-run      fetch and embed, write nothing
  */
 
@@ -50,6 +51,7 @@ import { XMLParser } from 'fast-xml-parser';
 import { chooseEmbedder } from './embed-local.mjs';
 import { buildSignals, mergeLatest } from './author-signal-file.mjs';
 import { paperEmbedText, parseAnnouncementRSS, parseAtomEntries } from '../docs/assets/sieve-ui.mjs';
+import { writeTheoryList } from './theory-list.mjs';
 
 /* Must match docs/assets/filter.js and supabase/functions/embed/hf.ts exactly —
    these two strings are the cache key, and a mismatch is not an error but a
@@ -470,7 +472,8 @@ export async function fetchAbstracts(category) {
   if (!resp.ok) throw new Error(`${category}: HTTP ${resp.status}`);
   const xml = await resp.text();
   return {
-    stones: withPageText(parseFeed(xml), parseAnnouncementRSS(xml, category)),
+    stones: withPageText(parseFeed(xml), parseAnnouncementRSS(xml, category))
+      .map((stone) => ({ ...stone, categories: [category] })),
     builtOn: feedBuildDate(xml),
   };
 }
@@ -605,9 +608,13 @@ export async function fetchEarlier(categories, lookback, maxResults, now = new D
         const page = withPageText(parseAtom(xml), parseAtomEntries(xml));
         const inWindow = withinCutoff(page, cutoff);
         for (const s of inWindow) {
-          if (seen.has(s.arxivId)) continue;   // a cross-list is one abstract
+          if (seen.has(s.arxivId)) {
+            const existing = out.find((x) => x.arxivId === s.arxivId);
+            if (existing) existing.categories = [...new Set([...(existing.categories || []), cat])];
+            continue; // a cross-list is one abstract
+          }
           seen.add(s.arxivId);
-          out.push(s);
+          out.push({ ...s, categories: s.categories?.includes(cat) ? s.categories : [...(s.categories || []), cat] });
           got++;
         }
         // Reached the cutoff, or ran out of papers: nothing further back to ask for.
@@ -853,7 +860,13 @@ async function main() {
         if (feed.builtOn) builtOn.add(feed.builtOn);
         const before = stones.length;
         for (const s of feed.stones) {
-          if (seen.has(s.arxivId)) continue;
+          if (seen.has(s.arxivId)) {
+            const existing = stones.find((x) => x.arxivId === s.arxivId);
+            if (existing) {
+              existing.categories = [...new Set([...(existing.categories || []), ...(s.categories || [])])];
+            }
+            continue;
+          }
           seen.add(s.arxivId);
           stones.push(s);
         }
@@ -1030,6 +1043,10 @@ async function main() {
      still unanswered. */
   if (todo.length === 0) {
     await writeAuthorSignals(stones);
+    const theoryDir = arg('theory-list');
+    if (theoryDir && !DRY_RUN) {
+      await writeTheoryList(stones, { dir: theoryDir, endpoint, fetchImpl: fetch, now: new Date() });
+    }
     return;
   }
 
@@ -1065,6 +1082,10 @@ async function main() {
 
   /* Last, and never fatal: see writeAuthorSignals. */
   await writeAuthorSignals(stones);
+  const theoryDir = arg('theory-list');
+  if (theoryDir && !DRY_RUN) {
+    await writeTheoryList(stones, { dir: theoryDir, endpoint, fetchImpl: fetch, now: new Date() });
+  }
 }
 
 // Importable for tests; only the CLI invocation runs the job.
